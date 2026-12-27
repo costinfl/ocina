@@ -22,7 +22,7 @@
 - [x] The kind of holder, read by rules from the words of the source (`builders/tables/kinds.csv`)
 - [x] Site: map of a county coloured by kind of holder; card of a village with estate, holder as printed, families, source
 - [ ] The rows marked `check`, compared with the page
-- [ ] Switch on GitHub Pages (prepared in `.github/workflows/pages.yml`)
+- [x] Online at https://www.costinfl.dev/ocina/, updated by `.github/workflows/pages.yml`
 - [ ] Crimean Tatar, Romani and the other translations read by a speaker
 
 ### 2. Holders
