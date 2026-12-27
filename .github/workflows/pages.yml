@@ -1,9 +1,9 @@
-name: Deploy the site to GitHub Pages (off)
+name: Deploy the site to GitHub Pages
 
-# Prepared and not switched on. To switch it on, the owner:
-# 1. chooses "GitHub Actions" as the source in the settings of Pages, and sets the repository variable PAGES_ON to true;
-# 2. runs this by hand, or adds `push: { branches: [main] }` below.
+# After each merge into main, or by hand. To switch it off, set the repository variable PAGES_ON to anything but true.
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
