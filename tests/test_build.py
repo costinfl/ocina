@@ -1,15 +1,14 @@
-"""The builder, on a small Hotar made here, and on the sample with the real one (OCINA_HOTAR, or a clone beside this repository)."""
+"""The builder, on a small Hotar made here, and on the table with the real one (OCINA_HOTAR, or a clone beside this repository)."""
 import csv, json, os, sys, tempfile, unittest
 from pathlib import Path
-from unittest import mock
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "builders"))
 import build, catagrafie_1831, places
 
-SAMPLE = ROOT / "data/1831/sample-jilava.csv"
+TABLE = ROOT / "data/1831/holdings.csv"
 HOTAR = Path(os.environ.get("OCINA_HOTAR") or ROOT.parent / "hotar/site/data")
 read = lambda path: json.loads(path.read_text(encoding="utf-8"))
-ROW = dict.fromkeys(next(csv.reader(open(SAMPLE, encoding="utf-8"))), "") | {"id": "c1831:plasa-x-y-1", "district": "h:plasa-x-y", "no": "1", "villages": "Plopeni", "places": "h:sat-a", "owner_as_printed": "trei moși", "families": "5", "scan": "9"}
+ROW = dict.fromkeys(next(csv.reader(open(TABLE, encoding="utf-8"))), "") | {"id": "c1831:plasa-x-y-1", "district": "h:plasa-x-y", "no": "1", "villages": "Plopeni", "places": "h:sat-a", "owner_as_printed": "trei moși", "families": "5", "scan": "9"}
 
 
 def small_hotar(folder):
@@ -64,23 +63,16 @@ class Small(unittest.TestCase):
         with open(bad, "w", encoding="utf-8", newline="") as f: w = csv.DictWriter(f, ROW); w.writeheader(); w.writerow(ROW | {"families": "many"})
         with self.assertRaises(SystemExit): catagrafie_1831.load([bad])
 
-    def test_the_whole_table_goes_only_to_the_store(self):
-        root = self.out.parent; table = root / "store/1831/holdings.csv"
-        with mock.patch.object(build, "ROOT", root), mock.patch.object(build, "build", return_value={"scope": "", "rows": 0, "files": []}) as made:
-            with self.assertRaises(SystemExit): build.main(["--local", "--hotar", str(self.hotar.data)])
-            table.parent.mkdir(parents=True); table.write_text("")
-            build.main(["--local", "--hotar", str(self.hotar.data)]); build.main(["--hotar", str(self.hotar.data)])
-        self.assertEqual([c.args[:3] for c in made.call_args_list], [([table], root / "store/site-data", "all"), ([], root / "site/data", "sample")])
-
 
 class Published(unittest.TestCase):
-    def test_only_the_sample_is_in_the_site(self):
-        rows = {r["id"]: r for r in catagrafie_1831.load([SAMPLE])}
+    def test_the_site_has_every_row_and_no_other_file(self):
+        rows = {r["id"]: r for r in catagrafie_1831.load([TABLE])}
         index, data = read(ROOT / "site/data/index.json"), read(ROOT / "site/data/catagrafie/1831.json")
-        self.assertEqual((index["scope"], index["rows"]), ("sample", len(rows)))
+        self.assertEqual(index["rows"], len(rows))
         self.assertEqual({e["row"] for e in data["entities"]}, set(rows))
         self.assertEqual({c["estate"] for c in data["claims"]}, {e["id"] for e in data["entities"]})
-        for e in data["entities"]: self.assertEqual([c["asPrinted"] for c in data["claims"] if c["claim"] == "held" and c["estate"] == e["id"]], [rows[e["row"]]["owner_as_printed"]])
+        held = {c["estate"]: c["asPrinted"] for c in data["claims"] if c["claim"] == "held"}
+        for e in data["entities"]: self.assertEqual(held.get(e["id"], ""), rows[e["row"]]["owner_as_printed"])       # word for word
         self.assertEqual({str(p.relative_to(ROOT / "site/data")) for p in (ROOT / "site/data").rglob("*.json")}, {"index.json"} | {f["path"] for f in index["files"]})
 
     def test_the_site_is_what_the_builder_makes(self):
@@ -88,7 +80,7 @@ class Published(unittest.TestCase):
             if os.environ.get("CI"): self.fail("CI must have Hotar's data")
             self.skipTest("no clone of Hotar")
         with tempfile.TemporaryDirectory() as folder:
-            build.build([SAMPLE], Path(folder), "sample", HOTAR)
+            build.build([TABLE], Path(folder), HOTAR)
             for p in Path(folder).rglob("*.json"):
                 here = ROOT / "site/data" / p.relative_to(folder)
                 self.assertEqual(here.read_bytes(), p.read_bytes(), f"{here} is not up to date: python builders/build.py")

@@ -69,13 +69,12 @@ secularisation of 1863, the expropriations of 1864, 1921 and 1945, 1949).
 
 | File | Content |
 |---|---|
-| `index.json` | `format`, `scope` (`sample` or `all`, shown on the page), the Hotar data it was built with, the files |
+| `index.json` | `format`, the number of rows, the Hotar data it was built with, the files |
 | `catagrafie/1831.json` | `sources`, `entities` (estates), `claims` |
 | `places/*.json` | only the places and units used: id, name, and the coordinates **copied from Hotar**, one file for each of Hotar's sources, because their licences differ. A place without `coord` is listed under its plasă as "without a point" |
 | `base/`, `ohm/` | rivers and today's borders, copied from Hotar as they are |
 
-The builder reads `data/1831/` and writes `site/data/`. Only with `--local` does it read `store/` and write `store/site-data/`; there is no way
-to make it write the whole table to `site/`, and a test checks that every published row is in the sample.
+`builders/build.py` reads `data/1831/holdings.csv` and writes `site/data/`. Correct the table, never the files of the site; a test checks that they agree.
 
 ## The table of 1831
 

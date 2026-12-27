@@ -58,7 +58,6 @@ footer { margin-top:auto; padding-top:18px; color:var(--muted); font-size:12.5px
 .key.line i { width:22px; height:0; border:0; border-radius:0; background:none; border-top:3px solid var(--today); }
 input[type="search"] { border:1px solid var(--line); background:var(--paper); color:var(--ink); border-radius:7px; padding:8px 10px; font:inherit; }
 .research { font-size:13px; border-inline-start:3px solid var(--pick); padding-inline-start:9px; color:var(--ink) !important; }
-.scope { font-size:12.5px; } .scope:empty { display:none; }
 .where { margin:2px 0; } #card > p { margin:4px 0; }
 #card h3 { margin:14px 0 4px; font-size:15px; }
 .estate { margin-top:12px; border-top:2px solid var(--line); }

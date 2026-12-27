@@ -1,9 +1,8 @@
 name: Deploy the site to GitHub Pages (off)
 
 # Prepared and not switched on. To switch it on, the owner:
-# 1. decides in NOTICE.md what may be published (today only the sample is in site/);
-# 2. chooses "GitHub Actions" as the source in the settings of Pages, and sets the repository variable PAGES_ON to true;
-# 3. runs this by hand, or adds `push: { branches: [main] }` below.
+# 1. chooses "GitHub Actions" as the source in the settings of Pages, and sets the repository variable PAGES_ON to true;
+# 2. runs this by hand, or adds `push: { branches: [main] }` below.
 on:
   workflow_dispatch:
 
@@ -27,7 +26,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - run: python3 -m unittest tests.test_build.Published.test_only_the_sample_is_in_the_site      # until NOTICE.md says otherwise
+      - run: python3 -m unittest tests.test_build.Published.test_the_site_has_every_row_and_no_other_file
       - run: node --test tests/*.test.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

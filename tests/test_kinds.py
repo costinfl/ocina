@@ -1,4 +1,4 @@
-"""The rules that read the kind of holder. The names here are invented, from the published sample, or of well-known monasteries: no row of the whole table."""
+"""The rules that read the kind of holder. The names here are mostly invented, so that a correction of the table changes no test."""
 import sys, unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "builders"))
@@ -44,7 +44,7 @@ class Kinds(unittest.TestCase):
         for text in ("trei moși: Ion Plopeanu, Radu Ulmeanu și Stan", "Ion Plopeanu, Radu Ulmeanu și Stan pe trei moși", "Ion Plopeanu, Radu și alți moșneni", "biv vel ban Barbu Văcărescu",
                      "moșia Plopeni stăpânită de serdarul Ion", "m-rea Sf. Gheorghe Nou", "biv vel hatman Alex. Plopeanu"): self.assertNotIn("partly", read(text), text)
 
-    def test_the_sample_row_with_several_holders(self):
+    def test_a_row_with_several_holders(self):
         got = read("preotul popa Damaschin, slugerul Nicolae Blehan, șetrar Dumitrache Sorescu și Dumitrache Ranete cu cetașii săi")
         self.assertEqual(got, {"kind": "boyar", "partly": True, "words": ["slugerul", "șetrar"], "rule": ["rank", "rank"]})
 

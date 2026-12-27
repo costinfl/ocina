@@ -7,7 +7,6 @@ on:
 permissions:
   contents: read
 
-# Only the published sample is used. Nothing here reads store/, and nothing is uploaded.
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -25,7 +24,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: python tools/check.py data/1831/sample-jilava.csv .hotar/site/data
+      - run: python tools/check.py data/1831/holdings.csv .hotar/site/data
       - run: python -m unittest discover tests
         env:
           OCINA_HOTAR: ${{ github.workspace }}/.hotar/site/data

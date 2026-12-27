@@ -2,7 +2,6 @@
 export const I18N = {
   ro: {
     tagline: "Cine ținea moșia acestui sat în 1831?", research: "Cercetare istorică, nu dovadă de proprietate. Arată ce scrie într-o catagrafie din 1831 și nu dă niciun drept nimănui azi.",
-    scopeSample: "Deocamdată este publicat numai un eșantion: {n} rânduri din catagrafie, {units}.", scopeAll: "Local, nepublicat: tot tabelul, {n} rânduri.",
     lblSearch: "Caută un sat, o moșie sau un deținător", phSearch: "ex. Sălciile, Văcărescu, Jilava", noResult: "Nimic găsit.", lblKinds: "Felul deținătorului:", church: "mănăstire sau Mitropolie",
     boyar: "boier sau dregător", free: "moșneni, megiași", state: "stat", mixed: "amestecat", unclear: "neclar", toggle: "Arată sau ascunde pe hartă", todayBorders: "granițele de azi",
     osm: "Fundal OpenStreetMap (hartă de azi)", pointless: "{n} din {all} sate nu au punct pe hartă", mapLabel: "Harta satelor din 1831", loading: "Se încarcă…",
@@ -20,7 +19,7 @@ export const I18N = {
   },
   hu: {
     tagline: "Kié volt e falu földje 1831-ben?", research: "Történeti kutatás, nem tulajdoni bizonyíték. Azt mutatja, mi áll egy 1831-es összeírásban, és ma senkinek nem ad jogot.",
-    scopeSample: "Egyelőre csak egy minta nyilvános: az összeírás {n} sora, {units}.", scopeAll: "Helyi, nem nyilvános: a teljes táblázat, {n} sor.", lblSearch: "Falu, birtok vagy birtokos keresése",
+    lblSearch: "Falu, birtok vagy birtokos keresése",
     phSearch: "pl. Sălciile, Văcărescu, Jilava", noResult: "Nincs találat.", lblKinds: "A birtokos fajtája:", church: "kolostor vagy metropólia", boyar: "bojár vagy tisztségviselő",
     free: "szabad parasztok (moșneni)", state: "állam", mixed: "vegyes", unclear: "nem világos", toggle: "Megjelenítés vagy elrejtés a térképen", todayBorders: "mai határok",
     osm: "OpenStreetMap háttér (mai térkép)", pointless: "{all} faluból {n} nincs a térképen", mapLabel: "Az 1831-es falvak térképe", loading: "Betöltés…", error: "Az adatok nem tölthetők be ({e}).",
@@ -39,7 +38,6 @@ export const I18N = {
   de: {
     tagline: "Wem gehörte das Land dieses Dorfes 1831?",
     research: "Historische Forschung, kein Eigentumsnachweis. Gezeigt wird, was in einer Zählung von 1831 steht; niemand kann daraus heute Rechte ableiten.",
-    scopeSample: "Bisher ist nur eine Probe veröffentlicht: {n} Zeilen der Zählung, {units}.", scopeAll: "Lokal, nicht veröffentlicht: die ganze Tabelle, {n} Zeilen.",
     lblSearch: "Dorf, Gut oder Inhaber suchen", phSearch: "z. B. Sălciile, Văcărescu, Jilava", noResult: "Nichts gefunden.", lblKinds: "Art des Inhabers:", church: "Kloster oder Metropolie",
     boyar: "Bojar oder Amtsträger", free: "freie Bauern (moșneni)", state: "Staat", mixed: "gemischt", unclear: "unklar", toggle: "Auf der Karte zeigen oder verbergen",
     todayBorders: "heutige Grenzen", osm: "OpenStreetMap-Hintergrund (heutige Karte)", pointless: "{n} von {all} Dörfern haben keinen Punkt auf der Karte", mapLabel: "Karte der Dörfer von 1831",
@@ -58,7 +56,6 @@ export const I18N = {
   },
   en: {
     tagline: "Who held the land of this village in 1831?", research: "Historical research, not proof of ownership. It shows what a census of 1831 says, and gives nobody any right today.",
-    scopeSample: "Only a sample is published for now: {n} rows of the census, {units}.", scopeAll: "Local, not published: the whole table, {n} rows.",
     lblSearch: "Find a village, an estate or a holder", phSearch: "e.g. Sălciile, Văcărescu, Jilava", noResult: "Nothing found.", lblKinds: "Kind of holder:", church: "monastery or Metropolis",
     boyar: "boyar or office holder", free: "free peasants (moșneni)", state: "state", mixed: "mixed", unclear: "unclear", toggle: "Show or hide on the map", todayBorders: "today’s borders",
     osm: "OpenStreetMap background (today’s map)", pointless: "{n} of {all} villages have no point on the map", mapLabel: "Map of the villages of 1831", loading: "Loading…",
@@ -76,7 +73,7 @@ export const I18N = {
   },
   tr: {
     tagline: "1831’de bu köyün toprağı kimindi?", research: "Tarih araştırmasıdır, mülkiyet kanıtı değildir. 1831 tarihli bir sayımda yazanı gösterir; bugün kimseye hak vermez.",
-    scopeSample: "Şimdilik yalnızca bir örnek yayımlandı: sayımın {n} satırı, {units}.", scopeAll: "Yerel, yayımlanmadı: tablonun tamamı, {n} satır.", lblSearch: "Köy, mülk veya mülk sahibi arayın",
+    lblSearch: "Köy, mülk veya mülk sahibi arayın",
     phSearch: "örn. Sălciile, Văcărescu, Jilava", noResult: "Sonuç yok.", lblKinds: "Sahibin türü:", church: "manastır veya metropolitlik", boyar: "boyar veya görevli",
     free: "özgür köylüler (moșneni)", state: "devlet", mixed: "karışık", unclear: "belirsiz", toggle: "Haritada göster veya gizle", todayBorders: "bugünkü sınırlar",
     osm: "OpenStreetMap arka planı (bugünkü harita)", pointless: "{all} köyden {n} tanesi haritada yok", mapLabel: "1831 köylerinin haritası", loading: "Yükleniyor…",
@@ -93,7 +90,7 @@ export const I18N = {
   },
   crh: {
     tagline: "1831 senesinde bu köyniñ toprağı kimniñ edi?", research: "Tarihiy araştırma, mülkiyet isbatı degil. 1831 senesiniñ cedvelinde yazılğanını köstere; bugün kimsege aq bermey.",
-    scopeSample: "Şimdilik tek bir örnek neşir etildi: cedvelniñ {n} satırı, {units}.", scopeAll: "Yerli, neşir etilmegen: bütün cedvel, {n} satır.", lblSearch: "Köy, mülk ya da saibini qıdır",
+    lblSearch: "Köy, mülk ya da saibini qıdır",
     phSearch: "meselâ Sălciile, Văcărescu, Jilava", noResult: "İç bir şey tapılmadı.", lblKinds: "Saibiniñ çeşiti:", church: "manastır ya da mitropoliya", boyar: "boyar ya da memur",
     free: "azat köylüler (moșneni)", state: "devlet", mixed: "qarışıq", unclear: "belli degil", toggle: "Haritada köster ya da gizle", todayBorders: "bugünki sıñırlar",
     osm: "OpenStreetMap arqa planı (bugünki harita)", pointless: "{all} köyden {n} danesi haritada yoq", mapLabel: "1831 senesindeki köylerniñ haritası", loading: "Yüklene…",
@@ -111,7 +108,6 @@ export const I18N = {
   rom: {
     tagline: "Kasqi sas e phuv kadale gavesqi ando 1831?",
     research: "Historikano rodipe, na dokumènto vaš o xulaipe. Sikavel so si xramosardo ande jekh ginavipe andar o 1831 thaj na del khanikas jekh hakaj adives.",
-    scopeSample: "Akana si publikuime numaj jekh eksèmplo: {n} rèndura andar o ginavipe, {units}.", scopeAll: "Lokalo, na publikuime: sasti tabèla, {n} rèndura.",
     lblSearch: "Rode jekh gav, jekh phuv vaj jekh xulaj", phSearch: "sar Sălciile, Văcărescu, Jilava", noResult: "Khanči na arakhlo.", lblKinds: "So sas o xulaj:", church: "monastìra vaj Mitropolìa",
     boyar: "boiàri vaj rajo", free: "slobode gavutne (moșneni)", state: "them", mixed: "xamime", unclear: "na žanel pes", toggle: "Sikav vaj garav pe màpa", todayBorders: "granìce adivesutne",
     osm: "OpenStreetMap (e màpa adivesutni)", pointless: "{n} andar {all} gava naj pe màpa", mapLabel: "E màpa e gavenqi andar o 1831", loading: "Ladel pes…", error: "E dàte našti ladile pes ({e}).",
@@ -129,7 +125,7 @@ export const I18N = {
   },
   he: {
     tagline: "מי החזיק באדמת הכפר הזה בשנת 1831?", research: "מחקר היסטורי, לא הוכחת בעלות. מוצג כאן מה שכתוב במפקד משנת 1831, והדבר אינו מקנה היום זכות לאיש.",
-    scopeSample: "לעת עתה פורסמה רק דוגמה: {n} שורות מן המפקד, {units}.", scopeAll: "מקומי, לא פורסם: הטבלה כולה, {n} שורות.", lblSearch: "חיפוש כפר, אחוזה או מחזיק",
+    lblSearch: "חיפוש כפר, אחוזה או מחזיק",
     phSearch: "לדוגמה Sălciile, Văcărescu, Jilava", noResult: "לא נמצא דבר.", lblKinds: "סוג המחזיק:", church: "מנזר או מטרופוליה", boyar: "בויאר או נושא משרה", free: "איכרים חופשיים (moșneni)",
     state: "המדינה", mixed: "מעורב", unclear: "לא ברור", toggle: "הצגה או הסתרה במפה", todayBorders: "הגבולות של היום", osm: "רקע OpenStreetMap (מפה של ימינו)",
     pointless: "ל־{n} מתוך {all} כפרים אין נקודה במפה", mapLabel: "מפת הכפרים של 1831", loading: "טוען…", error: "לא ניתן לטעון את הנתונים ({e}).",

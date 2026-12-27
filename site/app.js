@@ -4,9 +4,6 @@ import { I18N } from "./i18n.js";
 
 const $ = (id) => document.getElementById(id);
 const L = window.L, SiteLang = window.SiteLang;
-// The whole table is not public. ?data=local shows what `builders/build.py --local` wrote, and only on the maker's own computer.
-const LOCAL = ["localhost", "127.0.0.1"].includes(location.hostname) && new URLSearchParams(location.search).get("data") === "local";
-const DATA = LOCAL ? "../store/site-data/" : "data/";
 const el = (tag, props = {}, ...children) => { const e = Object.assign(document.createElement(tag), props); e.append(...children.filter((c) => c != null)); return e; };
 const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 
@@ -208,7 +205,6 @@ function translate() {
   document.title = `Ocina · ${t("tagline")}`;
   $("map").setAttribute("aria-label", t("mapLabel"));
   if (!data) return;
-  $("scope").textContent = t(index.scope === "all" ? "scopeAll" : "scopeSample", { n: number(index.rows), units: data.districts.map((d) => `${unitName(d)} (${nameOf(data.places.get(d.in))})`).slice(0, 3).join(", ") });
   const link = (text, href) => el("a", { href, rel: "noopener" }, text), credits = Object.values(data.sources).flatMap((s, i) => [i ? "; " : "", link(s.title, s.url), " (", s.licence_url ? link(s.licence, s.licence_url) : s.licence, ")"]);
   $("footer").replaceChildren(t("footer"), " ", ...credits, ". ", link(t("report"), "https://github.com/costinfl/ocina/issues/new"), " · ", link("GitHub", "https://github.com/costinfl/ocina"));
   drawLegend();
@@ -219,7 +215,7 @@ async function main() {
   SiteLang.mount($("lang-menu"), (code) => { lang = code; translate(); drawLines(); drawCard(); remember(); });
   translate();
   $("footer").textContent = t("loading");
-  const get = async (path) => { const r = await fetch(DATA + path); if (!r.ok) throw new Error(`${path}: ${r.status}`); return r.json(); };
+  const get = async (path) => { const r = await fetch("data/" + path); if (!r.ok) throw new Error(`${path}: ${r.status}`); return r.json(); };
   try {
     index = await get("index.json");
     data = model(await Promise.all(index.files.map(async (f) => ({ ...(await get(f.path)), what: f.what }))));
