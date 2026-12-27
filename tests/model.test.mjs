@@ -1,0 +1,35 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { KINDS, kindOf, kindOfPlace, model } from "../site/model.js";
+
+const read = (p) => JSON.parse(readFileSync(new URL(`../site/data/${p}`, import.meta.url), "utf8"));
+const data = model(read("index.json").files.map((f) => ({ ...read(f.path), what: f.what })));
+
+test("Sălciile: the holder as printed, and our reading with its words", () => {
+  const p = data.places.get("siruta:135155"), [e] = p.estates;
+  assert.equal(e.held.asPrinted, "Luminăția sa beizadea Costache Caragea");
+  assert.deepEqual([p.kind, e.kind.by, e.kind.words], ["boyar", "words", ["Luminăția sa", "beizadea"]]);
+  assert.equal(e.counted.families, 200);
+});
+test("one row with two villages is one estate at both; the one without a point has none", () => {
+  const a = data.places.get("siruta:100772"), b = data.places.get("h:sat-colacu-plasa-jilava-ialomita");
+  assert.equal(a.estates[0], b.estates[0]); assert.equal(b.coord, undefined); assert.deepEqual(b.printed, ["Colacu"]);
+});
+test("one name in two rows stays two holders", () => {
+  const held = [...data.estates.values()].filter((e) => e.held.asPrinted === "biv vel ban Barbu Văcărescu");
+  assert.equal(held.length, 2); assert.ok(held.every((e) => !("holder" in e.held)));
+});
+test("every village is in the list of a plasă", () => assert.equal(new Set(data.districts.flatMap((d) => d.villages)).size, data.villages.length));
+test("the colour: our reading, else the printed kind, else unclear; a disagreement is said", () => {
+  const free = { kind: "free" }, boyar = { kind: "boyar" }, both = { kind: "mixed", of: ["boyar", "free"] }, none = { kind: "unclear" };
+  const got = (read, printed) => { const k = kindOf({ read, printed }); return [k.kind, k.by, k.disagree]; };
+  assert.deepEqual(got(boyar, undefined), ["boyar", "words", false]);
+  assert.deepEqual(got(boyar, free), ["boyar", "words", true]);
+  assert.deepEqual(got(both, free), ["mixed", "words", false]);
+  assert.deepEqual(got(none, free), ["free", "census", false]);
+  assert.deepEqual(got(undefined, undefined), ["unclear", "none", false]);
+  const place = (...kinds) => kindOfPlace(kinds.map((kind) => ({ kind: { kind } })));
+  assert.deepEqual([place("boyar", "unclear"), place("boyar", "free"), place("unclear"), place("mixed")], ["boyar", "mixed", "unclear", "mixed"]);
+  for (const v of data.villages) assert.ok(KINDS.includes(v.kind));
+});

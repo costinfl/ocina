@@ -1,0 +1,11 @@
+{"format":1,
+"sources":{"wikidata":{"title":"Wikidata","url":"https://www.wikidata.org","licence":"CC0 1.0","licence_url":"https://creativecommons.org/publicdomain/zero/1.0/","changes":"Names that only repeat the Romanian one are left out."}},
+"entities":[
+{"id":"h:judet-ialomita","level":"county","type":"județ","names":[{"name":"Ialomița","lang":"ro"}]},
+{"id":"siruta:100772","level":"village","type":"sat","names":[{"name":"Patru Frați","lang":"ro"}],"coord":[44.73672,26.47059]},
+{"id":"siruta:100889","level":"village","type":"sat","names":[{"name":"Armășești","lang":"ro"}],"coord":[44.74972,26.5825]},
+{"id":"siruta:100905","level":"village","type":"sat","names":[{"name":"Malu Roșu","lang":"ro"},{"name":"Rădulești","lang":"ro"}],"coord":[44.78088,26.57945]},
+{"id":"siruta:102730","level":"village","type":"sat","names":[{"name":"Moldoveni","lang":"ro"}],"coord":[44.7167,26.5]},
+{"id":"siruta:103988","level":"village","type":"sat","names":[{"name":"Slătioarele","lang":"ro"}],"coord":[44.78615,26.51694]},
+{"id":"siruta:135155","level":"village","type":"sat","names":[{"name":"Sălciile","lang":"ro"}],"coord":[44.81651,26.49246]}
+]}

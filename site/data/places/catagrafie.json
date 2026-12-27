@@ -1,0 +1,7 @@
+{"format":1,
+"sources":{"catagrafie1831":{"title":"Catagrafia obștească a Țării Românești din 1831, ed. I. Donat, I. Pătroiu, D. Ciobotea, Craiova, 1999","url":"https://archive.org/details/catagrafia-tarii-romanesti-din-1831","credit":"Ion Donat, Ion Pătroiu, Dinică Ciobotea","licence":"CC0 1.0","licence_url":"https://creativecommons.org/publicdomain/zero/1.0/","changes":"Only which village was in which plasă and county was read; places matched to today's by name and position."}},
+"entities":[
+{"id":"h:plasa-jilava-ialomita","level":"district","type":"plasă","names":[{"name":"Jilava","lang":"ro"}],"in":"h:judet-ialomita"},
+{"id":"h:sat-barbulesti-cu-surugii-ot-posta-urziceni-plasa-jilava-ialomita","level":"village","type":"sat","names":[{"name":"Bărbulești cu Surugii ot poșta Urziceni","lang":"ro"}]},
+{"id":"h:sat-colacu-plasa-jilava-ialomita","level":"village","type":"sat","names":[{"name":"Colacu","lang":"ro"}]}
+]}

@@ -1,0 +1,36 @@
+{
+ "format": 1,
+ "scope": "sample",
+ "rows": 9,
+ "hotar": "2026-12-27T18:00:50Z",
+ "files": [
+  {
+   "path": "catagrafie/1831.json",
+   "what": "estates"
+  },
+  {
+   "path": "places/wikidata.json",
+   "what": "places"
+  },
+  {
+   "path": "places/rohgis.json",
+   "what": "places"
+  },
+  {
+   "path": "places/catagrafie.json",
+   "what": "places"
+  },
+  {
+   "path": "base/water.json",
+   "what": "water"
+  },
+  {
+   "path": "base/today.json",
+   "what": "today"
+  },
+  {
+   "path": "ohm/borders-today.json",
+   "what": "today"
+  }
+ ]
+}

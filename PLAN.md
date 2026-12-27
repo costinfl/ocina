@@ -18,9 +18,12 @@
 ### 1. The census of 1831
 - [x] Read the tables and match the villages to Hotar
 - [ ] **Decide what may be published** ([NOTICE.md](NOTICE.md))
-- [ ] Builder: the table in `store/1831/holdings.csv` → claims, with tests
-- [ ] Site: map of a county coloured by kind of holder; card of a village with estate, holder as printed, families, source
+- [x] Builder: the table → estates and claims, with tests; the sample to `site/data/`, the whole table only to `store/`
+- [x] The kind of holder, read by rules from the words of the source (`builders/tables/kinds.csv`)
+- [x] Site: map of a county coloured by kind of holder; card of a village with estate, holder as printed, families, source
 - [ ] The rows marked `check`, compared with the page
+- [ ] Switch on GitHub Pages (prepared in `.github/workflows/pages.yml`)
+- [ ] Crimean Tatar, Romani and the other translations read by a speaker
 
 ### 2. Holders
 - [ ] Split `owner_as_printed` into holders, with rank and relation
@@ -36,4 +39,3 @@
 
 ## Open questions
 - Is the name free? It has not been checked.
-- Coloured by kind of holder: which kinds, when most rows do not state one and it must be read from the holder's name?

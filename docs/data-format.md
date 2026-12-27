@@ -1,6 +1,6 @@
 # Data format
 
-**Proposed version 1, waiting for the owner's yes. Nothing is built on it yet.** It follows Hotar: things, and dated **claims** about them, each
+Version 1, agreed with the owner on 2026-12-27. `site/model.js` is the reference reader. It follows Hotar: things, and dated **claims** about them, each
 with a source. Sources that disagree are all kept; a gap stays a gap.
 
 ## Estates
@@ -23,15 +23,19 @@ Every claim has `estate`, `claim`, `src`, and dates as in [Hotar](https://github
     { "claim": "lies", "estate": "o:1831-plasa-jilava-ialomita-5", "place": ["siruta:100772", "h:sat-colacu-plasa-jilava-ialomita"], "asPrinted": ["Patru Frați", "Colacu"], ... }
     { "claim": "held", "estate": "o:1831-plasa-jilava-ialomita-5", "asPrinted": "biv vel ban Barbu Văcărescu", ... }
     { "claim": "counted", "estate": "o:1831-plasa-jilava-ialomita-5", "families": 142, "labourers": 34, ... }
-    { "claim": "kind", "estate": "o:1831-plasa-jilava-ialomita-5", "kind": "boyar", "words": ["biv vel ban"], "rule": "rank", "src": ["ocina-rules"], ... }
+    { "claim": "kind", "estate": "o:1831-plasa-jilava-ialomita-5", "kind": "boyar", "words": ["biv vel ban"], "rule": ["rank"], "src": ["ocina-rules"], ... }
 
 - **lies**: in these places of Hotar. The builder follows `moved` and `absorbed`; the id in the table is kept in `was` if it changed. If an old
   id has several new ones, all are given, with `check: ["place"]`.
-- **held**: by whom, in the words of the source, the whole cell in one piece. There is no holder id in phase 1.
+- **held**: by whom, in the words of the source, the whole cell in one piece. `tenure: "de-a valma"` if it says
+  that the land was held undivided. There is no holder id in phase 1.
 - **counted**: families and labourers of the whole row, all its villages together. They are never divided among the villages.
 - **kind**: what kind of holder. There are up to two, and they can disagree:
-  - `src: ["catagrafie1831"]`: the kind the census prints, where it does (`boierească` → `boyar`, `mănăstirească` → `church`, `megieșească` → `free`);
-  - `src: ["ocina-rules"]`: our reading of the holder's words, with the `words` it rests on and the `rule`.
+  - `src: ["catagrafie1831"]`: the kind the census prints, where it does (`boierească` → `boyar`, `mănăstirească` → `church`, `megieșească` → `free`), with its
+    word in `asPrinted`;
+  - `src: ["ocina-rules"]`: our reading of the holder's words, with the `words` it rests on and, for each of them, its `rule` in
+    `builders/tables/kinds.csv`, where the limits of each rule are written.
+  - `of`: the kinds of a `mixed` one.
 - `check` stands on the claim or name it is about: `owner` on **held** and on our **kind**, `estate` on the name. It is copied from the table and only
   leaves when it leaves the table.
 
@@ -41,14 +45,14 @@ secularisation of 1863, the expropriations of 1864, 1921 and 1945, 1949).
 
 ## Kinds of holder
 
-| `kind` | Read from | Colour of a village |
+| `kind` | Read from | A village is this colour |
 |---|---|---|
-| `church` | monastery, schit, metoh, church, bishopric, Metropolis | |
-| `boyar` | a rank or office, held or former (*biv*), a wife's title (*clucereasa*), *boieri* | |
-| `free` | *moșneni*, *megiași*, "trei moși" | |
-| `state` | *Stăpânirea*, the principality | |
+| `church` | monastery, schit, metoh, church, bishopric, Metropolis | if its estates name only this kind; an `unclear` one beside it changes nothing |
+| `boyar` | a rank or office, held or former (*biv*), a wife's title (*clucereasa*), *boieri*; an officer (*polcovnic*); princes and their families as private holders (rule `princely`) | the same |
+| `free` | *moșneni*, *megiași*, "trei moși" | the same |
+| `state` | *Stăpânirea*, the principality | the same |
 | `mixed` | two or more of the above in one row | also when a village lies on estates of different kinds |
-| `unclear` | none of the above | also when the holder is missing |
+| `unclear` | none of the above; also schools, hospitals, trusts, towns (rule `institution`) | also when the holder is missing |
 
 - **A name alone is no evidence**: a known boyar surname without a rank is `unclear`. A priest is not `church`, and a monastery named after a prince is not `state`.
 - `partly: true`: some holders of the row have no word that tells their kind.
@@ -67,7 +71,8 @@ secularisation of 1863, the expropriations of 1864, 1921 and 1945, 1949).
 |---|---|
 | `index.json` | `format`, `scope` (`sample` or `all`, shown on the page), the Hotar data it was built with, the files |
 | `catagrafie/1831.json` | `sources`, `entities` (estates), `claims` |
-| `places.json` | only the places and units used: id, name, and the coordinates **copied from Hotar**, with their source and licence. A place without them is listed under its plasă as "not on the map" |
+| `places/*.json` | only the places and units used: id, name, and the coordinates **copied from Hotar**, one file for each of Hotar's sources, because their licences differ. A place without `coord` is listed under its plasă as "without a point" |
+| `base/`, `ohm/` | rivers and today's borders, copied from Hotar as they are |
 
 The builder reads `data/1831/` and writes `site/data/`. Only with `--local` does it read `store/` and write `store/site-data/`; there is no way
 to make it write the whole table to `site/`, and a test checks that every published row is in the sample.

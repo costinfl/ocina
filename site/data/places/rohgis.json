@@ -1,0 +1,6 @@
+{"format":1,
+"sources":{"rohgis":{"title":"RoHGIS, Baza de date geospațiale a așezărilor din Vechiul Regat, 1904–1913","url":"https://rohgis.ro","file":"https://gitlab.com/m8ro/rohgis","licence":"CC BY 4.0","licence_url":"https://creativecommons.org/licenses/by/4.0/","changes":"Converted from CSV; commune codes turned into dated claims for 1904."}},
+"entities":[
+{"id":"rohgis:001671","level":"village","type":"sat","names":[{"name":"Jilavele de Sus","lang":"ro"}],"coord":[44.7688,26.5305]},
+{"id":"rohgis:001672","level":"village","type":"sat","names":[{"name":"Jilavele de Jos","lang":"ro"}],"coord":[44.7584,26.5342]}
+]}
