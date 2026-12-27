@@ -2,8 +2,8 @@
 
 Read PLAN.md, NOTICE.md and docs/ before changing anything.
 
-- **Never commit `store/`**, or anything made from the whole table of 1831, unless NOTICE.md says that it may be published. Only the owner
-  decides that, in the conversation. This holds for workflow artifacts, logs, issues, test fixtures and the site too.
+- **Never commit `store/`**, or anything made from a source that NOTICE.md does not list as published. Only the owner decides that, in the
+  conversation. This holds for workflow artifacts, logs, issues, test fixtures and the site too. The table of 1831 is published (`data/1831/`).
 - Never put page images or passages of a book in the repository.
 - Places are Hotar's ids; follow `moved` and `absorbed` first (docs/hotar.md). Never invent coordinates.
 - Keep `owner_as_printed` unchanged, except to correct a misreading against the page. Interpretation is a separate claim.

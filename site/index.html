@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ocina</title>
+<meta name="description" content="Cine ținea moșiile satelor din Țara Românească în 1831.">
+<script src="theme.js"></script>
+<script src="lang.js"></script>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main>
+  <header>
+    <div class="top"><h1>Ocina</h1><span class="tools"><button class="theme-toggle" type="button"></button><span id="lang-menu"></span></span></div>
+    <p data-i18n="tagline"></p>
+    <p class="research" data-i18n="research"></p>
+  </header>
+  <div class="search">
+    <label for="q" data-i18n="lblSearch"></label>
+    <input id="q" type="search" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list" data-i18n-placeholder="phSearch">
+    <ul id="results" role="listbox" hidden></ul>
+  </div>
+  <section id="card" aria-live="polite"></section>
+  <footer id="footer"></footer>
+</main>
+<section id="map-side">
+  <div id="map" role="application"></div>
+  <div id="legend">
+    <div class="row"><strong>1831</strong><span data-i18n="lblKinds"></span><span id="kinds" role="group"></span></div>
+    <div class="row small"><span class="key line"><i></i><span data-i18n="todayBorders"></span></span><span id="pointless"></span><label class="check"><input type="checkbox" id="osm"><span data-i18n="osm"></span></label></div>
+  </div>
+</section>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

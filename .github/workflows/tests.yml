@@ -1,0 +1,31 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4      # Hotar's data at the version that site/data was built with; to follow Hotar, change it and run builders/build.py
+        with:
+          repository: costinfl/hotar
+          ref: de372bec317cb58c623b33ff65f1d2a7b7bcd110
+          path: .hotar
+          sparse-checkout: site/data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: python tools/check.py data/1831/holdings.csv .hotar/site/data
+      - run: python -m unittest discover tests
+        env:
+          OCINA_HOTAR: ${{ github.workspace }}/.hotar/site/data
+      - run: node --test tests/*.test.mjs

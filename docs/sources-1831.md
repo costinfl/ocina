@@ -8,7 +8,7 @@ How the villages were read and matched: [Hotar's notes](https://github.com/costi
 
 ## What was read
 
-3,550 rows in 18 counties and 160 plăși and plaiuri. Only plasa Jilava is published here, as a sample; see [NOTICE.md](../NOTICE.md).
+3,550 rows in 18 counties and 160 plăși and plaiuri. They are in `data/1831/holdings.csv`; see [NOTICE.md](../NOTICE.md).
 
 - **Holders**: each was read twice and joined word by word. 3,538 rows have one; in 705 the readings differ, mostly by a letter, and
   the row says `owner` in `check`. They have not been compared with the page by a person.

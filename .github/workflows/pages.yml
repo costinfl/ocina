@@ -1,0 +1,39 @@
+name: Deploy the site to GitHub Pages (off)
+
+# Prepared and not switched on. To switch it on, the owner:
+# 1. chooses "GitHub Actions" as the source in the settings of Pages, and sets the repository variable PAGES_ON to true;
+# 2. runs this by hand, or adds `push: { branches: [main] }` below.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: vars.PAGES_ON == 'true' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest tests.test_build.Published.test_the_site_has_every_row_and_no_other_file
+      - run: node --test tests/*.test.mjs
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+          name: github-pages-${{ github.run_attempt }}
+      - id: deployment
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}

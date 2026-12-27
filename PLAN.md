@@ -2,7 +2,7 @@
 
 ## Agreed
 
-- A separate app beside Hotar and Meridian, using Hotar's place ids. Working name: Ocina.
+- A separate app beside Hotar and Meridian, using Hotar's place ids. The name is Ocina.
 - From 1775, where sources exist, to 1949. No living people, no restitution.
 - Stack as in Hotar: Python builders, static files, Leaflet, GitHub Actions, GitHub Pages. No server.
 
@@ -17,10 +17,13 @@
 
 ### 1. The census of 1831
 - [x] Read the tables and match the villages to Hotar
-- [ ] **Decide what may be published** ([NOTICE.md](NOTICE.md))
-- [ ] Builder: the table in `store/1831/holdings.csv` → claims, with tests
-- [ ] Site: map of a county coloured by kind of holder; card of a village with estate, holder as printed, families, source
+- [x] Decide what may be published: the whole table ([NOTICE.md](NOTICE.md))
+- [x] Builder: the table → estates and claims, with tests; `data/1831/holdings.csv` → `site/data/`
+- [x] The kind of holder, read by rules from the words of the source (`builders/tables/kinds.csv`)
+- [x] Site: map of a county coloured by kind of holder; card of a village with estate, holder as printed, families, source
 - [ ] The rows marked `check`, compared with the page
+- [ ] Switch on GitHub Pages (prepared in `.github/workflows/pages.yml`)
+- [ ] Crimean Tatar, Romani and the other translations read by a speaker
 
 ### 2. Holders
 - [ ] Split `owner_as_printed` into holders, with rank and relation
@@ -35,5 +38,4 @@
 - [ ] Agree what Meridian reads, as in Hotar's `docs/meridian.md`
 
 ## Open questions
-- Is the name free? It has not been checked.
-- Coloured by kind of holder: which kinds, when most rows do not state one and it must be read from the holder's name?
+None now.
