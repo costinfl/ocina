@@ -1,0 +1,10 @@
+id,district,no,villages,places,place_match,estate,estate_kind,tenure,owner_as_printed,families,labourers,scan,check
+c1831:plasa-jilava-ialomita-1,h:plasa-jilava-ialomita,1,Sălciile,siruta:135155,name,,,,Luminăția sa beizadea Costache Caragea,200,38,127,
+c1831:plasa-jilava-ialomita-2,h:plasa-jilava-ialomita,2,Slătioarele,siruta:103988,name,,,,căminăreasa Anica Băbeanca,80,7,127,
+c1831:plasa-jilava-ialomita-3,h:plasa-jilava-ialomita,3,Jilava de Sus,rohgis:001671,spelling,,,,biv vel ban Barbu Văcărescu,225,19,127,
+c1831:plasa-jilava-ialomita-4,h:plasa-jilava-ialomita,4,Jilava de Jos,rohgis:001672,spelling,,,,biv vel logofăt Alexandru Filipescu,60,13,127,
+c1831:plasa-jilava-ialomita-5,h:plasa-jilava-ialomita,5,Patru Frați; Colacu,siruta:100772; h:sat-colacu-plasa-jilava-ialomita,name; ,,,,biv vel ban Barbu Văcărescu,142,34,127,
+c1831:plasa-jilava-ialomita-6,h:plasa-jilava-ialomita,6,Moldovenii,siruta:102730,spelling,,,,biv vel logofăt Alexandru Filipescu,184,33,127,
+c1831:plasa-jilava-ialomita-7,h:plasa-jilava-ialomita,7,Răduleștii,siruta:100905,spelling,,,,clucereasa Elenca Dudeasca,9,2,127,
+c1831:plasa-jilava-ialomita-8,h:plasa-jilava-ialomita,8,Armășești,siruta:100889,name,,,,"preotul popa Damaschin, slugerul Nicolae Blehan, șetrar Dumitrache Sorescu și Dumitrache Ranete cu cetașii săi",37,6,127,
+c1831:plasa-jilava-ialomita-9,h:plasa-jilava-ialomita,9,Bărbulești cu Surugii ot poșta Urziceni,h:sat-barbulesti-cu-surugii-ot-posta-urziceni-plasa-jilava-ialomita,,,,,căminarul Iordache Arion,120,20,127,

@@ -1,0 +1,38 @@
+# The census of Wallachia, 1831
+
+I. Donat, I. Pătroiu, D. Ciobotea, *Catagrafia obștească a Țării Românești din 1831*, Craiova, 1999
+([scan](https://archive.org/details/catagrafia-tarii-romanesti-din-1831)). The originals burned in 1944, except those of Dolj; the editors
+rebuilt the tables from the state archives. For each village they give the estate, its kind, how it was held, by whom, the families and the labourers.
+
+How the villages were read and matched: [Hotar's notes](https://github.com/costinfl/hotar/blob/main/docs/sources-1831.md).
+
+## What was read
+
+3,550 rows in 18 counties and 160 plăși and plaiuri. Only plasa Jilava is published here, as a sample; see [NOTICE.md](../NOTICE.md).
+
+- **Holders**: each was read twice and joined word by word. 3,538 rows have one; in 705 the readings differ, mostly by a letter, and
+  the row says `owner` in `check`. They have not been compared with the page by a person.
+- **Families**: the numbers of about 1,900 rows were compared with the page image. In 82 of the 145 plăși with a printed total the sum is exactly
+  that total, and in 129 it is within 2%. What remains is mostly rows without numbers in the book, or misprints in it.
+- **Known oddities**: misprints are kept as printed. One village of plaiul Dâmbovița has 1391 families, where the total
+  of the plai leaves room for 141. The printed 121 labourers of plasa Telega are those of its last village.
+
+## What it can and cannot say
+
+- It names the holder in 1831, and often the rank or office, the wife or heirs (*casa răposatului…*), and the number of ancestral
+  shares (*trei moși*) of free peasants.
+- It gives no area, no boundary, no way of acquiring, and no share.
+- One person appears in many spellings and ranks. Joining them is the work of phase 2.
+
+## Later sources to look for
+
+| When | What |
+|---|---|
+| before 1831 | documents of sale and inheritance; *Documente privind istoria României*; genealogies |
+| 1838, 1845, 1854 | the later censuses, in the state archives |
+| 1863 | the secularisation of monastery land |
+| 1864 | the rural law: lists of peasants given land, by estate |
+| c. 1900 | *Marele dicționar geografic*, already used in Hotar, often names the owner of an estate |
+| 1921, 1945, 1949 | the lists of the expropriations |
+
+None of these has been checked yet for access or licence. Moldavia, Transylvania, Bukovina, Bessarabia and Dobrogea need sources of their own.
