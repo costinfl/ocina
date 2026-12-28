@@ -3,6 +3,7 @@
 A form is `Given Surname:office`, the office as in offices.csv; `wife of` before it for a woman who is named by her husband's office (clucereasa). Names are compared
 without diacritics, without the article of the surname (Drugănescu, Drugănescul), and with one spelling of a given name. The kin of the one who is
 named are joined to nobody. Without an office, a title as printed (cocoana), only where a source tells who it is.
+A surname alone with an office only where the table has it so. `?` after the office: this form is doubtful, the others are not.
 `unsure`: yes, if the whole join is doubtful; the note says why. `was`: ids of people who turned out to be this one."""
 import csv, re
 from pathlib import Path
@@ -18,26 +19,30 @@ def key(name):
     """lancu Otetelișanul → iancu otetelisan. Signs, and one letter after the surname, are dirt of the scan."""
     words = [w.strip(".,") for w in re.sub(r"[^\w\s.-]", "", fold(name)).lower().split() if w[0].isalpha()]
     if len(words) == 3 and len(words[2]) == 1: words.pop()
-    if len(words) < 2: return ""
+    if not words: return ""
     first = re.sub(r"^l(?=ancu|on|oan|ord|en[ae]|an[ea])", "i", words[0]).replace("gliit", "ghit")
-    return " ".join([GIVEN.get(first, first), *words[1:-1], re.sub(r"(?<=\w\w\w)(?:ul|u)$", "", words[-1]).replace("gliic", "ghic")])
+    return " ".join([*([GIVEN.get(first, first)] if len(words) > 1 else []), *words[1:-1], re.sub(r"(?<=\w\w\w)(?:ul|u)$", "", words[-1]).replace("gliic", "ghic")])
 
 
 BY = {}
 for r in ROWS:
     for f in r["forms"].split("|"):
         name, _, office = f.rpartition(":")
-        if BY.setdefault((key(name), office), r) is not r: raise SystemExit(f"people.csv: {f} is in two rows")
+        sure = not (r["unsure"] or office.endswith("?"))
+        if BY.setdefault((key(name), office.rstrip("?")), (r, sure))[0] is not r: raise SystemExit(f"people.csv: {f} is in two rows")
 
 
 def find(h):
     """The fields that a mention gets: { holder, unsure? }, or nothing."""
     if "name" in h.get("unsure", []) or re.match(r"(nepo[tț]|fii|frați|moștenitor|clironom)", h["text"], re.I): return {}
     for o in h.get("office", []):
-        if r := BY.get((key(h.get("name", "")), "wife of " * ("wife" in o) + o["name"])): return {"holder": r["id"], **({"unsure": [*h.get("unsure", []), "holder"]} if r["unsure"] else {})}
+        if hit := BY.get((key(h.get("name", "")), "wife of " * ("wife" in o) + o["name"])): return joined(h, *hit)
     for title in h.get("title", []):
-        if r := BY.get((key(h.get("name", "")), title)): return {"holder": r["id"]}
+        if hit := BY.get((key(h.get("name", "")), title)): return joined(h, *hit)
     return {}
+
+
+def joined(h, r, sure): return {"holder": r["id"], **({} if sure else {"unsure": [*h.get("unsure", []), "holder"]})}
 
 
 def entities(used): return [{"id": r["id"], "type": "person", "names": [{"name": r["name"], "lang": "ro"}], "note": r["note"], **({"was": r["was"].split("|")} if r["was"] else {})} for r in ROWS if r["id"] in used]

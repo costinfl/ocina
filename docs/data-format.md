@@ -92,6 +92,7 @@ changes and is never reused. The joins are written one by one in `builders/table
 
 - A woman named by her husband's office is a person of her own (`wife of clucer` in the table), not joined to him.
 - One name with two offices is two people, until the owner says otherwise (Grigore Ghica, *domn* and *cneaz*; Alecu Ghica, *spătar* and *vornic*, doubtful).
+- A surname and an office without a given name: only where the owner approves that row, and doubtful. `?` after the office of a form (`Văcărescu:ban?`) puts `unsure: ["holder"]` on the mentions of this form alone.
 - Doubtful, so joined with `unsure: ["holder"]` on every mention (`unsure` in the table): a lower office in counties that do not touch, a grade that differs,
   dead (*răposat*) in one row but not in another, the house (*casa*) in one row and the person in another.
 - Not joined: a surname that differs by a letter (unless the owner calls it a misreading, as *Gluca* for *Ghica*), a name without an office.
