@@ -85,6 +85,11 @@ changes and is never reused. The joins are written one by one in `builders/table
 
 `name` is the usual name today, given by us; the book's spelling is in the mentions.
 
+### People
+
+`holders/people.json` has one entity for each person who is joined: `{ "id": "o:pers-grigore-ghica-domn", "type": "person", "names", "note" }`; `note` is the reason. The joins are in
+`builders/tables/people.csv`: a given name, a surname and an office together, never a name alone. The owner approves each. Every other person is a mention without `holder`.
+
 ## Kinds of holder
 
 | `kind` | Read from | A village is this colour |
@@ -103,7 +108,7 @@ changes and is never reused. The joins are written one by one in `builders/table
 ## Rules
 
 1. `asPrinted` keeps the source's words. Who that is, is a separate claim that can be wrong and be corrected.
-2. Two people of one name are not merged without a source that says so.
+2. Two people of one name are not merged without a source that says so, or the owner's decision, with its reason.
 3. "held" in 1831 says who the census names as holder. It does not say how, since when, or where the boundary was.
 4. No area or boundary is drawn unless a source has one.
 
@@ -114,6 +119,7 @@ changes and is never reused. The joins are written one by one in `builders/table
 | `index.json` | `format`, the number of rows, the Hotar data it was built with, the files |
 | `catagrafie/1831.json` | `sources`, `entities` (estates), `claims` |
 | `holders/churches.json` | the monasteries, churches and bishoprics that the holders are joined to |
+| `holders/people.json` | the people that the owner has joined |
 | `places/*.json` | only the places and units used: id, name, and the coordinates **copied from Hotar**, one file for each of Hotar's sources, because their licences differ. A place without `coord` is listed under its plasă as "without a point" |
 | `base/`, `ohm/` | rivers and today's borders, copied from Hotar as they are |
 

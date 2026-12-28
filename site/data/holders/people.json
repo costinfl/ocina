@@ -1,0 +1,5 @@
+{"format":1,
+"sources":{"ocina-rules":{"title":"Ocina: the holders and their kind, read from the words of the source by rules","url":"https://github.com/costinfl/ocina/tree/main/builders","licence":"CC0 1.0","licence_url":"https://creativecommons.org/publicdomain/zero/1.0/"}},
+"entities":[
+{"id":"o:pers-grigore-ghica-domn","type":"person","names":[{"name":"Grigore Ghica, fost domn","lang":"ro"}],"note":"The same former prince: the census calls him vodă or domn, and in Ilfov cneaz, the Russian word (the owner decided on 2026-12-28)"}
+]}

@@ -3,7 +3,7 @@
 One row of the census is one estate, with up to six claims: where it lies, who held it (as printed), how many people were counted, the
 kind of holder that the census prints, and what we read from the holder's words: the kind (kinds.py) and each holder (holders.py)."""
 import csv, sys
-import churches, holders, kinds
+import churches, holders, kinds, people
 from common import ROOT, write
 sys.path.insert(0, str(ROOT / "tools"))
 from check import problems, split
@@ -48,9 +48,10 @@ def claims_of(r, estate, hotar):
 
 
 def joined(split, district):
-    """The churches among the holders get the id of the one that is meant (churches.py). People are not joined."""
+    """Churches (churches.py), and the few people that people.py joins, get the id of the one that is meant."""
     for h in split["holders"]:
         if h["type"] == "church": h.update(churches.find(h, district))
+        elif h["type"] == "person": h.update(people.find(h))
     return split
 
 
@@ -66,6 +67,6 @@ def build(rows, out, hotar):
         claims += claims_of(r, id_, hotar)
     write(out / "catagrafie/1831.json", {"format": 1, "sources": SOURCES}, entities=entities, claims=claims)
     named = {h["holder"] for c in claims if c["claim"] == "holders" for h in c["holders"] if "holder" in h}
-    write(out / "holders/churches.json", {"format": 1, "sources": {"ocina-rules": SOURCES["ocina-rules"]}}, entities=churches.entities(named))
+    for name, table in ("churches", churches), ("people", people): write(out / f"holders/{name}.json", {"format": 1, "sources": {"ocina-rules": SOURCES["ocina-rules"]}}, entities=table.entities(named))
     used = {p for c in claims if c["claim"] == "lies" for p in c["place"]} | {e["district"] for e in entities}
-    return [{"path": "catagrafie/1831.json", "what": "estates"}, {"path": "holders/churches.json", "what": "holders"}], used
+    return [{"path": "catagrafie/1831.json", "what": "estates"}, {"path": "holders/churches.json", "what": "holders"}, {"path": "holders/people.json", "what": "holders"}], used

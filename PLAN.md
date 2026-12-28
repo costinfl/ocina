@@ -29,7 +29,7 @@
 - [x] Split `owner_as_printed` into holders, with rank and relation (`builders/holders.py`)
 - [ ] The holders marked `unsure`, looked at one by one
 - [x] Join the same monastery, church or bishopric (`builders/tables/churches.csv`); the doubtful ones are marked
-- [ ] Join the same person, or family across villages, each join with a reason
+- [ ] Join the same person, or family across villages, each join with a reason (`builders/tables/people.csv`; begun)
 - [x] Page of a holder, for the churches that are joined: its estates on the map, found by any spelling
 
 ### 3. Before and after 1831

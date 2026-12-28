@@ -134,6 +134,7 @@ function districtCard(d) {
     ...(off.length ? [el("h3", {}, `${t("offMap")} (${number(off.length)})`), note(t("noPoint")), villageList(off)] : []),
   ];
 }
+const kindOfHolder = (h) => (h.type === "church" ? "church" : "boyar");        // a person is joined only by an office
 /** A holder: its spellings, and its villages under their counties, the doubtful ones apart. */
 function holderCard(h) {
   const list = (doubt) => {
@@ -143,10 +144,10 @@ function holderCard(h) {
   };
   const sure = list(false), doubtful = list(true);
   return [
-    el("p", { className: "where" }, mark("church"), t("church")),
+    el("p", { className: "where" }, mark(kindOfHolder(h)), t(kindOfHolder(h))),
     el("p", {}, t("holderCount", { e: number(h.estates.length), v: number(h.villages.size) })),
     el("p", { className: "muted" }, t("spelled"), " ", ...[...h.printed].sort((a, b) => b[1] - a[1]).flatMap(([name, n], i) => [i ? ", " : "", quote(name), n > 1 ? ` ×${number(n)}` : ""])),
-    note(t("joinedByUs"), " ", el("a", { href: "https://github.com/costinfl/ocina/blob/main/builders/tables/churches.csv", rel: "noopener" }, t("joinTable"))),
+    note(t("joinedByUs"), " ", el("a", { href: `https://github.com/costinfl/ocina/blob/main/builders/tables/${h.type === "church" ? "churches" : "people"}.csv`, rel: "noopener" }, t("joinTable"))),
     h.note ? el("p", { className: "near", lang: "en", dir: "ltr" }, h.note) : null,
     ...(sure.length ? [el("h3", {}, t("itsVillages")), ...sure] : []),
     ...(doubtful.length ? [el("h3", {}, "⚠ ", t("joinDoubt")), ...doubtful] : []),
@@ -186,11 +187,11 @@ function readHash() {
   const now = data.places.has(id) ? id : [...data.estates.values()].flatMap((e) => Object.entries(e.lies.was ?? {})).find(([, old]) => old === id)?.[0];
   chosen = data.holders.has(holder) ? holder : now && data.places.get(now).level !== "county" ? now : null;
 }
-/** Joined holders by their name and every spelling. Villages by today's name and the printed one, plăși, estates, and the words of the holder. The same words in two rows are two results: people are not joined. */
+/** Joined holders by their name and every spelling. Villages by today's name and the printed one, plăși, estates, and the words of the holder. The same words in two rows are two results, unless people.csv joins them. */
 function entries() {
   const names = (...all) => [...new Set(all)].map((name) => ({ name }));
   return [
-    ...[...data.holders.values()].map((h) => ({ id: h.id, what: "church", title: nameOf(h), names: names(nameOf(h).replace(/^\S+ /, ""), nameOf(h), ...[...h.printed.keys()].flatMap((n) => [n, n.replace(/^\S+ /, "")])), to: h.id, where: () => t("holderCount", { e: number(h.estates.length), v: number(h.villages.size) }) })),
+    ...[...data.holders.values()].map((h) => ({ id: h.id, what: kindOfHolder(h), title: nameOf(h), names: names(nameOf(h).replace(/^\S+ /, ""), nameOf(h), ...[...h.printed.keys()].flatMap((n) => [n, n.replace(/^\S+ /, "")])), to: h.id, where: () => t("holderCount", { e: number(h.estates.length), v: number(h.villages.size) }) })),
     ...data.villages.map((p) => ({ id: p.id, what: "village", names: names(...p.names.map((n) => n.name), ...p.printed), to: p.id, where: () => p.estates.map((e) => unitName(data.places.get(e.district)))[0] })),
     ...data.districts.map((d) => ({ id: d.id, what: "unit", names: names(nameOf(d)), to: d.id, where: () => unitName(data.places.get(d.in)) })),
     ...[...data.estates.values()].flatMap((e) => {
@@ -200,7 +201,7 @@ function entries() {
   ];
 }
 function setUpSearch() {
-  const rank = { village: 3, church: 2.5, unit: 2, estate: 1, holder: 0 }; find = searcher(entries(), (e) => rank[e.what]);
+  const rank = { village: 3, church: 2.5, boyar: 2.5, unit: 2, estate: 1, holder: 0 }; find = searcher(entries(), (e) => rank[e.what]);
   const q = $("q"), box = $("results"); let found = [], active = -1, timer;
   const close = () => { box.hidden = true; active = -1; q.setAttribute("aria-expanded", "false"); q.removeAttribute("aria-activedescendant"); };
   const pick = (i) => { if (!found[i]) return; close(); q.value = (found[i].entity.title ?? found[i].name).slice(0, 80); choose(found[i].entity.to); };

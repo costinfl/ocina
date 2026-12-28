@@ -12,6 +12,10 @@
    "what": "holders"
   },
   {
+   "path": "holders/people.json",
+   "what": "holders"
+  },
+  {
    "path": "places/wikidata.json",
    "what": "places"
   },
