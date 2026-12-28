@@ -84,6 +84,12 @@ function kindPart(e) {
   if (e.read?.check && k.by === "words") out.push(note(t("kindDoubt")));
   return out;
 }
+/** The cell split into holders, where there are several. */
+function splitPart(e) {
+  const list = e.holders?.holders ?? [];
+  if (list.length < 2) return null;
+  return line("each", el("ul", { className: "each" }, ...list.map((h) => el("li", {}, mark(h.kind ?? "unclear"), el("span", { lang: "ro", dir: "ltr" }, h.text), h.unsure ? note("⚠ ", t("unsureSplit")) : null))), note(t("splitByUs")));
+}
 function estatePart(e, place) {
   const { held, counted } = e, others = [...new Set(e.lies.place)].filter((id) => id !== place.id).map((id) => data.places.get(id));
   const name = e.names[0], missing = (what) => el("span", { className: "muted" }, t(what));
@@ -92,6 +98,7 @@ function estatePart(e, place) {
     name?.check || e.check ? doubt("checkEstate") : null,
     el("dl", {},
       line("holder", ...(held ? [quote(held.asPrinted), held.tenure ? note(t("undivided")) : null, held.check ? doubt("checkOwner") : null] : [missing("noOwner")])),
+      splitPart(e),
       line("kind", ...kindPart(e)),
       line("families", counted?.families != null ? number(counted.families) : missing("notInBook"), others.length ? note(t("wholeRow")) : null),
       line("labourers", counted?.labourers != null ? number(counted.labourers) : missing("notInBook")),

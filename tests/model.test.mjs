@@ -20,6 +20,10 @@ test("one name in two rows stays two holders", () => {
   const held = [...data.estates.values()].filter((e) => e.held?.asPrinted === "biv vel ban Barbu Văcărescu");
   assert.ok(held.length > 1); assert.ok(held.every((e) => !("holder" in e.held)));
 });
+test("a row with several holders has them split, each with its own kind", () => {
+  const e = [...data.estates.values()].find((e) => e.held?.asPrinted === "stolnicul Grigorie Drugănescul și moșie megieșească stăpânită de-a valma de un moș");
+  assert.deepEqual(e.holders.holders.map((h) => h.kind), ["boyar", "free"]);
+});
 test("every village is in the list of a plasă", () => assert.equal(new Set(data.districts.flatMap((d) => d.villages)).size, data.villages.length));
 test("the colour: our reading, else the printed kind, else unclear; a disagreement is said", () => {
   const free = { kind: "free" }, boyar = { kind: "boyar" }, both = { kind: "mixed", of: ["boyar", "free"] }, none = { kind: "unclear" };

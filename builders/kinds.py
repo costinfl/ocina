@@ -8,34 +8,39 @@ from pathlib import Path
 RULES = [{**r, "find": re.compile(r["pattern"])} for r in csv.DictReader(open(Path(__file__).parent / "tables/kinds.csv", encoding="utf-8"))]
 PRINTED = {"boierească": "boyar", "mănăstirească": "church", "megieșească": "free"}     # estate_kind of the census
 KINDS = ["church", "boyar", "free", "state"]                                          # in this order in `of`
-NAMED = re.compile(r"(?:[ .]+(?:[A-Z][\w-]*|[Vv]oda|cel|spitalului|schitului|noua|a(?= S[f]))\b\.?)*")     # the name after a church: Sf. Gheorghe Nou, Mihai Vodă
-SPLIT = re.compile(r"[,;:]|\.(?= )|\b(?:si|cu|iar)\b")
-SHORT = re.compile(r"\b(?:Sf|sf|rap|Gh|Cost|Alex|sud|Al|d|C|D|G|I|N)$")          # a point after these ends no holder
-LAND = re.compile(r"\bmosi(?:a|ile)\b[^,;:]*?(?=\bstapan|\bimpart|\bmosten|\bal?e?\b)")      # "moșiile A și B stăpânite de": names of land, not of holders
+NAMED = re.compile(r"(?: *(?:S[fl]\b\.?|[A-Z][\w-]*|(?:\. )?[Vv]oda\b|cel\b|spitalului\b|schitului\b|noua\b|a(?= S[f])))*")     # the name after a church: Sf. Gheorghe Nou, Mihai Vodă
+SPLIT = re.compile(r"[,;:]|\.(?='? )|\b(?:si|cu|iar)\b|(?<= )i(?= (?!mosi|\W))")
+SHORT = re.compile(r"\b(?:Sf|sf|rap|Gh|Gr|Grig|Cost|Alex|sud|Al|d|C|D|G|I|N)$")          # a point after these ends no holder
+LAND = re.compile(r"\bmosi(?:a|ile)\b(?:[^,;:.]|\.(?! mosi))*?(?=\bstapan|\bimpart|\bmosten|(?<!-)\bal?e?\b)")      # "moșiile A și B stăpânite de": names of land, not of holders
 fold = lambda text: "".join(unicodedata.normalize("NFD", c)[0] for c in text)         # letter by letter, so that places in the text stay
 
 
 def find(text):
-    """The words that tell a kind: [start, end, rule, kind], in the order of the text; and the text without them."""
+    """The words that tell a kind: [start, end, rule, kind, end with the name], in the order of the text; and the text without them."""
     rest, found = fold(text), []
     for r in RULES:
         while m := r["find"].search(rest):
             end = m.end()
             if r["rule"] == "church": end = NAMED.match(rest, end).end()
-            found.append([m.start(), m.end(), r["rule"], r["kind"]])
+            found.append([m.start(), m.end(), r["rule"], r["kind"], end])
             rest = rest[:m.start()] + "\0" * (end - m.start()) + rest[end:]
         if r["rule"] == "boieri" and re.match(r"[A-Z]", rest): rest = rest[0].lower() + rest[1:]      # a rank at the start of the cell has a capital
         rest = re.sub(r"(?<=\brap\. )[A-Z]", lambda c: c[0].lower(), rest)
     return sorted(found), rest
 
 
+def cuts(rest):
+    """Where one holder may end and the next begin: the marks between them, in the text without the words of find()."""
+    rest = LAND.sub(lambda m: "\0" * len(m[0]), rest)
+    return [m for m in SPLIT.finditer(rest) if not (m[0] == "." and SHORT.search(rest[:m.start()]))]
+
+
 def others(text, found, rest):
     """Is there a holder without any word that tells the kind? Names around moșneni can be theirs: a list after "moșneni" or "trei moși:",
     the names before "pe trei moși", "și alți moșneni" or ", moșneni". In "Ion Popa și trei moși" the first is another holder."""
-    plain, rest = fold(text), LAND.sub(lambda m: "\0" * len(m[0]), rest)
-    cuts = [m for m in SPLIT.finditer(rest) if not (m[0] == "." and SHORT.search(rest[:m.start()]))]
+    plain, rest, marks = fold(text), LAND.sub(lambda m: "\0" * len(m[0]), rest), cuts(rest)
     unknown, before, theirs, start = 0, 0, False, 0              # holders without a word: in all, and since the last one of another kind
-    for m in [*cuts, None]:
+    for m in [*marks, None]:
         end = m.start() if m else len(rest)
         here = [f for f in found if start <= f[0] < end]
         if any(f[3] == "unclear" for f in here): return True
@@ -51,7 +56,7 @@ def read(text):
     """The kind claim's own fields: kind, of (the kinds of a mixed one), partly, words, rule."""
     found, rest = find(text)
     kinds = [k for k in KINDS if any(f[3] == k for f in found)]
-    pairs = list(dict.fromkeys((text[a:b], rule) for a, b, rule, _ in found))
+    pairs = list(dict.fromkeys((text[a:b], rule) for a, b, rule, *_ in found))
     out = {"kind": kinds[0] if len(kinds) == 1 else "mixed" if kinds else "unclear"}
     if len(kinds) > 1: out["of"] = kinds
     if kinds and others(text, found, rest): out["partly"] = True

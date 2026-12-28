@@ -26,7 +26,8 @@
 - [ ] Crimean Tatar, Romani and the other translations read by a speaker
 
 ### 2. Holders
-- [ ] Split `owner_as_printed` into holders, with rank and relation
+- [x] Split `owner_as_printed` into holders, with rank and relation (`builders/holders.py`)
+- [ ] The holders marked `unsure`, looked at one by one
 - [ ] Join the same person, family or monastery across villages, each join with a reason
 - [ ] Page of a holder: all estates on a date
 
