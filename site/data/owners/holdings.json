@@ -1,0 +1,14 @@
+{"format":1,
+"sources":{"soare1942":{"title":"Pr. Ion N. Soare, Satul Sălciile. Studiu monografic, 1942","licence":"facts, cited"}},
+"claims":[
+{"claim":"held","estate":"o:1831-plasa-jilava-ialomita-1","asPrinted":"Banul Barbu Văcărescu","from":null,"to":"1758","unsure":["from","to"],"src":["soare1942"],"page":22},
+{"claim":"held","estate":"o:1831-plasa-jilava-ialomita-1","asPrinted":"Banul Dumitrache Ghica","how":"marriage","note":"Married Maria, daughter of Barbu Văcărescu (p. 23)","from":"1758","to":"1780","unsure":["from","to"],"src":["soare1942"],"page":22},
+{"claim":"held","estate":"o:1831-plasa-jilava-ialomita-1","asPrinted":"Vornicul Moruzi","how":"marriage","note":"Ion Moruzi. Married Elena, daughter of Dumitrache Ghica; dead by August 1797","from":"1780","to":"1797","unsure":["from","to"],"src":["soare1942"],"page":24},
+{"claim":"held","estate":"o:1831-plasa-jilava-ialomita-1","asPrinted":"Beizadea Costache Caragea","holder":"o:pers-costache-caragea-beizadea","note":"Son of prince Nicolae Caragea. Married Ralița, daughter of Ion Moruzi","from":null,"to":"1826","unsure":["from","to"],"src":["soare1942"],"page":24},
+{"claim":"held","estate":"o:1831-plasa-jilava-ialomita-1","asPrinted":"Elena Bărcănescu","holder":"o:pers-elenca-barcaneasca","note":"Daughter of Costache Caragea. The year 1826 is from notes in church books","from":"1826","to":"1869","unsure":["from","holder"],"src":["soare1942"],"page":25},
+{"claim":"held","estate":"o:1831-plasa-jilava-ialomita-1","asPrinted":"Maria și Radu Oscar Eliade","how":"agreement","note":"Under age, through their guardian","from":"1869","to":"1883","src":["soare1942"],"page":25},
+{"claim":"held","estate":"o:1831-plasa-jilava-ialomita-1","asPrinted":"D. Hariton","part":"Lotul I","how":"purchase","note":"Bought together with I. Gheorghiu; the estate was then split in two","from":"1883","to":"1913","src":["soare1942"],"page":25},
+{"claim":"held","estate":"o:1831-plasa-jilava-ialomita-1","asPrinted":"Moștenitorii D. Hariton","part":"Lotul I","how":"inheritance","from":"1913","to":null,"src":["soare1942"],"page":25},
+{"claim":"held","estate":"o:1831-plasa-jilava-ialomita-1","asPrinted":"I. Gheorghiu","part":"Lotul II","how":"purchase","from":"1883","to":"1892","src":["soare1942"],"page":25},
+{"claim":"held","estate":"o:1831-plasa-jilava-ialomita-1","asPrinted":"Moștenitorii I. Gheorghiu","part":"Lotul II","how":"inheritance","from":"1892","to":null,"src":["soare1942"],"page":25}
+]}

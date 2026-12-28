@@ -34,6 +34,13 @@ class People(unittest.TestCase):
         self.assertEqual(len(set(ids) - {None}), 7)
         for a, b in ("dvornicul Alexandru Scarlat Gliica", 0), ("vel spătar Alexandru Ghica", 2), ("vel spătar Alecu Ghica", 2), ("hatmanul Dumitrache Scarlat Ghica", 6): self.assertEqual(who(a), [ids[b]], a)
 
+    def test_one_form_can_be_doubtful(self):
+        for t, other, sure in ("biv vel logofăt Văcărescu", "logofăt Iancu Văcărescu", False), ("banul Văcărescu", "banul Barbu Văcărescu", False), ("Măria sa Dumitrache Moruz", "beizadea Dumitrache Moruzu", True):
+            [a], [b] = split(t)["holders"], split(other)["holders"]
+            self.assertEqual(people.find(a), {**people.find(b), **({} if sure else {"unsure": ["holder"]})}, t); self.assertNotIn("unsure", people.find(b))
+        self.assertEqual(people.find(split("cocoana Elenca Bărcăneasca")["holders"][0]), {"holder": "o:pers-elenca-barcaneasca", "unsure": ["holder"]})
+        for t in ["Văcărescu", "vornicul Văcărescu", "banul Ghica", "cocoana Ralița Bărcăneasca"]: self.assertEqual(who(t), [None], t)
+
     def test_a_misreading(self): self.assertEqual(who("căminarul Alecu Gluca"), who("biv vel căminar Aleco Ghica"))
 
     def test_the_table(self):

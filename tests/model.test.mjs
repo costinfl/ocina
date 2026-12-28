@@ -12,6 +12,13 @@ test("Sălciile: the holder as printed, and our reading with its words", () => {
   assert.deepEqual([p.kind, e.kind.by, e.kind.words], ["boyar", "words", ["Luminăția sa", "beizadea"]]);
   assert.equal(e.counted.families, 200);
 });
+test("Sălciile over time: in order, joined to the census where they meet, and the difference said once", () => {
+  const { owners } = data.places.get("siruta:135155").estates[0];
+  assert.equal(owners.length, 10); assert.equal(owners[0].from, null); assert.deepEqual(owners[0].unsure, ["from", "to"]);
+  assert.equal(owners[3].holder, "o:pers-costache-caragea-beizadea");
+  assert.deepEqual(owners.filter((c) => c.differs).map((c) => c.asPrinted), ["Elena Bărcănescu"]);
+  assert.equal([...data.estates.values()].filter((e) => e.owners).length, 1);
+});
 test("one row with two villages is one estate at both; the one without a point has none", () => {
   const a = data.places.get("siruta:100772"), b = data.places.get("h:sat-colacu-plasa-jilava-ialomita");
   assert.equal(a.estates[0], b.estates[0]); assert.equal(b.coord, undefined); assert.deepEqual(b.printed, ["Colacu"]);
@@ -40,7 +47,7 @@ test("Grigore Ghica, the former prince, is one holder as vodă and as cneaz", ()
 test("a holder has the kind of its rows; a woman without an office is unclear", () => {
   const kind = (id) => data.holders.get(id).kind;
   assert.equal(kind("o:inst-tismana"), "church"); assert.equal(kind("o:pers-alecu-ghica-vornic"), "boyar"); assert.equal(kind("o:pers-profirita-ghica"), undefined);
-  for (const h of data.holders.values()) if (h.id !== "o:pers-profirita-ghica") assert.equal(h.kind, h.type === "church" ? "church" : "boyar", h.id);
+  for (const h of data.holders.values()) if (!["o:pers-profirita-ghica", "o:pers-elenca-barcaneasca"].includes(h.id)) assert.equal(h.kind, h.type === "church" ? "church" : "boyar", h.id);
 });
 test("a relation is on both cards, from each side", () => {
   const as = (id, who) => data.holders.get(id).kin.find((k) => k.who === who)?.as, prince = "o:pers-grigore-ghica-domn", tache = "o:pers-tache-ghica-hatman";
