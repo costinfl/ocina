@@ -96,6 +96,7 @@ changes and is never reused. The joins are written one by one in `builders/table
   dead (*răposat*) in one row but not in another, the house (*casa*) in one row and the person in another.
 - Not joined: a surname that differs by a letter (unless the owner calls it a misreading, as *Gluca* for *Ghica*), a name without an office.
 - Two that turn out to be one keep one id; the other stands in `was`, and links to it still work.
+- One row can have a page too, if a source tells who it is; so people of one name are told apart (Alexandru Ghica, *spătar*, and Alexandru Scarlat Ghica, *vornic*).
 - A father and a son with the same name and office cannot be told apart by this rule.
 
 ### Relatives

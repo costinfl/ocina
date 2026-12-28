@@ -5,7 +5,7 @@
 | Folder | Source | Licence | Notes |
 |---|---|---|---|
 | `data/1831/` | *Catagrafia obștească a Țării Românești din 1831*, ed. I. Donat, I. Pătroiu, D. Ciobotea, Craiova, 1999 | CC0 1.0 | our own transcription of facts: for each village the estate, its kind, how it was held, the holders, families and labourers; also `site/data/catagrafie/`. The owner of this project decided on 2026-12-27 to publish the whole table |
-| `builders/tables/kin.csv`, `site/data/holders/people.json` (claims `kin`) | [ghika.net](https://ghika.net/), the family tree of Mona & Florian Budu-Ghyka, edition of January 2022 | its rules (1.2) leave the facts free; the tree as drawn is theirs (1.6) | a few relations between holders of 1831, in our words, each with its page. Neither the tree nor its index is copied. The owner of this project named the source on 2026-12-28 |
+| `builders/tables/kin.csv`, the notes that name it in `builders/tables/people.csv`, and both in `site/data/holders/people.json` | [ghika.net](https://ghika.net/), the family tree of Mona & Florian Budu-Ghyka, edition of January 2022 | its rules (1.2) leave the facts free; the tree as drawn is theirs (1.6) | a few relations between holders of 1831, and who some of them are, in our words, each with its page. Neither the tree nor its index is copied. The owner of this project named the source on 2026-12-28 |
 | `site/data/places/rohgis.json` | RoHGIS (rohgis.ro), settlements 1904–1913, through Hotar | CC BY 4.0 | attribution; names and points of the places used |
 | `site/data/places/wikidata.json` | Wikidata, through Hotar | CC0 1.0 | names and points of the places used |
 | `site/data/places/catagrafie.json` | Hotar, from the census of 1831 | CC0 1.0 | plăși, and villages that have no point |

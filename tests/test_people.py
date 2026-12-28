@@ -29,6 +29,11 @@ class People(unittest.TestCase):
         self.assertEqual(people.find(h), {"holder": "o:pers-gheorghe-boldescu-paharnic", "unsure": ["holder"]})
         for a, b in ("casa răp.paharnic Petrache Gorneanu", "casa paharnicului Petrache Gorneanu"), ("biv vel vistier Ștefan Zătreanu", "vtori vistier Ștefan Zătreanu"): self.assertEqual(who(a), who(b)); self.assertNotEqual(who(a), [None])
 
+    def test_the_ghicas_are_told_apart(self):
+        ids = [who(t)[0] for t in ("vornic Alexandru Scarlat Ghica", "dvornicul Alexandru Ghica", "dvornicul Alecu Ghica", "vel spătar Alecu Ghica", "căminar Alecu Ghica", "dvornicul Nicolae Ghica", "cocoana Profirita Ghica", "hatman Tache Ghica")]
+        self.assertEqual(len(set(ids) - {None}), 8)
+        for a, b in ("dvornicul Alexandru Scarlat Gliica", 0), ("vel spătar Alexandru Ghica", 3), ("hatmanul Dumitrache Scarlat Ghica", 7): self.assertEqual(who(a), [ids[b]], a)
+
     def test_a_misreading(self): self.assertEqual(who("căminarul Alecu Gluca"), who("biv vel căminar Aleco Ghica"))
 
     def test_the_table(self):
