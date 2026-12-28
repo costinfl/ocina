@@ -136,6 +136,7 @@ function districtCard(d) {
   ];
 }
 const kindOfHolder = (h) => (h.type === "church" ? "church" : "boyar");        // a person is joined only by an office
+const KIN = { brother: () => t("brother"), uncle: () => t("uncle"), nephew: () => t("nephew"), brotherInLaw: () => t("brotherInLaw") };
 /** A holder: its spellings, and its villages under their counties, the doubtful ones apart. */
 function holderCard(h) {
   const list = (doubt) => {
@@ -150,6 +151,8 @@ function holderCard(h) {
     el("p", { className: "muted" }, t("spelled"), " ", ...[...h.printed].sort((a, b) => b[1] - a[1]).flatMap(([name, n], i) => [i ? ", " : "", quote(name), n > 1 ? ` ×${number(n)}` : ""])),
     note(t("joinedByUs"), " ", el("a", { href: `https://github.com/costinfl/ocina/blob/main/builders/tables/${h.type === "church" ? "churches" : "people"}.csv`, rel: "noopener" }, t("joinTable"))),
     h.note ? el("p", { className: "near", lang: "en", dir: "ltr" }, h.note) : null,
+    ...(h.kin.length ? [el("h3", {}, t("relatives")), el("ul", { className: "each" }, ...h.kin.map((k) => el("li", {}, `${KIN[k.as]()}: `, goHolder(k.who, nameOf(data.holders.get(k.who))), k.unsure ? note("⚠ ", t("kinDoubt")) : null,
+      el("p", { className: "muted", lang: "en", dir: "ltr" }, k.note, ". ", el("a", { href: k.url, rel: "noopener" }, k.src[0])))))] : []),
     ...(sure.length ? [el("h3", {}, t("itsVillages")), ...sure] : []),
     ...(doubtful.length ? [el("h3", {}, "⚠ ", doubtWords(h)), ...doubtful] : []),
   ];

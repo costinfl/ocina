@@ -38,3 +38,12 @@ def find(h):
 
 
 def entities(used): return [{"id": r["id"], "type": "person", "names": [{"name": r["name"], "lang": "ro"}], "note": r["note"], **({"was": r["was"].split("|")} if r["was"] else {})} for r in ROWS if r["id"] in used]
+
+
+KIN = list(csv.DictReader(open(Path(__file__).parent / "tables/kin.csv", encoding="utf-8")))
+KIN_SOURCES = {"ghika.net": {"title": "Famille Ghika: arbre généalogique, Mona & Florian Budu-Ghyka, 2022", "url": "https://ghika.net/", "licence": "facts, cited"}}
+
+
+def kin():
+    """The relations between holders: `person` is the brother, nephew … `of` the other. Only between two who are both holders: this is no genealogy."""
+    return [{"claim": "kin", "person": r["person"], "is": r["is"], "of": r["of"], "src": ["ghika.net"], "url": KIN_SOURCES["ghika.net"]["url"] + r["page"], "note": r["reason"], **({"unsure": True} if r["unsure"] else {})} for r in KIN]

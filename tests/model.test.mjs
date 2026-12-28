@@ -37,6 +37,10 @@ test("Grigore Ghica, the former prince, is one holder as vodă and as cneaz", ()
   assert.ok(/vodă/.test(said) && /cneaz/.test(said)); assert.equal(h.estates.length, 26);
   assert.ok([...h.villages.values()].every((v) => !v.doubt)); assert.ok([...data.holders.get("o:pers-gheorghe-boldescu-paharnic").villages.values()].every((v) => v.doubt));
 });
+test("a relation is on both cards, from each side", () => {
+  const as = (id, who) => data.holders.get(id).kin.find((k) => k.who === who)?.as, prince = "o:pers-grigore-ghica-domn", tache = "o:pers-tache-ghica-hatman";
+  assert.equal(as(prince, tache), "nephew"); assert.equal(as(tache, prince), "uncle"); assert.equal(data.holders.get("o:pers-aleco-ghica-caminar").kin.length, 0);
+});
 test("every village is in the list of a plasă", () => assert.equal(new Set(data.districts.flatMap((d) => d.villages)).size, data.villages.length));
 test("the colour: our reading, else the printed kind, else unclear; a disagreement is said", () => {
   const free = { kind: "free" }, boyar = { kind: "boyar" }, both = { kind: "mixed", of: ["boyar", "free"] }, none = { kind: "unclear" };

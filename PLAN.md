@@ -31,7 +31,8 @@
 - [x] Join the same monastery, church or bishopric (`builders/tables/churches.csv`); the doubtful ones are marked
 - [x] Join the same person across villages, where given name, surname and office agree (`builders/tables/people.csv`)
 - [x] The doubtful people, marked as such (docs/data-format.md, "People")
-- [ ] Families, each relation with its source: Alecu Ghica, *căminar*, a son or heir of Grigore Ghica, the former prince (said by the owner)
+- [x] Relatives among the holders named Ghica (`builders/tables/kin.csv`, from ghika.net); open: Alecu Ghica, *căminar*, and the Ghicas with one row
+- [ ] Relatives in other families, each relation with its source
 - [x] Page of a holder, for the churches that are joined: its estates on the map, found by any spelling
 
 ### 3. Before and after 1831
