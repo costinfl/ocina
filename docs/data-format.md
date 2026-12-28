@@ -92,7 +92,10 @@ changes and is never reused. The joins are written one by one in `builders/table
 
 - A woman named by her husband's office is a person of her own (`wife of clucer` in the table), not joined to him.
 - One name with two offices is two people, until the owner says otherwise (Grigore Ghica, *domn* and *cneaz*).
-- Not joined: lower offices in counties that do not touch, a grade that differs, dead in one row but not in another, a surname that differs by a letter, a name without an office.
+- Doubtful, so joined with `unsure: ["holder"]` on every mention (`unsure` in the table): a lower office in counties that do not touch, a grade that differs,
+  dead (*răposat*) in one row but not in another, the house (*casa*) in one row and the person in another.
+- Not joined: a surname that differs by a letter (unless the owner calls it a misreading, as *Gluca* for *Ghica*), a name without an office.
+- Two that turn out to be one keep one id; the other stands in `was`, and links to it still work.
 - A father and a son with the same name and office cannot be told apart by this rule.
 
 ## Kinds of holder

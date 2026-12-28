@@ -89,7 +89,8 @@ function kindPart(e) {
   return out;
 }
 const goHolder = (id, text) => el("button", { type: "button", className: "unit", lang: "ro", dir: "ltr", onclick: () => choose(id) }, text);
-const joinDoubt = (h) => h.unsure?.includes("holder") ? note("⚠ ", t("joinDoubt")) : null;
+const doubtWords = (holder) => t(holder.type === "church" ? "joinDoubt" : "joinDoubtPerson");
+const joinDoubt = (h) => h.unsure?.includes("holder") ? note("⚠ ", doubtWords(data.holders.get(h.holder))) : null;
 /** The cell split into holders, where there are several. */
 function splitPart(e) {
   const list = e.holders?.holders ?? [];
@@ -150,7 +151,7 @@ function holderCard(h) {
     note(t("joinedByUs"), " ", el("a", { href: `https://github.com/costinfl/ocina/blob/main/builders/tables/${h.type === "church" ? "churches" : "people"}.csv`, rel: "noopener" }, t("joinTable"))),
     h.note ? el("p", { className: "near", lang: "en", dir: "ltr" }, h.note) : null,
     ...(sure.length ? [el("h3", {}, t("itsVillages")), ...sure] : []),
-    ...(doubtful.length ? [el("h3", {}, "⚠ ", t("joinDoubt")), ...doubtful] : []),
+    ...(doubtful.length ? [el("h3", {}, "⚠ ", doubtWords(h)), ...doubtful] : []),
   ];
 }
 /** Nothing chosen: every plasă under its county, so that a village without a point can be reached too. */
@@ -181,7 +182,7 @@ function remember() {
   history.replaceState(null, "", "#" + hash.toString().replaceAll("%3A", ":"));
 }
 function readHash() {
-  const hash = new URLSearchParams(location.hash.slice(1)), id = hash.get("place"), holder = hash.get("holder");
+  const hash = new URLSearchParams(location.hash.slice(1)), id = hash.get("place"), old = hash.get("holder"), holder = [...data.holders.values()].find((h) => h.was?.includes(old))?.id ?? old;
   if (I18N[hash.get("lang")]) lang = hash.get("lang");
   // a link with another id of the place in Hotar, from before it was replaced, still works
   const now = data.places.has(id) ? id : [...data.estates.values()].flatMap((e) => Object.entries(e.lies.was ?? {})).find(([, old]) => old === id)?.[0];

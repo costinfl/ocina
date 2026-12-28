@@ -30,7 +30,8 @@
 - [ ] The holders marked `unsure`, looked at one by one
 - [x] Join the same monastery, church or bishopric (`builders/tables/churches.csv`); the doubtful ones are marked
 - [x] Join the same person across villages, where given name, surname and office agree (`builders/tables/people.csv`)
-- [ ] The doubtful people (docs/data-format.md, "People"), and families, each join with a reason
+- [x] The doubtful people, marked as such (docs/data-format.md, "People")
+- [ ] Families, each relation with its source: Alecu Ghica, *căminar*, a son or heir of Grigore Ghica, the former prince (said by the owner)
 - [x] Page of a holder, for the churches that are joined: its estates on the map, found by any spelling
 
 ### 3. Before and after 1831

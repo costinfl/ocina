@@ -22,11 +22,20 @@ class People(unittest.TestCase):
         self.assertEqual(who("cneazul Grigorie Șutul"), who("măria sa beizadea Grigore Șuțu"))                  # the owner's decision
         self.assertNotEqual(who("paharnicul Grigorie Drugănescu"), who("stolnicul Grigorie Drugănescu"))      # two offices: not joined
         self.assertEqual(who("clucereasa Zmaranda Otetelișanca"), ["o:pers-zmaranda-otetelisanca-clucereasa"])
-        for t in ["cneazul Ipsilant", "Barbu Știrbei", "vornicul Știrbei", "paharnicul Gheorghe Boldescu"]: self.assertEqual(who(t), [None], t)
+        for t in ["cneazul Ipsilant", "Barbu Știrbei", "vornicul Știrbei"]: self.assertEqual(who(t), [None], t)
+
+    def test_a_doubtful_join_says_so(self):
+        [h] = split("paharnicul Gheorghe Boldescu")["holders"]
+        self.assertEqual(people.find(h), {"holder": "o:pers-gheorghe-boldescu-paharnic", "unsure": ["holder"]})
+        for a, b in ("casa răp.paharnic Petrache Gorneanu", "casa paharnicului Petrache Gorneanu"), ("biv vel vistier Ștefan Zătreanu", "vtori vistier Ștefan Zătreanu"): self.assertEqual(who(a), who(b)); self.assertNotEqual(who(a), [None])
+
+    def test_a_misreading(self): self.assertEqual(who("căminarul Alecu Gluca"), who("biv vel căminar Aleco Ghica"))
 
     def test_the_table(self):
         used = {people.find(h).get("holder") for r in csv.DictReader((ROOT / "data/1831/holdings.csv").read_text(encoding="utf-8").splitlines()) for h in split(r["owner_as_printed"])["holders"]}
         self.assertEqual({r["id"] for r in people.ROWS}, used - {None})
+        was = [i for r in people.ROWS for i in r["was"].split("|") if i]
+        self.assertFalse(set(was) & {r["id"] for r in people.ROWS})                       # an id is never used again
         for r in people.ROWS: self.assertTrue(r["id"].startswith("o:pers-") and r["name"] and r["note"], r)
 
 
