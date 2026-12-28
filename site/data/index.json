@@ -8,6 +8,10 @@
    "what": "estates"
   },
   {
+   "path": "holders/churches.json",
+   "what": "holders"
+  },
+  {
    "path": "places/wikidata.json",
    "what": "places"
   },

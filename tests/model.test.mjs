@@ -24,6 +24,13 @@ test("a row with several holders has them split, each with its own kind", () => 
   const e = [...data.estates.values()].find((e) => e.held?.asPrinted === "stolnicul Grigorie Drugănescul și moșie megieșească stăpânită de-a valma de un moș");
   assert.deepEqual(e.holders.holders.map((h) => h.kind), ["boyar", "free"]);
 });
+test("one monastery under its spellings has all its estates; an unnamed Sf. Gheorghe is joined to nothing", () => {
+  const spelled = (id) => new Set(data.holders.get(id).estates.flatMap((e) => e.holders.holders.filter((h) => h.holder === id).map((h) => h.name)));
+  assert.ok(["m-rea Tizmana", "m-rea Tismana"].every((n) => spelled("o:inst-tismana").has(n)));
+  assert.ok(data.holders.get("o:inst-tismana").estates.length > 40);
+  for (const h of data.holders.values()) assert.ok(h.estates.length, h.id);
+  for (const e of data.estates.values()) for (const h of e.holders?.holders ?? []) if (h.name === "m-rea Sf. Gheorghe" || h.type !== "church") assert.equal(h.holder, undefined);
+});
 test("every village is in the list of a plasă", () => assert.equal(new Set(data.districts.flatMap((d) => d.villages)).size, data.villages.length));
 test("the colour: our reading, else the printed kind, else unclear; a disagreement is said", () => {
   const free = { kind: "free" }, boyar = { kind: "boyar" }, both = { kind: "mixed", of: ["boyar", "free"] }, none = { kind: "unclear" };

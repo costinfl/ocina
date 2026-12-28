@@ -88,7 +88,7 @@ function kindPart(e) {
 function splitPart(e) {
   const list = e.holders?.holders ?? [];
   if (list.length < 2) return null;
-  return line("each", el("ul", { className: "each" }, ...list.map((h) => el("li", {}, mark(h.kind ?? "unclear"), el("span", { lang: "ro", dir: "ltr" }, h.text), h.unsure ? note("⚠ ", t("unsureSplit")) : null))), note(t("splitByUs")));
+  return line("each", el("ul", { className: "each" }, ...list.map((h) => el("li", {}, mark(h.kind ?? "unclear"), el("span", { lang: "ro", dir: "ltr" }, h.text), h.unsure?.some((u) => u !== "holder") ? note("⚠ ", t("unsureSplit")) : null))), note(t("splitByUs")));
 }
 function estatePart(e, place) {
   const { held, counted } = e, others = [...new Set(e.lies.place)].filter((id) => id !== place.id).map((id) => data.places.get(id));

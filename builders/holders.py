@@ -153,7 +153,8 @@ def split(text):
             f = here[0]; h = {"text": text[start:end], "type": first}
             if first == "church":
                 h["name"] = " ".join(text[f[0]:max(f[4], f[1])].split()).strip(" .,"); tail = plain[f[4]:end]
-                if m := PLACE.search(tail): h["from"] = text[f[4] + m.start():end].strip(" .,")
+                if m := re.match(r" (?:al|ai) (?=\S)|(?: ce este)?,? metoh\w* (?:al )?(?=\S)", tail): h["under"] = text[f[4] + m.end():end]
+                elif m := PLACE.search(tail): h["from"] = text[f[4] + m.start():end].strip(" .,")
         elif "free" in rules and not (first in ("rank", "arms", "boieri", "title", "princely") and re.search(NAME, plain[here[0][1]:here[rules.index("free")][0]])):
             h = {"text": text[start:end], "type": "free"}
             if n := shares(words.lower()): h["shares"] = n
@@ -199,6 +200,8 @@ def split(text):
             for k in ("office", "kin", "kind"):
                 if k in h: out[-1][k] = h[k]
             out[-1].pop("member", 0); out[-1].setdefault("said", []).append(h["text"]); continue
+        if h["type"] == "church" and re.match(r"metoh", words) and out and out[-1]["type"] == "church" and mark in (",", ".") and "under" not in out[-1]:      # schitul Seaca, metohul m-rii Cozia
+            out[-1]["under"] = re.sub(r"^\S+\s+(?:al )?", "", h["text"]); out[-1].setdefault("said", []).append(h["text"]); continue
         if out and out[-1]["type"] == "church" and h["type"] == "person" and set(h) <= {"text", "type", "name", "land"} and " " not in h["name"]: h["unsure"] = ["type"]      # m-rea Pasărea și Plumbuita
         if h["type"] == "person" and set(h) <= {"text", "type", "name", "land"}:
             name = fold(h["name"])

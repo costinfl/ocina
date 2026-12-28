@@ -40,7 +40,7 @@ Every claim has `estate`, `claim`, `src`, and dates as in [Hotar](https://github
 - `check` stands on the claim or name it is about: `owner` on **held** and on our **kind** and **holders**, `estate` on the name. It is copied from the table and only
   leaves when it leaves the table.
 
-Later, without changing the above: ids of holders, `o:pers-`, `o:fam-`, `o:inst-`, `o:obste-`; `share`; `basis`
+Later, without changing the above: ids of the other holders, `o:pers-`, `o:fam-`, `o:obste-`; `share`; `basis`
 (inheritance, purchase, dowry, gift, unknown); **member of**; **same** (two estates are one, with the reason); **event** (sale, division, the
 secularisation of 1863, the expropriations of 1864, 1921 and 1945, 1949).
 
@@ -51,7 +51,7 @@ secularisation of 1863, the expropriations of 1864, 1921 and 1945, 1949).
         { "text": "Radu sin popa Ion", "type": "person", "kin": [{ "as": "son", "of": "popa Ion" }], "name": "Radu", "kind": "free", "member": true, "with": ["frații lui"] },
         { "text": "moșneni pe trei moși și jumătate", "type": "free", "shares": 3.5, "kind": "free" }], "rest": ["alt trup"], "src": ["ocina-rules"], ... }
 
-Each one is a **mention** in one row, without an id: two mentions of one name are not said to be one person.
+Each one is a **mention** in one row. Only churches are joined, by `holder`; two people of one name are not said to be one person.
 
 | Field | Meaning |
 |---|---|
@@ -62,13 +62,28 @@ Each one is a **mention** in one row, without an id: two mentions of one name ar
 | `title`, `late` | *popa*, *cocoana*, *dohtorul*; *răposat* |
 | `kin` | `as` (son, brother, wife …), and `of` in the source's words, or `to: "previous"`: the holder named before (*brat ego*). `as: "of"`: *a*, *al*, *lui*; the text does not say what |
 | `kind` | the kind, as in the claim **kind**, from the words about this holder; none if there are none. `member`: he is called *moșnean* by the words around his name |
+| `under` | the church it belongs to, in the source's words: *schitul Seaca, metohul m-rii Cozia* |
 | `shares` | number of *moși*, where it is read |
 | `land` | the part of the estate he is named for, if the cell names parts |
 | `with` | people held with, not named: *cu cetașii lor*. `said`: other words about him |
 | `family` | the surname, if one in the plural stands for several: *Costache și Alecu Plopeștii* |
-| `unsure` | what a person should look at: `name`, `no name`, `office`, `surname` (*Ion și Radu Plopeanu*: is the first a Plopeanu too?), `type` (*m-rea Pasărea și Plumbuita*; a person or a piece of land?), `kinds`, `land` |
+| `unsure` | what a person should look at: `name`, `no name`, `office`, `surname` (*Ion și Radu Plopeanu*: is the first a Plopeanu too?), `type` (*m-rea Pasărea și Plumbuita*; a person or a piece of land?), `kinds`, `land`, `holder` (the join is doubtful) |
+| `holder` | which monastery, church or bishopric: an id in `holders/churches.json` |
 
 `rest`: words that the rules did not place. Nothing with a capital letter is dropped in silence; a test checks it on the whole table.
+
+### Monasteries and churches
+
+`holders/churches.json` has one entity for each: `{ "id": "o:inst-tismana", "type": "church", "names": [{ "name": "mănăstirea Tismana", "lang": "ro" }], "note"? }`. An id never
+changes and is never reused. The joins are written one by one in `builders/tables/churches.csv`, which says when two spellings are one house:
+
+- The same name, apart from case and article (*Dealu, Dealul, Dealului*), spelling (*Tizmana*) or a clear misreading: joined.
+- Doubtful, but likely: joined, with `unsure: ["holder"]` on the mention and the reason in `note`. So is a skete that has the name of a monastery in another county.
+- Several can be meant (*Sf. Gheorghe*: Nou or Vechi?): not joined; the table has a row without an id that says why.
+- The same name far apart (*Crasna* in Gorj and in Săcuieni): two houses. So are a bishopric and a monastery of one town, and the Metropolis and *Mitropolia ot Târgoviște*.
+- `under` is not a join: a dependency and its mother house stay two.
+
+`name` is the usual name today, given by us; the book's spelling is in the mentions.
 
 ## Kinds of holder
 
@@ -98,6 +113,7 @@ Each one is a **mention** in one row, without an id: two mentions of one name ar
 |---|---|
 | `index.json` | `format`, the number of rows, the Hotar data it was built with, the files |
 | `catagrafie/1831.json` | `sources`, `entities` (estates), `claims` |
+| `holders/churches.json` | the monasteries, churches and bishoprics that the holders are joined to |
 | `places/*.json` | only the places and units used: id, name, and the coordinates **copied from Hotar**, one file for each of Hotar's sources, because their licences differ. A place without `coord` is listed under its plasă as "without a point" |
 | `base/`, `ohm/` | rivers and today's borders, copied from Hotar as they are |
 

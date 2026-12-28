@@ -27,7 +27,9 @@ export function model(files) {
       if (c.claim === "kind") e[c.src.includes("ocina-rules") ? "read" : "printed"] = c; else e[c.claim] = c;
     }
   }
+  const holders = new Map(of("holders").flatMap((f) => f.entities).map((h) => [h.id, { ...h, estates: [] }]));
   for (const e of estates.values()) {
+    for (const h of e.holders?.holders ?? []) if (h.holder && !holders.get(h.holder).estates.includes(e)) holders.get(h.holder).estates.push(e);
     e.kind = kindOf(e);
     e.lies.place.forEach((id, i) => {
       const p = places.get(id);
@@ -39,5 +41,5 @@ export function model(files) {
   for (const p of villages) p.kind = kindOfPlace(p.estates);
   const districts = [...places.values()].filter((p) => p.level === "district");
   for (const d of districts) d.villages = villages.filter((p) => p.estates.some((e) => e.district === d.id));
-  return { sources, estates, places, villages, districts, water: of("water").flatMap((f) => f.lines), today: of("today").flatMap((f) => f.lines), labels: of("today").flatMap((f) => f.labels ?? []) };
+  return { sources, estates, holders, places, villages, districts, water: of("water").flatMap((f) => f.lines), today: of("today").flatMap((f) => f.lines), labels: of("today").flatMap((f) => f.labels ?? []) };
 }

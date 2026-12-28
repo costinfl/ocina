@@ -1,0 +1,187 @@
+id,name,forms,where,unsure,note
+o:inst-alunisu,schitul Alunișu,alunis,,,
+o:inst-aninoasa,mănăstirea Aninoasa,aninoasa,,s:aninoasa,The skete in Teleorman can be another one
+o:inst-antim,mănăstirea Antim,antim|b:antim,,b:antim sacuieni,Church and monastery of one name in Dâmbovița
+o:inst-apostolache,mănăstirea Apostolache,apostolache,,,
+o:inst-arges-episcopia,Episcopia Argeș,e:arges|e:,,e:,"Once printed Episcopia,Argeș"
+o:inst-arges,mănăstirea Argeș,m:arges,,,Kept apart from the bishopric: the book says m-rea
+o:inst-arnota,mănăstirea Arnota,arnota,,,
+o:inst-babeni,mănăstirea Băbeni,babeni|babenilor,,,
+o:inst-badiceni,schitul Bădiceni,badiceni,,,
+o:inst-baia-de-arama,mănăstirea Baia de Aramă,baia|baia de arama|m:@baia,,,Same neighbourhood: Gorj and Mehedinți
+o:inst-banu,mănăstirea Banului,banului,,,
+o:inst-barbu,mănăstirea Barbu,barbu,,,
+o:inst-berca,mănăstirea Berca,berca|bercii|berha,,s:berca|m:berha,Berha can be a misreading; the skete is in Săcuieni
+o:inst-berislavesti,schitul Berislăvești,berislavesti,,,
+o:inst-besteleiu,schitul Beșteleiu,besteleiu,,,
+o:inst-bistrita,mănăstirea Bistrița,bistrita,,,
+o:inst-bordesti,schitul Bordești,bordesti,,,
+o:inst-bou,mănăstirea Bou,bou,,,
+o:inst-bradeanca,mănăstirea Brădeanca,bradeanca,,,
+o:inst-bradu,mănăstirea Bradu,bradu,,s:bradu,The sketes in Săcuieni can be others
+o:inst-brancoveni,mănăstirea Brâncoveni,brancoveni|brincoveni,,,
+o:inst-bratasesti,schitul Brătășești,bratasesti|bratasasti,,,
+o:inst-brebu,mănăstirea Brebu,brebu,,,
+o:inst-bucovat,mănăstirea Bucovăț,bucovat|bucova,,m:bucova,One letter is missing in Bucovă
+o:inst-buliga,schitul Buliga,buliga,,,
+o:inst-bunea,schitul Bunea,bunea|bunii,,,Bunii is the genitive of Bunea
+o:inst-butoiu,mănăstirea Butoiu,butoiu,muscel,,
+o:inst-butoiu-romanati,schitul Butoiu (Romanați),butoiu,romanati,,Far from the monastery of that name: not joined
+o:inst-buzau-episcopia,Episcopia Buzău,e:buzau,,,
+o:inst-caldarusani,mănăstirea Căldărușani,caldarusani,,,
+o:inst-caluiu,mănăstirea Căluiu,caluiu,,,
+o:inst-campulung,mănăstirea Câmpulung,campulung|cammpulung|m:@campulung,,,
+o:inst-campulung-baratia,Bărăția din Câmpulung,c:campulung,,,The Catholic church: not the monastery
+o:inst-carciu,schitul Cârciu,carciu,,,
+o:inst-carnu,schitul Cârnul,carnu,,,
+o:inst-cascioarele,mănăstirea Căscioarele,cascioarele,,,
+o:inst-ceaus-ghinea,biserica Ceauș Ghinea,b:ceaus ghinea,,,
+o:inst-cernica,mănăstirea Cernica,cernica,,,
+o:inst-ciolan,schitul Ciolan,ciolan,,,
+o:inst-clocociov,mănăstirea Clocociov,clocociovu,,,
+o:inst-cobia,mănăstirea Cobia,cobia,,,
+o:inst-coltea,mănăstirea Colțea,coltea|coltii,,m:coltii,"Colții can be the genitive of Colțea, or another monastery"
+o:inst-comana,mănăstirea Comana,comana,,,
+o:inst-cornetu,schitul Cornetul,cornetu,,,
+o:inst-cotmeana,mănăstirea Cotmeana,cotmeana|cotmena|cotmenii,,,Cotmenii is the genitive
+o:inst-cotroceni,mănăstirea Cotroceni,cotroceni,,,
+o:inst-cozia,mănăstirea Cozia,cozia,,,
+o:inst-crasna-gorj,mănăstirea Crasna (Gorj),crasna|crazna,gorj|mehedinti,m:crazna,The estates in Mehedinți are on the Danube
+o:inst-crasna-sacuieni,schitul Crasna (Săcuieni),crasna,sacuieni,,At Izvoarăle on the Teleajen: not the one in Gorj
+o:inst-cretulescu,biserica Crețulescu,b:cretulescu,,,
+o:inst-dalhauti,schitul Dălhăuți,dalhauti,,,
+o:inst-dealu,mănăstirea Dealu,dealu,,,
+o:inst-dedulesti,mănăstirea Dedulești,dediulesti|dedulesti,,,
+o:inst-degesti,schitul Degești,degesti,,,
+o:inst-didesti,schitul Didești,didesti,,,
+o:inst-dintr-un-lemn,mănăstirea Dintr-un Lemn,dintrunlemn|de un lemn,,,
+o:inst-doamna-balasa,mănăstirea Doamna Bălașa,doamna balasa|doamnii balasii|b:doamna balasa,,,Church and monastery of one name in Dâmbovița
+o:inst-dobresti,schitul Dobrești,dobresti,,,
+o:inst-dobrusa,schitul Dobrușa,dobrusa|dobrosa,,s:dobrosa,Dobroșa (sic) is in Argeș
+o:inst-draganesti,schitul Drăgănești,draganesti,,,
+o:inst-dudu,biserica Maica Precista de la Dudu (Craiova),b:dudu|b:maicii precistii@dud|b:maichii precistii@dud,,,Maica Precista ot Dudu din Craiova and biserica Dudu ot Craiova
+o:inst-ezeru,schitul Ezerul,ezeru,,,
+o:inst-fedelesoiu,schitul Fedeleșoiu,fedelesoiu,,m:fedelesoiu,The monastery is named in Dolj only
+o:inst-flamanda,schitul Flămânda,flamanda,,,
+o:inst-fusea,schitul Fusea,fusea,,,
+o:inst-gaiseni,mănăstirea Găiseni,gaiseni,,s:gaiseni,The skete holds in Argeș only
+o:inst-galmeile,schitul Gâlmeile,galmeile,,,
+o:inst-ghighiu,mănăstirea Ghighiu,ghighiu,,,
+o:inst-glavacioc,mănăstirea Glavacioc,glavacioc|zglavaciocu|zglavaciogu|zelavaciogu,,m:zelavaciogu,"Zglavaciogu (sic) is another spelling; Zelavaciogul (sic), in Romanați, can be a misreading"
+o:inst-gorgota,mănăstirea Gorgota,gorgota,,,
+o:inst-govora,mănăstirea Govora,govora,,,
+o:inst-gruiu,mănăstirea Gruiu,gruiu,,,
+o:inst-gura-motrului,mănăstirea Gura Motrului,gura motrului|motru,,m:motru,Motru can be a short name of Gura Motrului
+o:inst-hanu-grecilor,mănăstirea Hanu Grecilor,hanu grecilor,,,
+o:inst-horezu,mănăstirea Horezu,horezu|hurezu|orezu,,m:orezu,Hurez and Horez are one name; Orezul is in Argeș
+o:inst-hotarani,mănăstirea Hotărani,hotarani,,,
+o:inst-iordacheanu,mănăstirea Iordăcheanu,iordachianu|iordacheanu,,,
+o:inst-izvoranu,schitul Izvoranu,izvoranu,,,
+o:inst-jitianu,mănăstirea Jitianu,jitianu,,,
+o:inst-lainici,schitul Lainici,lainici,,,
+o:inst-maica-precista-arges,biserica Maica Precista din Argeș,b:maica precista@arges,,,
+o:inst-maica-precista-slatina,mănăstirea Maica Precista din Slatina,m:maica precista@slatina,,,
+o:inst-mamu,mănăstirea Mamul,mamu,,,
+o:inst-manailesti,schitul Mănăilești,manailesti,,,
+o:inst-marcuta,mănăstirea Mărcuța,marcuta,,,
+o:inst-margineni,mănăstirea Mărgineni,margineni|marginenii|margineanu|margincanu|margineanca,,m:margineanu|m:margincanu|m:margineanca,The singular forms can be Mărgineni or others
+o:inst-maxineni,mănăstirea Măxineni,maxineni|maxinenilor|maxincnilor,,,
+o:inst-metaura,mănăstirea Metaura,metaura,,,Printed (sic)
+o:inst-mihai-voda,mănăstirea Mihai Vodă,mihai voda,,,
+o:inst-din-mijloc,schitul din Mijloc,s:@mijloc,,,
+o:inst-miiria,mănăstirea Miiria (Moldova),miiria,,,The name is not sure
+o:inst-mislea,mănăstirea Mislea,mislea|mislei,,,
+o:inst-mitropolia,Mitropolia,M:|M:@bucuresti,,M: dambovita,"In Dâmbovița, Mitropolia without a town can be the one ot Târgoviște"
+o:inst-mitropolia-targoviste,Mitropolia din Târgoviște,M:@targoviste,,,"The book names it apart; whether its estates were held apart, it does not say"
+o:inst-morunglav,mănăstirea Morunglav,moranglavu,,,
+o:inst-negoesti,mănăstirea Negoești,negoesti,,,
+o:inst-nucet,mănăstirea Nucet,nucetu,,,
+o:inst-obedeanu,mănăstirea Obedeanu (Craiova),obedeanu|b:obedeanu,,,Church and monastery of one name in Dolj
+o:inst-ostrov-arges,schitul Ostrovul (Argeș),ostrovu,arges,,
+o:inst-ostrov-romanati,schitul Ostrovul (Romanați),ostrovu,romanati,,The book says al m-rii Argeșul: it can be the one in Argeș
+o:inst-otmerea,schitul Otmerea,otmerea,,,
+o:inst-pantelimon,mănăstirea Sf. Pantelimon (București),m:pantelimon|m:pandeleimon|m:pandelimonu|m:sf pantelimon|m:sf panielimon,,m:pantelimon romanati|m:pantelimon buzau,"Pandeleimon is the Greek form; in Buzău there is a skete of that name"
+o:inst-pantelimon-buzau,schitul Sf. Pantelimon (Buzău),s:sf pantelimon,buzau,,
+o:inst-pasarea,mănăstirea Pasărea,pasarea,,,
+o:inst-patroaia,mănăstirea Pătroaia,patroaia,,s:patroaia,Dâmbovița and Muscel
+o:inst-petrari,schitul Petrari,petrari,,,
+o:inst-pinu,mănăstirea Pinul,pinu,,,
+o:inst-plataresti,mănăstirea Plătărești,plataresti|platarasti,,,
+o:inst-plaviceni,mănăstirea Plăviceni,plaviceni,,,
+o:inst-plumbuita,mănăstirea Plumbuita,plumbuita,,,
+o:inst-poiana,mănăstirea Poiana,poiana,,,
+o:inst-poiana-marului,schitul Poiana Mărului,poiana marului,,,Another than Poiana
+o:inst-pojorata,schitul Pojorâta,pojorata,,,
+o:inst-polovragi,mănăstirea Polovragi,polovragi|polovragii|polovratu,,s:polovratu,"Polovrațu (sic), in Dolj, can be a misreading"
+o:inst-popanzalesti,schitul Popânzălești,popanzalesti,,,
+o:inst-poteca,schitul Poteca,poteca,,,
+o:inst-radu-voda,mănăstirea Radu Vodă,radu voda|radul voda|radului voda,,,
+o:inst-ramnic-episcopia,Episcopia Râmnic,e:ramnic,,,
+o:inst-ramnic,mănăstirea Râmnic (Râmnicu Sărat),m:ramnic,sarat,,Not the bishopric of Râmnic in Vâlcea
+o:inst-rancaciov,mănăstirea Râncăciov,rancaciov,,,
+o:inst-ratesti,schitul Rătești,ratesti,,,
+o:inst-recica,schitul Recica,recica,,,
+o:inst-roaba,schitul Roaba,roaba,,,
+o:inst-sadova,mănăstirea Sadova,sadova|sadovei,,,
+o:inst-saracinesti,schitul Sărăcinești,saracinesti,,,
+o:inst-sarindar,mănăstirea Sărindar,sarindar,,,
+o:inst-scaieni,schitul Scăieni,scaieni,,,
+o:inst-schei-brasov,biserica Șcheilor din Brașov,b:scheilor,,,
+o:inst-seaca,schitul Seaca,seaca|saaca,,m:saaca,Saaca (sic) is in Argeș
+o:inst-segarcea,mănăstirea Segarcea,segarcea,,,
+o:inst-serbanesti-morunglav,schitul Șerbănești-Morunglav,serbanesti|serbanestimorunslav|stefanestii morunglavului,,s:stefanestii morunglavului,Ștefăneștii can be a misreading of Șerbăneștii
+o:inst-sf-apostoli,mănăstirea Sf. Apostoli,m:sf apostoli,,,
+o:inst-sf-apostoli-targoviste,biserica Sf. Apostoli din Târgoviște,b:sf apostoli@targoviste,,,
+o:inst-sf-dumitru-craiova,biserica Sf. Dumitru din Craiova,b:sf dumuitru@craiova,,,
+o:inst-sf-ecaterina,mănăstirea Sf. Ecaterina,sf ecaterina,,,
+o:inst-sf-gheorghe-nou,mănăstirea Sf. Gheorghe Nou (București),m:sf gheorghe nou|m:sf gheorghe cel nou,,,
+o:inst-sf-gheorghe-vechi,mănăstirea Sf. Gheorghe Vechi,m:sf gheorghe vechi,,,
+o:inst-sf-gheorghe-craiova,biserica nouă a Sf. Gheorghe din Craiova,b:noua a sf gheorghe@craiova,,,
+,,m:sf gheorghe|b:sf gheorghe,,,Can be Sf. Gheorghe Nou or Vechi: not joined
+o:inst-sf-ilie-craiova,mănăstirea Sf. Ilie din Craiova,m:sf ilie@craiova,,,
+o:inst-sf-ioan-focsani,mănăstirea Sf. Ioan din Focșani,m:sf ioan@focsani|m:sf ioan sarat,,m:sf ioan sarat,"In Râmnicu Sărat, Sf. Ioan without a town is probably this one"
+o:inst-sf-ioan-mare,mănăstirea Sf. Ioan cel Mare (București),m:sf ioan cel mare|m:sf ioan@bucuresti|m:sf ioan ilfov|b:sf ioan ilfov,,m:sf ioan@bucuresti|m:sf ioan ilfov|b:sf ioan ilfov,Only sure where cel Mare is printed
+o:inst-sf-mormant,metohul Sf. Mormânt,x:sf mormant,,,
+o:inst-sf-nicolae-borlesti,biserica Sf. Nicolae din Borlești,b:sf nicolae@borlesti,,,
+o:inst-sf-sava,mănăstirea Sf. Sava,sf sava,,,
+o:inst-sf-spiridon-nou,mănăstirea Sf. Spiridon Nou,m:sf spiridon nou,,,
+o:inst-sf-spiridon-vechi,mănăstirea Sf. Spiridon Vechi,m:sf spiridon vechi,,,
+,,m:sf spiridon,,,Can be Sf. Spiridon Nou or Vechi: not joined
+o:inst-sf-treime-craiova,biserica Sf. Troiță din Craiova,b:sf troita@craiova|m:sf troila craiova,,m:sf troila craiova,Troilă can be a misreading
+o:inst-sf-vineri,biserica Sf. Vineri,b:sf vineri,,,
+o:inst-sinaia,mănăstirea Sinaia,sinaia|sinaii,,,
+o:inst-slatioara,schitul Slătioara,slatioara,,,
+o:inst-slobozia,mănăstirea Slobozia,slobozia|slobozia lui enache,,,
+o:inst-snagov,mănăstirea Snagov,znagov|znazovu,,,
+o:inst-spitalul-buzau,biserica spitalului din Buzău,b:spitalului@garlasi|b:spitalului@garlesti,,b:spitalului@garlesti,Gârlași and Gârlești (sic)
+o:inst-stanesti,schitul Stănești,stanesti,,,
+o:inst-stavropoleos,mănăstirea Stavropoleos,stavropoleos,,,
+o:inst-stelea,mănăstirea Stelea,stelea|stelii,,,Stelii is the genitive
+o:inst-stramba,mănăstirea Strâmba,stramba,,,
+o:inst-strehaia,mănăstirea Strehaia,strehaia,,,
+o:inst-strihareti,schitul Strihareți,strihariti|b:schitului striharcti,,,
+o:inst-surpatele,schitul Surpatele,surpatele|surpatile,,m:surpatele|s:surpatile,Vâlcea; the others are in Romanați and Argeș
+o:inst-tantareni,mănăstirea Țânțăreni,tantareni,,,
+o:inst-targsor,mănăstirea Târșor,tarsor,,,
+o:inst-tiganesti,schitul Țigănești,tiganesti,,,
+o:inst-tismana,mănăstirea Tismana,tismana|tizmana|tizmna,,,
+o:inst-titireciu,schitul Titireciu,titireciu|titirezu,,s:titirezu,Titirezu (sic) is in Teleorman
+o:inst-topolnita,mănăstirea Topolnița,topolnita,,,
+o:inst-toteleciu,mănăstirea Toteleciu,toteleciu,,,
+o:inst-trivalea,schitul Trivalea,trivalea,,,
+o:inst-tutana,mănăstirea Tutana,tutana,,,
+o:inst-udricani,mănăstirea Udricani,udricanu|odricanu,,m:odricanu,Odricanu (sic) is in Vlașca
+o:inst-ulita,schitul Ulița,ulita,,,
+o:inst-ungurei,biserica Ungurei,b:ungurei,,,
+o:inst-unguriu,mănăstirea Unguriu,ungureu|unguriu,,,
+o:inst-vacaresti,mănăstirea Văcărești,vacaresti|vacarestilor,,,
+o:inst-valea,mănăstirea Valea,valea,,,
+o:inst-valeni-sacuieni,mănăstirea Văleni (Vălenii de Munte),valeni|valenii|valenii de munte,sacuieni,,
+o:inst-valeni-arges,schitul Văleni (Argeș),valeni,arges,,Not the one at Vălenii de Munte
+o:inst-varbila,mănăstirea Vărbila,varbila,,,
+o:inst-varzaresti,schitul Vărzărești,varzaresti,,,
+o:inst-vatoped,mănăstirea Vatoped,vatopedu,,,
+o:inst-vieros,mănăstirea Vieroș,vierosu|vierusu,,,
+o:inst-viforata,mănăstirea Viforâta,viforata|viforita,,,
+o:inst-vintila-voda,mănăstirea Vintilă Vodă,vintila voda,,,
+o:inst-zlatari,mănăstirea Zlătari,zlatari|zlataru,,,
