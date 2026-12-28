@@ -16,6 +16,10 @@
    "what": "holders"
   },
   {
+   "path": "owners/holdings.json",
+   "what": "owners"
+  },
+  {
    "path": "places/wikidata.json",
    "what": "places"
   },

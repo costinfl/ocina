@@ -44,6 +44,17 @@ Later, without changing the above: ids of the other holders, `o:pers-`, `o:fam-`
 (inheritance, purchase, dowry, gift, unknown); **member of**; **same** (two estates are one, with the reason); **event** (sale, division, the
 secularisation of 1863, the expropriations of 1864, 1921 and 1945, 1949).
 
+### Holders over time
+
+`owners/holdings.json`, from `data/owners/holdings.csv`: claims **held** by other sources than the census, for one estate, in the order of the source. This can begin before 1775, if the source does.
+
+    { "claim": "held", "estate": "o:1831-plasa-jilava-ialomita-1", "asPrinted": "Vornicul Moruzi", "how": "marriage", "note": "…", "from": "1780", "to": "1797", "unsure": ["from", "to"], "src": ["soare1942"], "page": 24 }
+
+- `from`, `to`: years. `unsure` names those that have a question mark in the source; `null` and unsure: the source does not know; `null` alone: it gives no end.
+- `how`: `marriage`, `inheritance`, `purchase`, `agreement`: how it came to this holder, only if the source says so. `part`: a lot of the estate, as printed.
+- `holder`: the same person in `holders/people.json`, with `unsure: ["holder"]` if doubtful. `note`: our words. Living people are not named, so heirs stay "the heirs of".
+- It is not the census, and does not change it. Where it gives another holder for 1831, the page says so.
+
 ## Holders
 
     { "claim": "holders", "estate": "o:1831-…", "holders": [
@@ -136,6 +147,7 @@ source is our reading: it rests on the name with an office or a village, and `un
 | `catagrafie/1831.json` | `sources`, `entities` (estates), `claims` |
 | `holders/churches.json` | the monasteries, churches and bishoprics that the holders are joined to |
 | `holders/people.json` | the people that the owner has joined |
+| `owners/holdings.json` | who held an estate over time, by other sources |
 | `places/*.json` | only the places and units used: id, name, and the coordinates **copied from Hotar**, one file for each of Hotar's sources, because their licences differ. A place without `coord` is listed under its plasă as "without a point" |
 | `base/`, `ohm/` | rivers and today's borders, copied from Hotar as they are |
 

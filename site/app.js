@@ -97,6 +97,17 @@ function splitPart(e) {
   if (list.length < 2) return null;
   return line("each", el("ul", { className: "each" }, ...list.map((h) => el("li", {}, mark(h.kind ?? "unclear"), h.holder ? goHolder(h.holder, h.text) : el("span", { lang: "ro", dir: "ltr" }, h.text), joinDoubt(h), h.unsure?.some((u) => u !== "holder") ? note("⚠ ", t("unsureSplit")) : null))), note(t("splitByUs")));
 }
+const HOW = { marriage: () => t("byMarriage"), inheritance: () => t("inherited"), purchase: () => t("bought"), agreement: () => t("byAgreement") };
+/** Who held it over time, by other sources than the census; each with its years, a question mark where the source has one. */
+function ownersPart(e) {
+  if (!e.owners) return null;
+  const year = (c, k) => c[k] ? c[k] + (c.unsure?.includes(k) ? " (?)" : "") : c.unsure?.includes(k) ? "?" : "";
+  return line("ownersOver", el("ol", { className: "each owners" }, ...e.owners.map((c) => el("li", {},
+    el("span", { className: "years", dir: "ltr" }, `${year(c, "from")} – ${year(c, "to")}`.trim()), c.holder ? goHolder(c.holder, c.asPrinted) : el("span", { lang: "ro", dir: "ltr" }, c.asPrinted),
+    note(...[c.part ? el("span", { lang: "ro" }, c.part) : null, c.how ? HOW[c.how]() : null, t("bookPage", { n: c.page })].filter(Boolean).flatMap((x, i) => [i ? " · " : "", x])),
+    c.note ? el("span", { className: "note", lang: "en", dir: "ltr" }, c.note) : null, joinDoubt(c), c.differs ? doubt("notAsCensus") : null))),
+    note(t("questionMarks"), " ", ...[...new Set(e.owners.flatMap((c) => c.src))].flatMap((s, i) => [i ? "; " : "", el("span", { lang: "ro" }, data.sources[s].title)])));
+}
 function estatePart(e, place) {
   const { held, counted } = e, [one, more] = e.holders?.holders ?? [], others = [...new Set(e.lies.place)].filter((id) => id !== place.id).map((id) => data.places.get(id));
   const name = e.names[0], missing = (what) => el("span", { className: "muted" }, t(what));
@@ -113,6 +124,7 @@ function estatePart(e, place) {
       others.length ? line("together", ...others.flatMap((p, i) => [i ? ", " : "", go(p)])) : null,
       e.lies.check ? line("place", doubt("checkPlace")) : null,
       line("source", ...e.lies.src.map((s) => el("a", { href: data.sources[s].url, rel: "noopener", lang: "ro" }, data.sources[s].title)), note(t("scan", { n: e.scan }))),
+      ownersPart(e),
     ));
 }
 function placeCard(p) {
@@ -243,7 +255,7 @@ function translate() {
   document.title = `Ocina · ${t("tagline")}`;
   $("map").setAttribute("aria-label", t("mapLabel"));
   if (!data) return;
-  const link = (text, href) => el("a", { href, rel: "noopener" }, text), credits = Object.values(data.sources).flatMap((s, i) => [i ? "; " : "", link(s.title, s.url), " (", s.licence_url ? link(s.licence, s.licence_url) : s.licence, ")"]);
+  const link = (text, href) => el("a", { href, rel: "noopener" }, text), credits = Object.values(data.sources).flatMap((s, i) => [i ? "; " : "", s.url ? link(s.title, s.url) : s.title, " (", s.licence_url ? link(s.licence, s.licence_url) : s.licence, ")"]);
   $("footer").replaceChildren(t("footer"), " ", ...credits, ". ", link(t("report"), "https://github.com/costinfl/ocina/issues/new"), " · ", link("GitHub", "https://github.com/costinfl/ocina"));
   drawLegend();
 }

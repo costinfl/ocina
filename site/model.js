@@ -48,6 +48,11 @@ export function model(files) {
       if (!p.printed.includes(e.lies.asPrinted[i])) p.printed.push(e.lies.asPrinted[i]);
     });
   }
+  // Who held it over time, by other sources. `differs`: a holder of this time whom the census of 1831 does not name; one we cannot compare is not said to differ.
+  for (const c of of("owners").flatMap((f) => f.claims)) {
+    const e = estates.get(c.estate), named = (e.holders?.holders ?? []).map((h) => h.holder);
+    (e.owners ??= []).push({ ...c, differs: !!c.holder && c.from < "1831" && (!c.to || c.to > "1831") && named.length > 0 && named.every((id) => id && id !== c.holder) });
+  }
   for (const e of estates.values()) for (const h of e.holders?.holders ?? []) if (h.holder) addMention(holders.get(h.holder), h, e, places);
   const villages = [...places.values()].filter((p) => p.level === "village");
   for (const p of villages) p.kind = kindOfPlace(p.estates);

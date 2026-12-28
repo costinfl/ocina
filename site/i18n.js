@@ -18,6 +18,7 @@ export const I18N = {
     noWords: "Textul nu spune ce fel de deținător era. Un nume singur nu este o dovadă.", partly: "Despre ceilalți deținători textul nu spune ce erau.", each: "fiecare în parte", splitByUs: "Despărțiți de noi, prin reguli; textul de mai sus este cel din carte.", unsureSplit: "Despărțire nesigură",
     joinDoubt: "Legătură nesigură: poate fi alt așezământ", joinDoubtPerson: "Legătură nesigură: pot fi persoane diferite", relatives: "Rude", brother: "frate", uncle: "unchi", nephew: "nepot de frate", brotherInLaw: "cumnat", kinDoubt: "Nu este sigur că e aceeași persoană", holderCount: "Moșii: {e} · sate: {v}", spelled: "Scris în catagrafie:", joinedByUs: "Legat de noi: cartea dă numai numele.", joinTable: "Tabelul legăturilor", itsVillages: "Satele", shared: "împreună cu alții", noPointShort: "fără punct pe hartă",
     censusSays: "Moșia, după catagrafie:",
+    ownersOver: "deținători în timp", byMarriage: "prin căsătorie", inherited: "prin moștenire", bought: "prin cumpărare", byAgreement: "prin convenție", bookPage: "p. {n}", questionMarks: "Semnele de întrebare sunt ale autorului.", notAsCensus: "Catagrafia din 1831 numește alt deținător.",
   },
   hu: {
     tagline: "Kié volt e falu földje 1831-ben?", research: "Történeti kutatás, nem tulajdoni bizonyíték. Azt mutatja, mi áll egy 1831-es összeírásban, és ma senkinek nem ad jogot.",
@@ -38,6 +39,7 @@ export const I18N = {
     partly: "A többi birtokosról a szöveg nem mondja meg, mik voltak.", each: "egyenként", splitByUs: "Mi választottuk szét, szabályok szerint; a fenti szöveg a könyvé.", unsureSplit: "Bizonytalan szétválasztás",
     joinDoubt: "Bizonytalan azonosítás: lehet másik intézmény is", joinDoubtPerson: "Bizonytalan azonosítás: több különböző személy is lehet", relatives: "Rokonok", brother: "testvér", uncle: "nagybáty", nephew: "unokaöcs", brotherInLaw: "sógor", kinDoubt: "Nem biztos, hogy ugyanaz a személy", holderCount: "Birtokok: {e} · falvak: {v}", spelled: "Az összeírásban így írva:", joinedByUs: "Mi kapcsoltuk össze: a könyv csak a neveket adja.", joinTable: "Az összekapcsolások táblázata", itsVillages: "Falvai", shared: "másokkal együtt", noPointShort: "nincs pontja a térképen",
     censusSays: "A birtok az összeírás szerint:",
+    ownersOver: "birtokosok az időben", byMarriage: "házasság révén", inherited: "öröklés révén", bought: "vétel útján", byAgreement: "megegyezéssel", bookPage: "{n}. o.", questionMarks: "A kérdőjelek a szerzőtől valók.", notAsCensus: "Az 1831-es összeírás más birtokost nevez meg.",
   },
   de: {
     tagline: "Wem gehörte das Land dieses Dorfes 1831?",
@@ -59,6 +61,7 @@ export const I18N = {
     noWords: "Der Text sagt nicht, was für ein Inhaber es war. Ein Name allein ist kein Beleg.", partly: "Was die übrigen Inhaber waren, sagt der Text nicht.", each: "einzeln", splitByUs: "Von uns nach Regeln getrennt; der Text darüber ist der des Buches.", unsureSplit: "Trennung unsicher",
     joinDoubt: "Zuordnung unsicher: es kann ein anderes Haus sein", joinDoubtPerson: "Zuordnung unsicher: es können verschiedene Personen sein", relatives: "Verwandte", brother: "Bruder", uncle: "Onkel", nephew: "Neffe", brotherInLaw: "Schwager", kinDoubt: "Nicht sicher, dass es dieselbe Person ist", holderCount: "Güter: {e} · Dörfer: {v}", spelled: "In der Zählung geschrieben:", joinedByUs: "Von uns zugeordnet: das Buch gibt nur die Namen.", joinTable: "Tabelle der Zuordnungen", itsVillages: "Die Dörfer", shared: "mit anderen zusammen", noPointShort: "ohne Punkt auf der Karte",
     censusSays: "Das Gut laut Zählung:",
+    ownersOver: "Inhaber im Lauf der Zeit", byMarriage: "durch Heirat", inherited: "durch Erbschaft", bought: "durch Kauf", byAgreement: "durch Vereinbarung", bookPage: "S. {n}", questionMarks: "Die Fragezeichen stammen vom Autor.", notAsCensus: "Die Zählung von 1831 nennt einen anderen Inhaber.",
   },
   en: {
     tagline: "Who held the land of this village in 1831?", research: "Historical research, not proof of ownership. It shows what a census of 1831 says, and gives nobody any right today.",
@@ -78,6 +81,7 @@ export const I18N = {
     partly: "What the other holders were, the text does not say.", each: "one by one", splitByUs: "Split by us, by rules; the text above is that of the book.", unsureSplit: "The split is not sure",
     joinDoubt: "The join is doubtful: it can be another house", joinDoubtPerson: "The join is doubtful: they can be different people", relatives: "Relatives", brother: "brother", uncle: "uncle", nephew: "nephew", brotherInLaw: "brother-in-law", kinDoubt: "It is not certain that this is the same person", holderCount: "Estates: {e} · villages: {v}", spelled: "Written in the census:", joinedByUs: "Joined by us: the book gives only the names.", joinTable: "Table of the joins", itsVillages: "Its villages", shared: "with others", noPointShort: "no point on the map",
     censusSays: "The estate, in the census:",
+    ownersOver: "holders over time", byMarriage: "by marriage", inherited: "by inheritance", bought: "by purchase", byAgreement: "by agreement", bookPage: "p. {n}", questionMarks: "The question marks are the author's.", notAsCensus: "The census of 1831 names another holder.",
   },
   tr: {
     tagline: "1831’de bu köyün toprağı kimindi?", research: "Tarih araştırmasıdır, mülkiyet kanıtı değildir. 1831 tarihli bir sayımda yazanı gösterir; bugün kimseye hak vermez.",
@@ -97,6 +101,7 @@ export const I18N = {
     partly: "Öteki sahiplerin ne olduğunu metin söylemiyor.", each: "tek tek", splitByUs: "Kurallara göre biz ayırdık; yukarıdaki metin kitabındır.", unsureSplit: "Ayırma kesin değil",
     joinDoubt: "Eşleştirme kesin değil: başka bir kurum olabilir", joinDoubtPerson: "Eşleştirme kesin değil: farklı kişiler olabilir", relatives: "Akrabaları", brother: "erkek kardeş", uncle: "amca", nephew: "yeğen", brotherInLaw: "enişte veya kayınbirader", kinDoubt: "Aynı kişi olduğu kesin değil", holderCount: "Mülkler: {e} · köyler: {v}", spelled: "Sayımdaki yazılışı:", joinedByUs: "Biz eşleştirdik: kitap yalnızca adları veriyor.", joinTable: "Eşleştirme tablosu", itsVillages: "Köyleri", shared: "başkalarıyla birlikte", noPointShort: "haritada noktası yok",
     censusSays: "Sayıma göre mülk:",
+    ownersOver: "zaman içinde sahipleri", byMarriage: "evlilik yoluyla", inherited: "miras yoluyla", bought: "satın alarak", byAgreement: "anlaşmayla", bookPage: "s. {n}", questionMarks: "Soru işaretleri yazarındır.", notAsCensus: "1831 sayımı başka bir sahip veriyor.",
   },
   crh: {
     tagline: "1831 senesinde bu köyniñ toprağı kimniñ edi?", research: "Tarihiy araştırma, mülkiyet isbatı degil. 1831 senesiniñ cedvelinde yazılğanını köstere; bugün kimsege aq bermey.",
@@ -116,6 +121,7 @@ export const I18N = {
     partly: "Diger saipler kim olğanını metin aytmay.", each: "birer-birer", splitByUs: "Qaidelerge köre biz ayırdıq; yuqarıdaki metin kitapnıñdır.", unsureSplit: "Ayıruv qatiy degil",
     joinDoubt: "Bağ qatiy degil: başqa müessise ola bile", joinDoubtPerson: "Bağ qatiy degil: başqa-başqa adamlar ola bile", relatives: "Soy-aqrabaları", brother: "qardaş", uncle: "emce", nephew: "qardaş oğlu", brotherInLaw: "enişte ya da qayın", kinDoubt: "Aynı adam olğanı qatiy degil", holderCount: "Mülkler: {e} · köyler: {v}", spelled: "Cedvelde yazılışı:", joinedByUs: "Biz bağladıq: kitap yalıñız adlarnı bere.", joinTable: "Bağlar cedveli", itsVillages: "Köyleri", shared: "başqalarnen beraber", noPointShort: "haritada noqtası yoq",
     censusSays: "Cedvelge köre mülk:",
+    ownersOver: "vaqıt içinde saipleri", byMarriage: "evlenüv yolunen", inherited: "miras yolunen", bought: "satın alıp", byAgreement: "añlaşmanen", bookPage: "s. {n}", questionMarks: "Sual işaretleri müellifniñdir.", notAsCensus: "1831 senesiniñ cedveli başqa saip bere.",
   },
   rom: {
     tagline: "Kasqi sas e phuv kadale gavesqi ando 1831?",
@@ -136,6 +142,7 @@ export const I18N = {
     partly: "Pala e aver xulaja o teksto na phenel so sas.", each: "jekh po jekh", splitByUs: "Ulavde amendar, pala regule; o teksto opral si kodo andar o lil.", unsureSplit: "O ulavipe naj sigurno",
     joinDoubt: "O phandipe naj sigurno: šaj te avel aver khangeri", joinDoubtPerson: "O phandipe naj sigurno: šaj te aven aver manuša", relatives: "E neamurǎ", brother: "phral", uncle: "kak", nephew: "phralesqo ćhavo", brotherInLaw: "kumnato", kinDoubt: "Naj sigurno kaj si o sajekh manuš", holderCount: "Phuva: {e} · gava: {v}", spelled: "Sar si xramosardo ando ginavipe:", joinedByUs: "Phandlo amendar: o lil del numaj e anava.", joinTable: "E tabèla e phandimatenqi", itsVillages: "Lesqe gava", shared: "averença", noPointShort: "bi punktosqo pe mapa",
     censusSays: "E phuv, ando ginavipe:",
+    ownersOver: "xulaja ando vaxt", byMarriage: "katar o bijav", inherited: "katar o mirazo", bought: "kindo", byAgreement: "katar jekh kontrakto", bookPage: "p. {n}", questionMarks: "E pućhimasqe semnǎ si e autoresqe.", notAsCensus: "O ginavipe andar o 1831 phenel avere xulajes.",
   },
   he: {
     tagline: "מי החזיק באדמת הכפר הזה בשנת 1831?", research: "מחקר היסטורי, לא הוכחת בעלות. מוצג כאן מה שכתוב במפקד משנת 1831, והדבר אינו מקנה היום זכות לאיש.",
@@ -153,5 +160,6 @@ export const I18N = {
     noWords: "הטקסט אינו אומר איזה סוג מחזיק זה היה. שם לבדו אינו ראיה.", partly: "מה היו שאר המחזיקים, הטקסט אינו אומר.", each: "אחד אחד", splitByUs: "הופרדו על ידינו לפי כללים; הטקסט שלמעלה הוא של הספר.", unsureSplit: "ההפרדה אינה ודאית",
     joinDoubt: "הזיהוי אינו ודאי: ייתכן שזה מוסד אחר", joinDoubtPerson: "הזיהוי אינו ודאי: ייתכן שמדובר באנשים שונים", relatives: "קרובי משפחה", brother: "אח", uncle: "דוד", nephew: "אחיין", brotherInLaw: "גיס", kinDoubt: "לא ודאי שמדובר באותו אדם", holderCount: "אחוזות: {e} · כפרים: {v}", spelled: "כתוב במפקד:", joinedByUs: "קושר על ידינו: הספר נותן רק את השמות.", joinTable: "טבלת הקישורים", itsVillages: "הכפרים שלו", shared: "יחד עם אחרים", noPointShort: "ללא נקודה במפה",
     censusSays: "האחוזה לפי המפקד:",
+    ownersOver: "המחזיקים לאורך הזמן", byMarriage: "בנישואין", inherited: "בירושה", bought: "בקנייה", byAgreement: "בהסכם", bookPage: "עמ' {n}", questionMarks: "סימני השאלה הם של המחבר.", notAsCensus: "מפקד 1831 נוקב במחזיק אחר.",
   },
 };

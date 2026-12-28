@@ -3,7 +3,7 @@
 Only what NOTICE.md lists is published. A source that is not cleared stays in the git-ignored store/."""
 import json, sys
 from pathlib import Path
-import catagrafie_1831, places
+import catagrafie_1831, owners, people, places
 from common import ROOT
 
 FORMAT = 1
@@ -14,6 +14,7 @@ def build(tables, out, hotar):
     hotar = places.Hotar(hotar)
     rows = catagrafie_1831.load(tables)
     files, used = catagrafie_1831.build(rows, out, hotar)
+    files += owners.build(out, {"o:1831-" + r["id"].removeprefix("c1831:") for r in rows}, {r["id"] for r in people.ROWS})
     files += places.build(used, out, hotar)
     index = {"format": FORMAT, "rows": len(rows), "hotar": hotar.made, "files": files}
     (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

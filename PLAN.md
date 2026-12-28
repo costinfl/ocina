@@ -37,6 +37,7 @@
 
 ### 3. Before and after 1831
 - [ ] 1863–1864, c. 1900, 1921, 1945–1949 ([docs/sources-1831.md](docs/sources-1831.md), last part)
+- [x] Holders of one village over time, from a local study: Sălciile (`data/owners/holdings.csv`); others when a source is found
 - [ ] Moldavia and the other lands
 
 ### 4. Meridian

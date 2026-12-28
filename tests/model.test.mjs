@@ -12,6 +12,13 @@ test("Sălciile: the holder as printed, and our reading with its words", () => {
   assert.deepEqual([p.kind, e.kind.by, e.kind.words], ["boyar", "words", ["Luminăția sa", "beizadea"]]);
   assert.equal(e.counted.families, 200);
 });
+test("Sălciile over time: in order, joined to the census where they meet, and the difference said once", () => {
+  const { owners } = data.places.get("siruta:135155").estates[0];
+  assert.equal(owners.length, 10); assert.equal(owners[0].from, null); assert.deepEqual(owners[0].unsure, ["from", "to"]);
+  assert.equal(owners[3].holder, "o:pers-costache-caragea-beizadea");
+  assert.deepEqual(owners.filter((c) => c.differs).map((c) => c.asPrinted), ["Elena Bărcănescu"]);
+  assert.equal([...data.estates.values()].filter((e) => e.owners).length, 1);
+});
 test("one row with two villages is one estate at both; the one without a point has none", () => {
   const a = data.places.get("siruta:100772"), b = data.places.get("h:sat-colacu-plasa-jilava-ialomita");
   assert.equal(a.estates[0], b.estates[0]); assert.equal(b.coord, undefined); assert.deepEqual(b.printed, ["Colacu"]);
