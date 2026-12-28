@@ -39,4 +39,10 @@ class People(unittest.TestCase):
         for r in people.ROWS: self.assertTrue(r["id"].startswith("o:pers-") and r["name"] and r["note"], r)
 
 
+    def test_relations(self):
+        ids, pairs = {r["id"] for r in people.ROWS}, [frozenset((k["person"], k["of"])) for k in people.KIN]
+        self.assertEqual(len(pairs), len(set(pairs)))
+        for k in people.KIN: self.assertTrue({k["person"], k["of"]} <= ids and k["person"] != k["of"] and k["reason"] and k["page"] and k["is"] in ("brother", "nephew", "brotherInLaw"), k)
+
+
 if __name__ == "__main__": unittest.main()

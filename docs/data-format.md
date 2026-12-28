@@ -98,6 +98,12 @@ changes and is never reused. The joins are written one by one in `builders/table
 - Two that turn out to be one keep one id; the other stands in `was`, and links to it still work.
 - A father and a son with the same name and office cannot be told apart by this rule.
 
+### Relatives
+
+`holders/people.json` also has claims `{ "claim": "kin", "person", "is", "of", "src", "url", "note", "unsure"? }`: `person` is the `brother`, `nephew` or `brotherInLaw` of `of`. They are
+written in `builders/tables/kin.csv`, each with its page and reason. This is no genealogy: both are holders in the census, and nobody else is entered. That the holder is the person in the
+source is our reading: it rests on the name with an office or a village, and `unsure` says when that is weak.
+
 ## Kinds of holder
 
 | `kind` | Read from | A village is this colour |

@@ -15,6 +15,7 @@ export function kindOfPlace(estates) {
   const kinds = new Set(estates.map((e) => e.kind.kind)); kinds.delete("unclear");
   return kinds.size > 1 ? "mixed" : [...kinds][0] ?? "unclear";
 }
+const OTHER_WAY = { brother: "brother", nephew: "uncle", brotherInLaw: "brotherInLaw" };
 /** One mention of a holder: its estate, its spelling, and its villages. A village is doubtful, or shared, only if every mention there is. */
 function addMention(holder, h, e, places) {
   if (!holder.estates.includes(e)) holder.estates.push(e);
@@ -35,7 +36,9 @@ export function model(files) {
       if (c.claim === "kind") e[c.src.includes("ocina-rules") ? "read" : "printed"] = c; else e[c.claim] = c;
     }
   }
-  const holders = new Map(of("holders").flatMap((f) => f.entities).map((h) => [h.id, { ...h, estates: [], villages: new Map(), printed: new Map() }]));
+  const holders = new Map(of("holders").flatMap((f) => f.entities).map((h) => [h.id, { ...h, kin: [], estates: [], villages: new Map(), printed: new Map() }]));
+  // On each card: what the other one is to this one.
+  for (const c of of("holders").flatMap((f) => f.claims ?? [])) { holders.get(c.of).kin.push({ ...c, who: c.person, as: c.is }); holders.get(c.person).kin.push({ ...c, who: c.of, as: OTHER_WAY[c.is] }); }
   for (const e of estates.values()) {
     e.kind = kindOf(e);
     e.lies.place.forEach((id, i) => {

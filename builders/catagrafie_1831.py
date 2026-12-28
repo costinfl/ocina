@@ -67,6 +67,8 @@ def build(rows, out, hotar):
         claims += claims_of(r, id_, hotar)
     write(out / "catagrafie/1831.json", {"format": 1, "sources": SOURCES}, entities=entities, claims=claims)
     named = {h["holder"] for c in claims if c["claim"] == "holders" for h in c["holders"] if "holder" in h}
-    for name, table in ("churches", churches), ("people", people): write(out / f"holders/{name}.json", {"format": 1, "sources": {"ocina-rules": SOURCES["ocina-rules"]}}, entities=table.entities(named))
+    ours = {"ocina-rules": SOURCES["ocina-rules"]}
+    write(out / "holders/churches.json", {"format": 1, "sources": ours}, entities=churches.entities(named))
+    write(out / "holders/people.json", {"format": 1, "sources": ours | people.KIN_SOURCES}, entities=people.entities(named), claims=people.kin())
     used = {p for c in claims if c["claim"] == "lies" for p in c["place"]} | {e["district"] for e in entities}
     return [{"path": "catagrafie/1831.json", "what": "estates"}, {"path": "holders/churches.json", "what": "holders"}, {"path": "holders/people.json", "what": "holders"}], used
