@@ -17,6 +17,7 @@ It is a companion of [Hotar](https://github.com/costinfl/hotar), which knows the
 - [NOTICE.md](NOTICE.md): licences, and what must not be published
 
 Status: phase 1. The site shows the census of 1831, 3,550 rows: **https://www.costinfl.dev/ocina/**. Each merge into `main` updates it.
+A link can open a village (`#place=`) or a monastery (`#holder=o:inst-tismana`).
 
     python tools/check.py data/1831/holdings.csv          # is a table of the census sound?
     python builders/build.py                              # the table → site/data/ (needs a clone of Hotar beside this one, or --hotar)

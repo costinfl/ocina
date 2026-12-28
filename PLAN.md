@@ -30,7 +30,7 @@
 - [ ] The holders marked `unsure`, looked at one by one
 - [x] Join the same monastery, church or bishopric (`builders/tables/churches.csv`); the doubtful ones are marked
 - [ ] Join the same person, or family across villages, each join with a reason
-- [ ] Page of a holder: all estates on a date
+- [x] Page of a holder, for the churches that are joined: its estates on the map, found by any spelling
 
 ### 3. Before and after 1831
 - [ ] 1863–1864, c. 1900, 1921, 1945–1949 ([docs/sources-1831.md](docs/sources-1831.md), last part)
