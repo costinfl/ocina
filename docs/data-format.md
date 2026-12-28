@@ -102,11 +102,11 @@ changes and is never reused. The joins are written one by one in `builders/table
 `builders/tables/people.csv`: a given name, a surname and an office together, never a name alone. The owner approves each.
 
 - A woman named by her husband's office is a person of her own (`wife of clucer` in the table), not joined to him.
-- One name with two offices is two people, until the owner says otherwise (Grigore Ghica, *domn* and *cneaz*; Alecu Ghica, *spătar* and *vornic*, doubtful).
+- One name with two offices is two people, until the owner says otherwise (Grigore Ghica, *domn* and *cneaz*; Alecu Ghica, *spătar* and *vornic*, and three Filipescu, doubtful).
 - A surname and an office without a given name: only where the owner approves that row, and doubtful. `?` after the office of a form (`Văcărescu:ban?`) puts `unsure: ["holder"]` on the mentions of this form alone.
 - Doubtful, so joined with `unsure: ["holder"]` on every mention (`unsure` in the table): a lower office in counties that do not touch, a grade that differs,
   dead (*răposat*) in one row but not in another, the house (*casa*) in one row and the person in another.
-- Not joined: a surname that differs by a letter (unless the owner calls it a misreading, as *Gluca* for *Ghica*), a name without an office.
+- Not joined: a surname that differs by a letter (unless the owner calls it a misreading, as *Gluca* for *Ghica*); a name without an office, unless the owner approves that row (`Mihai Filipescu:?`), and then doubtful.
 - Two that turn out to be one keep one id; the other stands in `was`, and links to it still work.
 - One row can have a page too, if a source tells who it is; so people of one name are told apart (Alexandru Scarlat Ghica, *vornic*, and Alecu Ghica, *vornic* and *spătar*).
 - A father and a son with the same name and office cannot be told apart by this rule.
