@@ -3,7 +3,7 @@
 A form is `Given Surname:office`, the office as in offices.csv; `wife of` before it for a woman who is named by her husband's office (clucereasa). Names are compared
 without diacritics, without the article of the surname (Drugănescu, Drugănescul), and with one spelling of a given name. The kin of the one who is
 named are joined to nobody. Without an office, a title as printed (cocoana), only where a source tells who it is.
-A surname alone with an office only where the table has it so. `?` after the office: this form is doubtful, the others are not.
+A surname alone with an office, or a name without an office (`Mihai Filipescu:?`), only where the table has it so. `?` after the office: this form is doubtful, the others are not.
 `unsure`: yes, if the whole join is doubtful; the note says why. `was`: ids of people who turned out to be this one."""
 import csv, re
 from pathlib import Path
@@ -39,6 +39,7 @@ def find(h):
         if hit := BY.get((key(h.get("name", "")), "wife of " * ("wife" in o) + o["name"])): return joined(h, *hit)
     for title in h.get("title", []):
         if hit := BY.get((key(h.get("name", "")), title)): return joined(h, *hit)
+    if not h.get("office") and not h.get("title") and (hit := BY.get((key(h.get("name", "")), ""))): return joined(h, *hit)
     return {}
 
 
