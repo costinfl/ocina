@@ -182,7 +182,7 @@ function remember() {
   history.replaceState(null, "", "#" + hash.toString().replaceAll("%3A", ":"));
 }
 function readHash() {
-  const hash = new URLSearchParams(location.hash.slice(1)), id = hash.get("place"), holder = hash.get("holder");
+  const hash = new URLSearchParams(location.hash.slice(1)), id = hash.get("place"), old = hash.get("holder"), holder = [...data.holders.values()].find((h) => h.was?.includes(old))?.id ?? old;
   if (I18N[hash.get("lang")]) lang = hash.get("lang");
   // a link with another id of the place in Hotar, from before it was replaced, still works
   const now = data.places.has(id) ? id : [...data.estates.values()].flatMap((e) => Object.entries(e.lies.was ?? {})).find(([, old]) => old === id)?.[0];
