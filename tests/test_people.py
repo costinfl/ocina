@@ -15,7 +15,14 @@ class People(unittest.TestCase):
         for t in ["Măria sa Grigorie vodă Ghica", "domnul Grigore Vodă Ghica", "Grigore Ghica vodă", "cneazul Grigorie Ghica", "cneazul Grigore Ghica"]: self.assertEqual(who(t), [GHICA], t)
 
     def test_others_are_joined_to_nobody(self):
-        for t in ["cneazul Grigorie Șuțu", "cneazul Ioan Caragea", "căminar Alecu Ghica", "Grigore Ghica", "banul Grigore Brâncoveanu", "nepoții cneazului Grigore Ghica"]: self.assertNotIn(GHICA, who(t), t)
+        for t in ["cneazul Grigorie Șuțu", "cneazul Ioan Caragea", "căminar Alecu Ghica", "Grigore Ghica", "nepoții cneazului Grigore Ghica"]: self.assertNotIn(GHICA, who(t), t)
+
+    def test_name_surname_and_office_must_agree(self):
+        self.assertEqual(set(who("banul Grigore Brâncoveanu") + who("biv vel ban Gr. Brâncoveanu")), {"o:pers-grigore-brancoveanu-ban"})
+        self.assertEqual(who("cneazul Grigorie Șutul"), who("măria sa beizadea Grigore Șuțu"))                  # the owner's decision
+        self.assertNotEqual(who("paharnicul Grigorie Drugănescu"), who("stolnicul Grigorie Drugănescu"))      # two offices: not joined
+        self.assertEqual(who("clucereasa Zmaranda Otetelișanca"), ["o:pers-zmaranda-otetelisanca-clucereasa"])
+        for t in ["cneazul Ipsilant", "Barbu Știrbei", "vornicul Știrbei", "paharnicul Gheorghe Boldescu"]: self.assertEqual(who(t), [None], t)
 
     def test_the_table(self):
         used = {people.find(h).get("holder") for r in csv.DictReader((ROOT / "data/1831/holdings.csv").read_text(encoding="utf-8").splitlines()) for h in split(r["owner_as_printed"])["holders"]}

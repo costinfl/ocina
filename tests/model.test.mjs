@@ -30,7 +30,7 @@ test("one monastery under its spellings has all its estates; an unnamed Sf. Gheo
   assert.ok(data.holders.get("o:inst-tismana").estates.length > 40);
   for (const h of data.holders.values()) assert.ok(h.estates.length && h.villages.size, h.id);
   assert.ok([...data.holders.get("o:inst-margineni").villages.values()].some((v) => v.doubt) && [...data.holders.get("o:inst-tismana").villages.values()].every((v) => !v.doubt));
-  for (const e of data.estates.values()) for (const h of e.holders?.holders ?? []) if (h.name === "m-rea Sf. Gheorghe" || !["church", "person"].includes(h.type)) assert.equal(h.holder, undefined);
+  for (const e of data.estates.values()) for (const h of e.holders?.holders ?? []) if (h.name === "m-rea Sf. Gheorghe" || !["church", "person", "house"].includes(h.type)) assert.equal(h.holder, undefined);
 });
 test("Grigore Ghica, the former prince, is one holder as vodă and as cneaz", () => {
   const h = data.holders.get("o:pers-grigore-ghica-domn"), said = [...h.printed.keys()].join("; ");

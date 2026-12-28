@@ -48,10 +48,10 @@ def claims_of(r, estate, hotar):
 
 
 def joined(split, district):
-    """Churches (churches.py), and the few people that people.py joins, get the id of the one that is meant."""
+    """Churches (churches.py), and the people that people.py joins, get the id of the one that is meant."""
     for h in split["holders"]:
         if h["type"] == "church": h.update(churches.find(h, district))
-        elif h["type"] == "person": h.update(people.find(h))
+        elif h["type"] in ("person", "house"): h.update(people.find(h))
     return split
 
 

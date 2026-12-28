@@ -1,19 +1,24 @@
 """Which person is meant?   The joins are written one by one in builders/tables/people.csv, each with its reason; the owner approves each. A name in no row is joined to nobody.
 
-A form is `Given Surname:office`, the office as in offices.csv. Names are compared without diacritics, without the article of the surname (Drugănescu, Drugănescul),
-and with one spelling of a given name. A wife is not her husband, so a mention by his office (clucereasa) is joined to nobody here; nor are the kin of the one who is named."""
+A form is `Given Surname:office`, the office as in offices.csv; `wife of` before it for a woman who is named by her husband's office (clucereasa). Names are compared
+without diacritics, without the article of the surname (Drugănescu, Drugănescul), and with one spelling of a given name. The kin of the one who is named are joined to nobody."""
 import csv, re
 from pathlib import Path
 from kinds import fold
 
 ROWS = list(csv.DictReader(open(Path(__file__).parent / "tables/people.csv", encoding="utf-8")))
-GIVEN = {w: ws.split()[0] for ws in ["grigore grigorie gligore grig gr"] for w in ws.split()}      # add a name here with the first join that needs it
+GIVEN = {w: ws.split()[0] for ws in """grigore grigorie gligore grig gr|costandin constandin constantin|nicolae neculae niculae nicolac nicalae|gheorghe gh|ioan ion ioau|alecu aleco|raducan raducanu
+dumitrache dimitrache|elenca elenco elena|luxandra lucsandra ruxandra|iancu iancul|manolache manolaiche|alexandru alex|mihai mihail|teodorache tudorache|serban sarban|dinu dinul|nitu nitul
+barbu barbul barbului|dumitrascu dumitrasco|stefan stefani""".replace("\n", "|").split("|") for w in ws.split()}
 
 
 def key(name):
-    """Grigorie Ghica → grigore ghica."""
-    words = [w.strip(".,") for w in fold(name).lower().split()]
-    return " ".join([GIVEN.get(words[0], words[0]), *words[1:-1], *(re.sub(r"(?<=\w\w\w)(?:ul|u)$", "", w) for w in words[1:][-1:])]) if words else ""
+    """lancu Otetelișanul → iancu otetelisan. Signs, and one letter after the surname, are dirt of the scan."""
+    words = [w.strip(".,") for w in re.sub(r"[^\w\s.-]", "", fold(name)).lower().split() if w[0].isalpha()]
+    if len(words) == 3 and len(words[2]) == 1: words.pop()
+    if len(words) < 2: return ""
+    first = re.sub(r"^l(?=ancu|on|oan|ord|en[ae]|an[ea])", "i", words[0]).replace("gliit", "ghit")
+    return " ".join([GIVEN.get(first, first), *words[1:-1], re.sub(r"(?<=\w\w\w)(?:ul|u)$", "", words[-1]).replace("gliic", "ghic")])
 
 
 BY = {}
@@ -27,7 +32,7 @@ def find(h):
     """The field that a mention gets: { holder }, or nothing."""
     if "name" in h.get("unsure", []) or re.match(r"(nepo[tț]|fii|frați|moștenitor|clironom)", h["text"], re.I): return {}
     for o in h.get("office", []):
-        if "wife" not in o and (r := BY.get((key(h.get("name", "")), o["name"]))): return {"holder": r["id"]}
+        if r := BY.get((key(h.get("name", "")), "wife of " * ("wife" in o) + o["name"])): return {"holder": r["id"]}
     return {}
 
 
