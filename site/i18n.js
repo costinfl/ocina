@@ -15,7 +15,8 @@ export const I18N = {
     disagree: "Felul scris în catagrafie nu se potrivește cu vorbele despre deținător; sunt arătate amândouă.", kindDoubt: "Citirea depinde de un text încă neverificat.",
     readFrom: "Citit de noi din:", onlyCensus: "Vorbele despre deținător nu spun felul; acesta este felul moșiei, scris în catagrafie.",
     institution: "O școală, un spital, o epitropie, un oraș sau un consulat: niciunul dintre felurile de pe hartă.",
-    noWords: "Textul nu spune ce fel de deținător era. Un nume singur nu este o dovadă.", partly: "Despre ceilalți deținători textul nu spune ce erau.", censusSays: "Moșia, după catagrafie:",
+    noWords: "Textul nu spune ce fel de deținător era. Un nume singur nu este o dovadă.", partly: "Despre ceilalți deținători textul nu spune ce erau.", each: "fiecare în parte", splitByUs: "Despărțiți de noi, prin reguli; textul de mai sus este cel din carte.", unsureSplit: "Despărțire nesigură",
+    censusSays: "Moșia, după catagrafie:",
   },
   hu: {
     tagline: "Kié volt e falu földje 1831-ben?", research: "Történeti kutatás, nem tulajdoni bizonyíték. Azt mutatja, mi áll egy 1831-es összeírásban, és ma senkinek nem ad jogot.",
@@ -33,7 +34,8 @@ export const I18N = {
     disagree: "Az összeírásban szereplő fajta nem egyezik a birtokosról írt szavakkal; mindkettő látható.", kindDoubt: "Az olvasat még nem ellenőrzött szövegen alapul.",
     readFrom: "A mi olvasatunk ebből:", onlyCensus: "A birtokosról írt szavak nem árulják el a fajtáját; ez a birtok fajtája az összeírás szerint.",
     institution: "Iskola, kórház, alapítvány, város vagy konzulátus: a térkép egyik fajtája sem.", noWords: "A szöveg nem mondja meg, milyen birtokos volt. A név önmagában nem bizonyíték.",
-    partly: "A többi birtokosról a szöveg nem mondja meg, mik voltak.", censusSays: "A birtok az összeírás szerint:",
+    partly: "A többi birtokosról a szöveg nem mondja meg, mik voltak.", each: "egyenként", splitByUs: "Mi választottuk szét, szabályok szerint; a fenti szöveg a könyvé.", unsureSplit: "Bizonytalan szétválasztás",
+    censusSays: "A birtok az összeírás szerint:",
   },
   de: {
     tagline: "Wem gehörte das Land dieses Dorfes 1831?",
@@ -52,7 +54,8 @@ export const I18N = {
     kindDoubt: "Die Lesung beruht auf einem noch ungeprüften Text.", readFrom: "Von uns gelesen aus:",
     onlyCensus: "Die Worte über den Inhaber sagen die Art nicht; dies ist die Art des Gutes laut Zählung.",
     institution: "Eine Schule, ein Spital, eine Stiftung, eine Stadt oder ein Konsulat: keine der Arten auf der Karte.",
-    noWords: "Der Text sagt nicht, was für ein Inhaber es war. Ein Name allein ist kein Beleg.", partly: "Was die übrigen Inhaber waren, sagt der Text nicht.", censusSays: "Das Gut laut Zählung:",
+    noWords: "Der Text sagt nicht, was für ein Inhaber es war. Ein Name allein ist kein Beleg.", partly: "Was die übrigen Inhaber waren, sagt der Text nicht.", each: "einzeln", splitByUs: "Von uns nach Regeln getrennt; der Text darüber ist der des Buches.", unsureSplit: "Trennung unsicher",
+    censusSays: "Das Gut laut Zählung:",
   },
   en: {
     tagline: "Who held the land of this village in 1831?", research: "Historical research, not proof of ownership. It shows what a census of 1831 says, and gives nobody any right today.",
@@ -69,7 +72,8 @@ export const I18N = {
     disagree: "The kind printed in the census does not fit the words about the holder; both are shown.", kindDoubt: "The reading rests on a text that is not yet checked.",
     readFrom: "Read by us from:", onlyCensus: "The words about the holder do not tell the kind; this is the kind of the estate, printed in the census.",
     institution: "A school, a hospital, a trust, a town or a consulate: none of the kinds on the map.", noWords: "The text does not say what kind of holder this was. A name alone is no evidence.",
-    partly: "What the other holders were, the text does not say.", censusSays: "The estate, in the census:",
+    partly: "What the other holders were, the text does not say.", each: "one by one", splitByUs: "Split by us, by rules; the text above is that of the book.", unsureSplit: "The split is not sure",
+    censusSays: "The estate, in the census:",
   },
   tr: {
     tagline: "1831’de bu köyün toprağı kimindi?", research: "Tarih araştırmasıdır, mülkiyet kanıtı değildir. 1831 tarihli bir sayımda yazanı gösterir; bugün kimseye hak vermez.",
@@ -86,7 +90,8 @@ export const I18N = {
     checkPlace: "Hotar yeri birkaç yere ayırdı; hangisi olduğu bilinmiyor.", disagree: "Sayımda yazan tür, sahibi anlatan sözlere uymuyor; ikisi de gösteriliyor.",
     kindDoubt: "Okuma, henüz denetlenmemiş bir metne dayanıyor.", readFrom: "Bizim okumamız, şundan:", onlyCensus: "Sahibi anlatan sözler türünü söylemiyor; bu, sayımda yazan mülk türüdür.",
     institution: "Okul, hastane, vakıf, şehir veya konsolosluk: haritadaki türlerden hiçbiri değil.", noWords: "Metin sahibin türünü söylemiyor. Tek başına bir ad kanıt değildir.",
-    partly: "Öteki sahiplerin ne olduğunu metin söylemiyor.", censusSays: "Sayıma göre mülk:",
+    partly: "Öteki sahiplerin ne olduğunu metin söylemiyor.", each: "tek tek", splitByUs: "Kurallara göre biz ayırdık; yukarıdaki metin kitabındır.", unsureSplit: "Ayırma kesin değil",
+    censusSays: "Sayıma göre mülk:",
   },
   crh: {
     tagline: "1831 senesinde bu köyniñ toprağı kimniñ edi?", research: "Tarihiy araştırma, mülkiyet isbatı degil. 1831 senesiniñ cedvelinde yazılğanını köstere; bugün kimsege aq bermey.",
@@ -103,7 +108,8 @@ export const I18N = {
     checkPlace: "Hotar bu yerni bir qaç yerge böldi; qaysı olğanı belli degil.", disagree: "Cedveldeki çeşit saibi aqqındaki sözlerge uymay; ekisi de kösterile.",
     kindDoubt: "Oquluş daa teşkerilmegen metinge esaslana.", readFrom: "Biz şundan oqudıq:", onlyCensus: "Saibi aqqındaki sözler çeşitini aytmay; bu, cedvelde yazılğan mülk çeşitidir.",
     institution: "Mektep, hastahane, vaqıf, şeer ya da konsulluq: haritadaki çeşitlerniñ iç biri degil.", noWords: "Metin saibiniñ çeşitini aytmay. Tek bir ad isbat degil.",
-    partly: "Diger saipler kim olğanını metin aytmay.", censusSays: "Cedvelge köre mülk:",
+    partly: "Diger saipler kim olğanını metin aytmay.", each: "birer-birer", splitByUs: "Qaidelerge köre biz ayırdıq; yuqarıdaki metin kitapnıñdır.", unsureSplit: "Ayıruv qatiy degil",
+    censusSays: "Cedvelge köre mülk:",
   },
   rom: {
     tagline: "Kasqi sas e phuv kadale gavesqi ando 1831?",
@@ -121,7 +127,8 @@ export const I18N = {
     disagree: "So si xramosardo ando ginavipe na resel pes le lavença pala o xulaj; sikavas soldujen.", kindDoubt: "O drabaripe ačhel pe jekh teksto inke bi-dikhlo.",
     readFrom: "Amen drabardam andar:", onlyCensus: "E lava pala o xulaj na phenen so sas; kadava si so phenel o ginavipe pala e phuv.",
     institution: "Jekh škòla, špitàlo, epitropìa, fòro vaj konsulàto: khanči andar so si pe màpa.", noWords: "O teksto na phenel so sas o xulaj. Jekh anav korkoro naj dokumènto.",
-    partly: "Pala e aver xulaja o teksto na phenel so sas.", censusSays: "E phuv, ando ginavipe:",
+    partly: "Pala e aver xulaja o teksto na phenel so sas.", each: "jekh po jekh", splitByUs: "Ulavde amendar, pala regule; o teksto opral si kodo andar o lil.", unsureSplit: "O ulavipe naj sigurno",
+    censusSays: "E phuv, ando ginavipe:",
   },
   he: {
     tagline: "מי החזיק באדמת הכפר הזה בשנת 1831?", research: "מחקר היסטורי, לא הוכחת בעלות. מוצג כאן מה שכתוב במפקד משנת 1831, והדבר אינו מקנה היום זכות לאיש.",
@@ -136,6 +143,7 @@ export const I18N = {
     wholeRow: "לכל כפרי השורה יחד.", checkEstate: "ייתכן ששם האחוזה נקרא לא נכון; טרם הושווה לעמוד.", checkOwner: "שתי הקריאות של הסריקה שונות; טרם הושווה לעמוד.",
     checkPlace: "Hotar חילק את המקום לכמה מקומות; לא ידוע איזה מהם.", disagree: "הסוג הכתוב במפקד אינו מתאים למילים על המחזיק; שניהם מוצגים.", kindDoubt: "הקריאה נשענת על טקסט שטרם נבדק.",
     readFrom: "קראנו זאת מתוך:", onlyCensus: "המילים על המחזיק אינן אומרות את סוגו; זהו סוג האחוזה לפי המפקד.", institution: "בית ספר, בית חולים, קרן נאמנות, עיר או קונסוליה: אף אחד מן הסוגים שבמפה.",
-    noWords: "הטקסט אינו אומר איזה סוג מחזיק זה היה. שם לבדו אינו ראיה.", partly: "מה היו שאר המחזיקים, הטקסט אינו אומר.", censusSays: "האחוזה לפי המפקד:",
+    noWords: "הטקסט אינו אומר איזה סוג מחזיק זה היה. שם לבדו אינו ראיה.", partly: "מה היו שאר המחזיקים, הטקסט אינו אומר.", each: "אחד אחד", splitByUs: "הופרדו על ידינו לפי כללים; הטקסט שלמעלה הוא של הספר.", unsureSplit: "ההפרדה אינה ודאית",
+    censusSays: "האחוזה לפי המפקד:",
   },
 };

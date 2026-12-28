@@ -1,9 +1,9 @@
 """Estates and their holders in Wallachia in 1831 → catagrafie/1831.json. The format is in docs/data-format.md.
 
-One row of the census is one estate, with up to five claims: where it lies, who held it (as printed), how many people were counted, the
-kind of holder that the census prints, and the kind that we read from the holder's words (kinds.py)."""
+One row of the census is one estate, with up to six claims: where it lies, who held it (as printed), how many people were counted, the
+kind of holder that the census prints, and what we read from the holder's words: the kind (kinds.py) and each holder (holders.py)."""
 import csv, sys
-import kinds
+import holders, kinds
 from common import ROOT, write
 sys.path.insert(0, str(ROOT / "tools"))
 from check import problems, split
@@ -17,7 +17,7 @@ SOURCES = {
         "changes": "Our transcription of facts; places matched by Hotar.",
     },
     "ocina-rules": {
-        "title": "Ocina: the kind of holder, read from the words of the source by rules", "url": "https://github.com/costinfl/ocina/blob/main/builders/tables/kinds.csv",
+        "title": "Ocina: the holders and their kind, read from the words of the source by rules", "url": "https://github.com/costinfl/ocina/tree/main/builders",
         "licence": "CC0 1.0", "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     },
 }
@@ -44,7 +44,7 @@ def claims_of(r, estate, hotar):
     counted = {c: int(r[c]) for c in ("families", "labourers") if r[c]}
     if counted: yield claim("counted", counted)
     if r["estate_kind"]: yield claim("kind", kinds.printed(r["estate_kind"]) | {"asPrinted": r["estate_kind"]})
-    if r["owner_as_printed"]: yield claim("kind", kinds.read(r["owner_as_printed"]) | doubt, "ocina-rules")
+    if r["owner_as_printed"]: yield claim("kind", kinds.read(r["owner_as_printed"]) | doubt, "ocina-rules"); yield claim("holders", holders.split(r["owner_as_printed"]) | doubt, "ocina-rules")
 
 
 def build(rows, out, hotar):

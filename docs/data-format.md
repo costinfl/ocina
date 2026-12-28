@@ -28,7 +28,7 @@ Every claim has `estate`, `claim`, `src`, and dates as in [Hotar](https://github
 - **lies**: in these places of Hotar. The builder follows `moved` and `absorbed`; the id in the table is kept in `was` if it changed. If an old
   id has several new ones, all are given, with `check: ["place"]`.
 - **held**: by whom, in the words of the source, the whole cell in one piece. `tenure: "de-a valma"` if it says
-  that the land was held undivided. There is no holder id in phase 1.
+  that the land was held undivided. The holders in it are in **holders**.
 - **counted**: families and labourers of the whole row, all its villages together. They are never divided among the villages.
 - **kind**: what kind of holder. There are up to two, and they can disagree:
   - `src: ["catagrafie1831"]`: the kind the census prints, where it does (`boierească` → `boyar`, `mănăstirească` → `church`, `megieșească` → `free`), with its
@@ -36,12 +36,39 @@ Every claim has `estate`, `claim`, `src`, and dates as in [Hotar](https://github
   - `src: ["ocina-rules"]`: our reading of the holder's words, with the `words` it rests on and, for each of them, its `rule` in
     `builders/tables/kinds.csv`, where the limits of each rule are written.
   - `of`: the kinds of a `mixed` one.
-- `check` stands on the claim or name it is about: `owner` on **held** and on our **kind**, `estate` on the name. It is copied from the table and only
+- **holders** (`src: ["ocina-rules"]`): the cell of **held** split into holders by `builders/holders.py`, see below.
+- `check` stands on the claim or name it is about: `owner` on **held** and on our **kind** and **holders**, `estate` on the name. It is copied from the table and only
   leaves when it leaves the table.
 
-Later, in phase 2 and after, without changing the above: `holder` on **held**, with ids `o:pers-`, `o:fam-`, `o:inst-`, `o:obste-`; `share`; `basis`
+Later, without changing the above: ids of holders, `o:pers-`, `o:fam-`, `o:inst-`, `o:obste-`; `share`; `basis`
 (inheritance, purchase, dowry, gift, unknown); **member of**; **same** (two estates are one, with the reason); **event** (sale, division, the
 secularisation of 1863, the expropriations of 1864, 1921 and 1945, 1949).
+
+## Holders
+
+    { "claim": "holders", "estate": "o:1831-…", "holders": [
+        { "text": "biv vel sărdar Ștefan Miculescu", "type": "person", "office": [{ "name": "serdar", "grade": "vel", "former": true }], "name": "Ștefan Miculescu", "kind": "boyar" },
+        { "text": "Radu sin popa Ion", "type": "person", "kin": [{ "as": "son", "of": "popa Ion" }], "name": "Radu", "kind": "free", "member": true, "with": ["frații lui"] },
+        { "text": "moșneni pe trei moși și jumătate", "type": "free", "shares": 3.5, "kind": "free" }], "rest": ["alt trup"], "src": ["ocina-rules"], ... }
+
+Each one is a **mention** in one row, without an id: two mentions of one name are not said to be one person.
+
+| Field | Meaning |
+|---|---|
+| `text` | the piece of the cell, letter for letter, or without the marks at its ends |
+| `type` | `person`, `house` (*casa*: a family's or a dead person's), `family` (*boierii Plopeni*, *Dolățeștii*), `church`, `free` (*moșneni*, *trei moși*), `state`, `institution`, `others` (*lăcuitorii*) |
+| `name`, `from` | as printed, without office; *ot Craiova*. Spelling and case are not changed: *Radului Vodă* stays |
+| `office` | one or more: `name` from `builders/tables/offices.csv`, `grade` (*vel*, *vtori*, *treti*), `former` (*biv*), `wife` (*clucereasa*: her husband's office, or her late husband's) |
+| `title`, `late` | *popa*, *cocoana*, *dohtorul*; *răposat* |
+| `kin` | `as` (son, brother, wife …), and `of` in the source's words, or `to: "previous"`: the holder named before (*brat ego*). `as: "of"`: *a*, *al*, *lui*; the text does not say what |
+| `kind` | the kind, as in the claim **kind**, from the words about this holder; none if there are none. `member`: he is called *moșnean* by the words around his name |
+| `shares` | number of *moși*, where it is read |
+| `land` | the part of the estate he is named for, if the cell names parts |
+| `with` | people held with, not named: *cu cetașii lor*. `said`: other words about him |
+| `family` | the surname, if one in the plural stands for several: *Costache și Alecu Plopeștii* |
+| `unsure` | what a person should look at: `name`, `no name`, `office`, `surname` (*Ion și Radu Plopeanu*: is the first a Plopeanu too?), `type` (*m-rea Pasărea și Plumbuita*; a person or a piece of land?), `kinds`, `land` |
+
+`rest`: words that the rules did not place. Nothing with a capital letter is dropped in silence; a test checks it on the whole table.
 
 ## Kinds of holder
 
