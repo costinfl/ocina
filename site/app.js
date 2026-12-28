@@ -135,7 +135,7 @@ function districtCard(d) {
     ...(off.length ? [el("h3", {}, `${t("offMap")} (${number(off.length)})`), note(t("noPoint")), villageList(off)] : []),
   ];
 }
-const kindOfHolder = (h) => (h.type === "church" ? "church" : "boyar");        // a person is joined only by an office
+const kindOfHolder = (h) => h.kind ?? "unclear";        // what the words of its rows say
 const KIN = { brother: () => t("brother"), uncle: () => t("uncle"), nephew: () => t("nephew"), brotherInLaw: () => t("brotherInLaw") };
 /** A holder: its spellings, and its villages under their counties, the doubtful ones apart. */
 function holderCard(h) {
@@ -205,7 +205,7 @@ function entries() {
   ];
 }
 function setUpSearch() {
-  const rank = { village: 3, church: 2.5, boyar: 2.5, unit: 2, estate: 1, holder: 0 }; find = searcher(entries(), (e) => rank[e.what]);
+  const rank = { village: 3, church: 2.5, boyar: 2.5, unclear: 2.5, unit: 2, estate: 1, holder: 0 }; find = searcher(entries(), (e) => rank[e.what]);
   const q = $("q"), box = $("results"); let found = [], active = -1, timer;
   const close = () => { box.hidden = true; active = -1; q.setAttribute("aria-expanded", "false"); q.removeAttribute("aria-activedescendant"); };
   const pick = (i) => { if (!found[i]) return; close(); q.value = (found[i].entity.title ?? found[i].name).slice(0, 80); choose(found[i].entity.to); };
