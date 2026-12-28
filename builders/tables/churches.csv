@@ -71,7 +71,7 @@ o:inst-glavacioc,mănăstirea Glavacioc,glavacioc|zglavaciocu|zglavaciogu|zelava
 o:inst-gorgota,mănăstirea Gorgota,gorgota,,,
 o:inst-govora,mănăstirea Govora,govora,,,
 o:inst-gruiu,mănăstirea Gruiu,gruiu,,,
-o:inst-gura-motrului,mănăstirea Gura Motrului,gura motrului|motru,,m:motru,Motru can be a short name of Gura Motrului
+o:inst-gura-motrului,mănăstirea Gura Motrului,gura motrului|motru,,,m-rea Motru holds the village of Gura Motrului itself (the owner agreed on 2026-12-28)
 o:inst-hanu-grecilor,mănăstirea Hanu Grecilor,hanu grecilor,,,
 o:inst-horezu,mănăstirea Horezu,horezu|hurezu|orezu,,m:orezu,Hurez and Horez are one name; Orezul is in Argeș
 o:inst-hotarani,mănăstirea Hotărani,hotarani,,,
@@ -91,8 +91,7 @@ o:inst-mihai-voda,mănăstirea Mihai Vodă,mihai voda,,,
 o:inst-din-mijloc,schitul din Mijloc,s:@mijloc,,,
 o:inst-miiria,mănăstirea Miiria (Moldova),miiria,,,The name is not sure
 o:inst-mislea,mănăstirea Mislea,mislea|mislei,,,
-o:inst-mitropolia,Mitropolia,M:|M:@bucuresti,,M: dambovita,"In Dâmbovița, Mitropolia without a town can be the one ot Târgoviște"
-o:inst-mitropolia-targoviste,Mitropolia din Târgoviște,M:@targoviste,,,"The book names it apart; whether its estates were held apart, it does not say"
+o:inst-mitropolia,Mitropolia,M:|M:@bucuresti|M:@targoviste,,,Mitropolia ot Târgoviște is the same holder (the owner decided on 2026-12-28)
 o:inst-morunglav,mănăstirea Morunglav,moranglavu,,,
 o:inst-negoesti,mănăstirea Negoești,negoesti,,,
 o:inst-nucet,mănăstirea Nucet,nucetu,,,

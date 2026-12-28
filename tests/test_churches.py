@@ -18,7 +18,7 @@ class Churches(unittest.TestCase):
     def test_the_same_name_is_not_always_the_same_house(self):
         self.assertNotEqual(who("schitul Crasna", "gorj"), who("schitul Crasna", "sacuieni"))
         self.assertNotEqual(who("m-rea Râmnic", "sarat"), who("Episcopia Râmnic", "sarat"))
-        self.assertNotEqual(who("Mitropolia"), who("Mitropolia ot Târgoviște"))
+        self.assertEqual(who("Mitropolia"), who("Mitropolia ot Târgoviște"))
 
     def test_doubt_is_said_and_a_guess_is_not_made(self):
         self.assertEqual(who("m-rea Orezul", "arges"), [{"holder": "o:inst-horezu", "unsure": ["holder"]}])

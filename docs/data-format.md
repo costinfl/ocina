@@ -80,7 +80,7 @@ changes and is never reused. The joins are written one by one in `builders/table
 - The same name, apart from case and article (*Dealu, Dealul, Dealului*), spelling (*Tizmana*) or a clear misreading: joined.
 - Doubtful, but likely: joined, with `unsure: ["holder"]` on the mention and the reason in `note`. So is a skete that has the name of a monastery in another county.
 - Several can be meant (*Sf. Gheorghe*: Nou or Vechi?): not joined; the table has a row without an id that says why.
-- The same name far apart (*Crasna* in Gorj and in Săcuieni): two houses. So are a bishopric and a monastery of one town, and the Metropolis and *Mitropolia ot Târgoviște*.
+- The same name far apart (*Crasna* in Gorj and in Săcuieni): two houses. So are a bishopric and a monastery of one town.
 - `under` is not a join: a dependency and its mother house stay two.
 
 `name` is the usual name today, given by us; the book's spelling is in the mentions.
