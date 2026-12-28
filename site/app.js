@@ -13,6 +13,8 @@ const t = (key, values = {}) => I18N[lang][key].replace(/\{(\w+)\}/g, (_, k) => 
 const nameOf = (e) => e.names[0].name;
 const ARTICLED = { plasă: "plasa", plai: "plaiul", județ: "județul" };
 const unitName = (e) => `${ARTICLED[e.type] ?? e.type} ${nameOf(e)}`;
+const holderOf = () => data.holders.get(chosen);           // the holder that is chosen, if it is not a place
+const visible = (p) => shown.has(p.kind) || !!holderOf()?.villages.has(p);
 const number = (n) => n.toLocaleString(SiteLang.locale(lang));
 
 // ---- the map
@@ -33,14 +35,16 @@ function drawLines() {
   const own = lang === "rom" ? "rmy" : lang;
   for (const s of data.labels) L.tooltip({ permanent: true, direction: "center", className: "state", interactive: false }).setLatLng(s.at).setContent(el("span", {}, (s.names.find((n) => n.lang === own) ?? s.names[0]).name)).addTo(lines);
 }
-/** Unclear is a hollow ring and mixed is in ink, so that neither rests on a colour alone; the rare land of the state is larger. */
+/** If a holder is chosen, its villages have a ring, dashed where the join is doubtful, and the others are pale.
+ *  Unclear is a hollow ring and mixed is in ink, so that neither rests on a colour alone; the rare land of the state is larger. */
 function drawPoints() {
-  const zoom = map.getZoom(), r = Math.max(3, Math.min(8, 3 + (zoom - 7.5) * 1.1)), edge = css("--map");
+  const zoom = map.getZoom(), r = Math.max(3, Math.min(8, 3 + (zoom - 7.5) * 1.1)), edge = css("--map"), pick = css("--pick"), its = holderOf()?.villages;
   for (const [p, dot] of dots) {
-    const on = shown.has(p.kind), hollow = p.kind === "unclear", colour = css(`--${p.kind}`);
+    const on = visible(p), mine = its?.get(p), pale = its && !mine, hollow = p.kind === "unclear", colour = css(`--${p.kind}`);
     if (!on) { dot.remove(); continue; }
-    dot.setStyle({ radius: p.kind === "state" ? r + 1.5 : hollow ? r - 0.6 : r, weight: hollow ? 1.5 : 1, color: hollow ? colour : edge, fillColor: hollow ? edge : colour, fillOpacity: hollow ? 0.6 : 0.95 });
+    dot.setStyle({ radius: p.kind === "state" ? r + 1.5 : hollow ? r - 0.6 : r, weight: hollow ? 1.5 : 1, color: hollow ? colour : edge, fillColor: hollow ? edge : colour, opacity: pale ? 0.25 : 1, fillOpacity: pale ? 0.15 : hollow ? 0.6 : 0.95, dashArray: null, ...(mine ? { radius: r + 1.5, color: pick, weight: 2, dashArray: mine.doubt ? "3 3" : null } : {}) });
     dot.addTo(map);
+    if (mine) dot.bringToFront();
   }
   const p = data.places.get(chosen);
   if (p?.coord && p.level === "village") ring.setLatLng(p.coord).setStyle({ color: css("--pick"), radius: r + 4 }).addTo(map).bringToFront(); else ring.remove();
@@ -48,7 +52,7 @@ function drawPoints() {
 /** Names beside the villages, when there are few enough on the screen to be read. */
 function drawNames() {
   names.clearLayers();
-  const here = [...dots.keys()].filter((p) => shown.has(p.kind) && map.getBounds().contains(p.coord)), taken = [];
+  const here = [...dots.keys()].filter((p) => (holderOf() ? holderOf().villages.has(p) : shown.has(p.kind)) && map.getBounds().contains(p.coord)), taken = [];
   if (here.length > 60) return;
   for (const p of here) {
     const at = map.latLngToContainerPoint(p.coord), box = [at.x, at.y - 8, at.x + 14 + nameOf(p).length * 7, at.y + 8];
@@ -59,7 +63,7 @@ function drawNames() {
 /** The villages under the pointer, the closest first. */
 function placesAt(point) {
   const near = [];
-  for (const p of dots.keys()) if (shown.has(p.kind)) { const d = map.latLngToContainerPoint(p.coord).distanceTo(point); if (d < 11) near.push([d, p]); }
+  for (const p of dots.keys()) if (visible(p)) { const d = map.latLngToContainerPoint(p.coord).distanceTo(point); if (d < 11) near.push([d, p]); }
   return near.sort((a, b) => a[0] - b[0]).map(([, p]) => p);
 }
 
@@ -84,20 +88,23 @@ function kindPart(e) {
   if (e.read?.check && k.by === "words") out.push(note(t("kindDoubt")));
   return out;
 }
+const goHolder = (id, text) => el("button", { type: "button", className: "unit", lang: "ro", dir: "ltr", onclick: () => choose(id) }, text);
+const joinDoubt = (h) => h.unsure?.includes("holder") ? note("⚠ ", t("joinDoubt")) : null;
 /** The cell split into holders, where there are several. */
 function splitPart(e) {
   const list = e.holders?.holders ?? [];
   if (list.length < 2) return null;
-  return line("each", el("ul", { className: "each" }, ...list.map((h) => el("li", {}, mark(h.kind ?? "unclear"), el("span", { lang: "ro", dir: "ltr" }, h.text), h.unsure ? note("⚠ ", t("unsureSplit")) : null))), note(t("splitByUs")));
+  return line("each", el("ul", { className: "each" }, ...list.map((h) => el("li", {}, mark(h.kind ?? "unclear"), h.holder ? goHolder(h.holder, h.text) : el("span", { lang: "ro", dir: "ltr" }, h.text), joinDoubt(h), h.unsure?.some((u) => u !== "holder") ? note("⚠ ", t("unsureSplit")) : null))), note(t("splitByUs")));
 }
 function estatePart(e, place) {
-  const { held, counted } = e, others = [...new Set(e.lies.place)].filter((id) => id !== place.id).map((id) => data.places.get(id));
+  const { held, counted } = e, [one, more] = e.holders?.holders ?? [], others = [...new Set(e.lies.place)].filter((id) => id !== place.id).map((id) => data.places.get(id));
   const name = e.names[0], missing = (what) => el("span", { className: "muted" }, t(what));
   return el("section", { className: "estate" },
     el("h3", {}, name ? el("span", { lang: "ro" }, `${t("estate")} ${name.name}`) : t("landAt", { name: e.lies.asPrinted[e.lies.place.indexOf(place.id)] })),
     name?.check || e.check ? doubt("checkEstate") : null,
     el("dl", {},
-      line("holder", ...(held ? [quote(held.asPrinted), held.tenure ? note(t("undivided")) : null, held.check ? doubt("checkOwner") : null] : [missing("noOwner")])),
+      line("holder", ...(held ? [quote(held.asPrinted), held.tenure ? note(t("undivided")) : null, held.check ? doubt("checkOwner") : null,
+        ...(one?.holder && !more ? [el("div", {}, goHolder(one.holder, nameOf(data.holders.get(one.holder)))), joinDoubt(one)] : [])] : [missing("noOwner")])),
       splitPart(e),
       line("kind", ...kindPart(e)),
       line("families", counted?.families != null ? number(counted.families) : missing("notInBook"), others.length ? note(t("wholeRow")) : null),
@@ -127,6 +134,25 @@ function districtCard(d) {
     ...(off.length ? [el("h3", {}, `${t("offMap")} (${number(off.length)})`), note(t("noPoint")), villageList(off)] : []),
   ];
 }
+const kindOfHolder = (h) => (h.type === "church" ? "church" : "boyar");        // a person is joined only by an office
+/** A holder: its spellings, and its villages under their counties, the doubtful ones apart. */
+function holderCard(h) {
+  const list = (doubt) => {
+    const here = [...h.villages].filter(([, v]) => v.doubt === doubt), of = Map.groupBy(here, ([p]) => data.places.get(p.estates.find((e) => h.estates.includes(e)).district).in), byName = (a, b) => a.localeCompare(b, "ro");
+    return [...of].map(([id, ps]) => [unitName(data.places.get(id)), ps]).sort((a, b) => byName(a[0], b[0])).flatMap(([county, ps]) => [el("h4", { lang: "ro" }, county), el("ul", { className: "villages" }, ...ps.sort((a, b) => byName(a[0].printed[0], b[0].printed[0])).map(([p, v]) =>
+      el("li", {}, mark(p.kind), go(p, p.printed[0]), el("span", { className: "muted" }, nameOf(p) === p.printed[0] ? "" : ` ${nameOf(p)}`, v.shared ? ` · ${t("shared")}` : "", p.coord ? "" : ` · ${t("noPointShort")}`))))]);
+  };
+  const sure = list(false), doubtful = list(true);
+  return [
+    el("p", { className: "where" }, mark(kindOfHolder(h)), t(kindOfHolder(h))),
+    el("p", {}, t("holderCount", { e: number(h.estates.length), v: number(h.villages.size) })),
+    el("p", { className: "muted" }, t("spelled"), " ", ...[...h.printed].sort((a, b) => b[1] - a[1]).flatMap(([name, n], i) => [i ? ", " : "", quote(name), n > 1 ? ` ×${number(n)}` : ""])),
+    note(t("joinedByUs"), " ", el("a", { href: `https://github.com/costinfl/ocina/blob/main/builders/tables/${h.type === "church" ? "churches" : "people"}.csv`, rel: "noopener" }, t("joinTable"))),
+    h.note ? el("p", { className: "near", lang: "en", dir: "ltr" }, h.note) : null,
+    ...(sure.length ? [el("h3", {}, t("itsVillages")), ...sure] : []),
+    ...(doubtful.length ? [el("h3", {}, "⚠ ", t("joinDoubt")), ...doubtful] : []),
+  ];
+}
 /** Nothing chosen: every plasă under its county, so that a village without a point can be reached too. */
 function overview() {
   const counties = Map.groupBy(data.districts, (d) => d.in), byName = (a, b) => nameOf(a).localeCompare(nameOf(b), "ro");
@@ -134,37 +160,38 @@ function overview() {
     el("details", { open: counties.size === 1 }, el("summary", { lang: "ro" }, unitName(c)), el("ul", { className: "villages" }, ...ds.sort(byName).map((d) => el("li", {}, go(d), el("span", { className: "muted" }, ` ${number(d.villages.length)}`))))))];
 }
 function drawCard() {
-  const e = data.places.get(chosen), close = () => el("button", { type: "button", className: "icon", title: t("close"), ariaLabel: t("close"), onclick: () => choose(null) }, "×");
+  const e = data.places.get(chosen) ?? holderOf(), close = () => el("button", { type: "button", className: "icon", title: t("close"), ariaLabel: t("close"), onclick: () => choose(null) }, "×");
   if (!e) { $("card").replaceChildren(...overview()); return; }
-  $("card").replaceChildren(el("div", { className: "head" }, el("h2", { lang: "ro" }, e.level === "village" ? nameOf(e) : unitName(e)), close()), ...(e.level === "village" ? placeCard(e) : districtCard(e)).filter(Boolean));
+  $("card").replaceChildren(el("div", { className: "head" }, el("h2", { lang: "ro" }, e.level && e.level !== "village" ? unitName(e) : nameOf(e)), close()), ...(!e.level ? holderCard(e) : e.level === "village" ? placeCard(e) : districtCard(e)).filter(Boolean));
 }
 
 // ---- choosing, searching, the address
 
 function choose(id, move = true) {
-  const e = data.places.get(id);
+  const e = data.places.get(id) ?? data.holders.get(id), had = holderOf();
   chosen = e && e.level !== "county" ? id : null;
-  drawCard(); drawPoints(); remember();
+  drawCard(); drawPoints(); remember(); if (had || holderOf()) drawNames();
   if (!e || !move) return;
-  const at = e.level === "district" ? e.villages.filter((p) => p.coord).map((p) => p.coord) : e.coord ? [e.coord] : [];
+  const at = e.villages ? [...(e.level ? e.villages : e.villages.keys())].filter((p) => p.coord).map((p) => p.coord) : e.coord ? [e.coord] : [];
   if (at.length > 1) map.fitBounds(at, { padding: [40, 40], maxZoom: 12 });
   else if (at.length && (map.getZoom() < 9 || !map.getBounds().contains(at[0]))) map.setView(at[0], Math.max(map.getZoom(), 10));
 }
 function remember() {
-  const hash = new URLSearchParams(); if (chosen) hash.set("place", chosen); hash.set("lang", lang);
+  const hash = new URLSearchParams(); if (chosen) hash.set(holderOf() ? "holder" : "place", chosen); hash.set("lang", lang);
   history.replaceState(null, "", "#" + hash.toString().replaceAll("%3A", ":"));
 }
 function readHash() {
-  const hash = new URLSearchParams(location.hash.slice(1)), id = hash.get("place");
+  const hash = new URLSearchParams(location.hash.slice(1)), id = hash.get("place"), holder = hash.get("holder");
   if (I18N[hash.get("lang")]) lang = hash.get("lang");
   // a link with another id of the place in Hotar, from before it was replaced, still works
   const now = data.places.has(id) ? id : [...data.estates.values()].flatMap((e) => Object.entries(e.lies.was ?? {})).find(([, old]) => old === id)?.[0];
-  chosen = now && data.places.get(now).level !== "county" ? now : null;
+  chosen = data.holders.has(holder) ? holder : now && data.places.get(now).level !== "county" ? now : null;
 }
-/** Villages by today's name and the printed one, plăși, estates, and the words of the holder. The same words in two rows are two results, not one person. */
+/** Joined holders by their name and every spelling. Villages by today's name and the printed one, plăși, estates, and the words of the holder. The same words in two rows are two results, unless people.csv joins them. */
 function entries() {
   const names = (...all) => [...new Set(all)].map((name) => ({ name }));
   return [
+    ...[...data.holders.values()].map((h) => ({ id: h.id, what: kindOfHolder(h), title: nameOf(h), names: names(nameOf(h).replace(/^\S+ /, ""), nameOf(h), ...[...h.printed.keys()].flatMap((n) => [n, n.replace(/^\S+ /, "")])), to: h.id, where: () => t("holderCount", { e: number(h.estates.length), v: number(h.villages.size) }) })),
     ...data.villages.map((p) => ({ id: p.id, what: "village", names: names(...p.names.map((n) => n.name), ...p.printed), to: p.id, where: () => p.estates.map((e) => unitName(data.places.get(e.district)))[0] })),
     ...data.districts.map((d) => ({ id: d.id, what: "unit", names: names(nameOf(d)), to: d.id, where: () => unitName(data.places.get(d.in)) })),
     ...[...data.estates.values()].flatMap((e) => {
@@ -174,16 +201,16 @@ function entries() {
   ];
 }
 function setUpSearch() {
-  const rank = { village: 3, unit: 2, estate: 1, holder: 0 }; find = searcher(entries(), (e) => rank[e.what]);
+  const rank = { village: 3, church: 2.5, boyar: 2.5, unit: 2, estate: 1, holder: 0 }; find = searcher(entries(), (e) => rank[e.what]);
   const q = $("q"), box = $("results"); let found = [], active = -1, timer;
   const close = () => { box.hidden = true; active = -1; q.setAttribute("aria-expanded", "false"); q.removeAttribute("aria-activedescendant"); };
-  const pick = (i) => { if (!found[i]) return; close(); q.value = found[i].name.slice(0, 80); choose(found[i].entity.to); };
+  const pick = (i) => { if (!found[i]) return; close(); q.value = (found[i].entity.title ?? found[i].name).slice(0, 80); choose(found[i].entity.to); };
   const point = (i) => { active = i; [...box.children].forEach((li, k) => li.setAttribute("aria-selected", k === i)); q.setAttribute("aria-activedescendant", `r${i}`); box.children[i]?.scrollIntoView({ block: "nearest" }); };
   const run = () => {
     if (q.value.trim().length < 2) return close();
     found = find(q.value); active = -1;
     box.replaceChildren(...(found.length ? found.map(({ entity: e, name }, i) => el("li", { id: `r${i}`, role: "option", onmousedown: (ev) => { ev.preventDefault(); pick(i); } },
-      el("b", { lang: "ro", dir: "ltr" }, name), " ", el("span", { className: "muted" }, t(e.what)), el("small", { lang: "ro" }, e.where()))) : [el("li", { className: "muted" }, t("noResult"))]));
+      el("b", { lang: "ro", dir: "ltr" }, e.title ?? name), " ", el("span", { className: "muted" }, t(e.what)), el("small", e.title ? {} : { lang: "ro" }, e.where()))) : [el("li", { className: "muted" }, t("noResult"))]));
     box.hidden = false; q.setAttribute("aria-expanded", "true");
   };
   q.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(run, 120); });
@@ -245,7 +272,7 @@ async function main() {
   });
   map.on("mouseout", () => { cancelAnimationFrame(moving); hint.remove(); });
   map.on("click", (e) => { const found = placesAt(e.containerPoint); if (found.length) choose(found[(found.findIndex((p) => p.id === chosen) + 1) % found.length].id, false); });     // a second click takes the next one on the same spot
-  window.addEventListener("hashchange", () => { readHash(); translate(); drawCard(); drawAll(); });
+  window.addEventListener("hashchange", () => { readHash(); translate(); drawCard(); drawAll(); drawNames(); });
   new MutationObserver(drawAll).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", drawAll);
   document.body.dataset.ready = "1";

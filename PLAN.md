@@ -28,8 +28,10 @@
 ### 2. Holders
 - [x] Split `owner_as_printed` into holders, with rank and relation (`builders/holders.py`)
 - [ ] The holders marked `unsure`, looked at one by one
-- [ ] Join the same person, family or monastery across villages, each join with a reason
-- [ ] Page of a holder: all estates on a date
+- [x] Join the same monastery, church or bishopric (`builders/tables/churches.csv`); the doubtful ones are marked
+- [x] Join the same person across villages, where given name, surname and office agree (`builders/tables/people.csv`)
+- [ ] The doubtful people (docs/data-format.md, "People"), and families, each join with a reason
+- [x] Page of a holder, for the churches that are joined: its estates on the map, found by any spelling
 
 ### 3. Before and after 1831
 - [ ] 1863–1864, c. 1900, 1921, 1945–1949 ([docs/sources-1831.md](docs/sources-1831.md), last part)

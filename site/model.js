@@ -15,6 +15,14 @@ export function kindOfPlace(estates) {
   const kinds = new Set(estates.map((e) => e.kind.kind)); kinds.delete("unclear");
   return kinds.size > 1 ? "mixed" : [...kinds][0] ?? "unclear";
 }
+/** One mention of a holder: its estate, its spelling, and its villages. A village is doubtful, or shared, only if every mention there is. */
+function addMention(holder, h, e, places) {
+  if (!holder.estates.includes(e)) holder.estates.push(e);
+  const words = h.type === "church" ? h.name : h.text;      // a person: with the office, which the join rests on
+  holder.printed.set(words, (holder.printed.get(words) ?? 0) + 1);
+  const doubt = !!h.unsure?.includes("holder"), shared = e.holders.holders.length > 1;
+  for (const id of new Set(e.lies.place)) { const p = places.get(id), old = holder.villages.get(p); holder.villages.set(p, { doubt: doubt && (old?.doubt ?? true), shared: shared && (old?.shared ?? true) }); }
+}
 /** files: the parsed JSON of index.files, each with its `what`. */
 export function model(files) {
   const of = (what) => files.filter((f) => f.what === what), sources = {}, estates = new Map(), places = new Map();
@@ -27,6 +35,7 @@ export function model(files) {
       if (c.claim === "kind") e[c.src.includes("ocina-rules") ? "read" : "printed"] = c; else e[c.claim] = c;
     }
   }
+  const holders = new Map(of("holders").flatMap((f) => f.entities).map((h) => [h.id, { ...h, estates: [], villages: new Map(), printed: new Map() }]));
   for (const e of estates.values()) {
     e.kind = kindOf(e);
     e.lies.place.forEach((id, i) => {
@@ -35,9 +44,10 @@ export function model(files) {
       if (!p.printed.includes(e.lies.asPrinted[i])) p.printed.push(e.lies.asPrinted[i]);
     });
   }
+  for (const e of estates.values()) for (const h of e.holders?.holders ?? []) if (h.holder) addMention(holders.get(h.holder), h, e, places);
   const villages = [...places.values()].filter((p) => p.level === "village");
   for (const p of villages) p.kind = kindOfPlace(p.estates);
   const districts = [...places.values()].filter((p) => p.level === "district");
   for (const d of districts) d.villages = villages.filter((p) => p.estates.some((e) => e.district === d.id));
-  return { sources, estates, places, villages, districts, water: of("water").flatMap((f) => f.lines), today: of("today").flatMap((f) => f.lines), labels: of("today").flatMap((f) => f.labels ?? []) };
+  return { sources, estates, holders, places, villages, districts, water: of("water").flatMap((f) => f.lines), today: of("today").flatMap((f) => f.lines), labels: of("today").flatMap((f) => f.labels ?? []) };
 }
