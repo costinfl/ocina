@@ -292,7 +292,8 @@
 {"id":"o:pers-zmaranda-brailoaica-logofeteasa","type":"person","names":[{"name":"Zmaranda Brăiloaica, logofeteasa","lang":"ro"}],"note":"The given name, the surname and the office agree (the owner approved on 2026-12-28)"},
 {"id":"o:pers-zmaranda-cotofeanca-medelnicereasa","type":"person","names":[{"name":"Zmaranda Coțofeanca, medelnicereasa","lang":"ro"}],"note":"The given name, the surname and the office agree (the owner approved on 2026-12-28)"},
 {"id":"o:pers-zmaranda-izvoranca-clucereasa","type":"person","names":[{"name":"Zmaranda Izvoranca, clucereasa","lang":"ro"}],"note":"The given name, the surname and the office agree (the owner approved on 2026-12-28)"},
-{"id":"o:pers-zmaranda-otetelisanca-clucereasa","type":"person","names":[{"name":"Zmaranda Otetelișanca, clucereasa","lang":"ro"}],"note":"The given name, the surname and the office agree (the owner approved on 2026-12-28)"}
+{"id":"o:pers-zmaranda-otetelisanca-clucereasa","type":"person","names":[{"name":"Zmaranda Otetelișanca, clucereasa","lang":"ro"}],"note":"The given name, the surname and the office agree (the owner approved on 2026-12-28)"},
+{"id":"o:pers-elenca-barcaneasca","type":"person","names":[{"name":"Elenca Bărcăneasca","lang":"ro"}],"note":"One row. Perhaps Elena Bărcănescu, daughter of beizadea Costache Caragea, who held Sălciile after him (Ion N. Soare, Satul Sălciile, 1942, p. 25); only the name supports it (the owner approved it as doubtful on 2026-12-28)"}
 ],
 "claims":[
 {"claim":"kin","person":"o:pers-mihalache-ghica-vornic","is":"brother","of":"o:pers-grigore-ghica-domn","src":["ghika.net"],"url":"https://ghika.net/Branches/Dimitrie_Muntenia.pdf","note":"Sons of the ban Dimitrie Ghica, by two marriages. Mihai was great vornic in 1820, and is the only Mihai of this age in the tree"},

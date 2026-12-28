@@ -38,7 +38,8 @@ class People(unittest.TestCase):
         for t, other, sure in ("biv vel logofăt Văcărescu", "logofăt Iancu Văcărescu", False), ("banul Văcărescu", "banul Barbu Văcărescu", False), ("Măria sa Dumitrache Moruz", "beizadea Dumitrache Moruzu", True):
             [a], [b] = split(t)["holders"], split(other)["holders"]
             self.assertEqual(people.find(a), {**people.find(b), **({} if sure else {"unsure": ["holder"]})}, t); self.assertNotIn("unsure", people.find(b))
-        for t in ["Văcărescu", "vornicul Văcărescu", "banul Ghica"]: self.assertEqual(who(t), [None], t)
+        self.assertEqual(people.find(split("cocoana Elenca Bărcăneasca")["holders"][0]), {"holder": "o:pers-elenca-barcaneasca", "unsure": ["holder"]})
+        for t in ["Văcărescu", "vornicul Văcărescu", "banul Ghica", "cocoana Ralița Bărcăneasca"]: self.assertEqual(who(t), [None], t)
 
     def test_a_misreading(self): self.assertEqual(who("căminarul Alecu Gluca"), who("biv vel căminar Aleco Ghica"))
 
