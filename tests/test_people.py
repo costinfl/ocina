@@ -22,7 +22,11 @@ class People(unittest.TestCase):
         self.assertEqual(who("cneazul Grigorie Șutul"), who("măria sa beizadea Grigore Șuțu"))                  # the owner's decision
         self.assertNotEqual(who("paharnicul Grigorie Drugănescu"), who("stolnicul Grigorie Drugănescu"))      # two offices: not joined
         self.assertEqual(who("clucereasa Zmaranda Otetelișanca"), ["o:pers-zmaranda-otetelisanca-clucereasa"])
-        for t in ["cneazul Ipsilant", "Barbu Știrbei", "vornicul Știrbei", "paharnicul Gheorghe Boldescu"]: self.assertEqual(who(t), [None], t)
+        for t in ["cneazul Ipsilant", "Barbu Știrbei", "vornicul Știrbei", "casa răp.paharnic Petrache Gorneanu"]: self.assertEqual(who(t), [None], t)
+
+    def test_a_doubtful_join_says_so(self):
+        [h] = split("paharnicul Gheorghe Boldescu")["holders"]
+        self.assertEqual(people.find(h), {"holder": "o:pers-gheorghe-boldescu-paharnic", "unsure": ["holder"]})
 
     def test_the_table(self):
         used = {people.find(h).get("holder") for r in csv.DictReader((ROOT / "data/1831/holdings.csv").read_text(encoding="utf-8").splitlines()) for h in split(r["owner_as_printed"])["holders"]}

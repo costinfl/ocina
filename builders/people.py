@@ -1,7 +1,8 @@
 """Which person is meant?   The joins are written one by one in builders/tables/people.csv, each with its reason; the owner approves each. A name in no row is joined to nobody.
 
 A form is `Given Surname:office`, the office as in offices.csv; `wife of` before it for a woman who is named by her husband's office (clucereasa). Names are compared
-without diacritics, without the article of the surname (Drugănescu, Drugănescul), and with one spelling of a given name. The kin of the one who is named are joined to nobody."""
+without diacritics, without the article of the surname (Drugănescu, Drugănescul), and with one spelling of a given name. The kin of the one who is named are joined to nobody.
+`unsure`: yes, if the whole join is doubtful; the note says why."""
 import csv, re
 from pathlib import Path
 from kinds import fold
@@ -29,10 +30,10 @@ for r in ROWS:
 
 
 def find(h):
-    """The field that a mention gets: { holder }, or nothing."""
+    """The fields that a mention gets: { holder, unsure? }, or nothing."""
     if "name" in h.get("unsure", []) or re.match(r"(nepo[tț]|fii|frați|moștenitor|clironom)", h["text"], re.I): return {}
     for o in h.get("office", []):
-        if r := BY.get((key(h.get("name", "")), "wife of " * ("wife" in o) + o["name"])): return {"holder": r["id"]}
+        if r := BY.get((key(h.get("name", "")), "wife of " * ("wife" in o) + o["name"])): return {"holder": r["id"], **({"unsure": [*h.get("unsure", []), "holder"]} if r["unsure"] else {})}
     return {}
 
 

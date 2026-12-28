@@ -35,6 +35,7 @@ test("one monastery under its spellings has all its estates; an unnamed Sf. Gheo
 test("Grigore Ghica, the former prince, is one holder as vodă and as cneaz", () => {
   const h = data.holders.get("o:pers-grigore-ghica-domn"), said = [...h.printed.keys()].join("; ");
   assert.ok(/vodă/.test(said) && /cneaz/.test(said)); assert.equal(h.estates.length, 26);
+  assert.ok([...h.villages.values()].every((v) => !v.doubt)); assert.ok([...data.holders.get("o:pers-gheorghe-boldescu-paharnic").villages.values()].every((v) => v.doubt));
 });
 test("every village is in the list of a plasă", () => assert.equal(new Set(data.districts.flatMap((d) => d.villages)).size, data.villages.length));
 test("the colour: our reading, else the printed kind, else unclear; a disagreement is said", () => {

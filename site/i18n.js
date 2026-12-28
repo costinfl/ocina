@@ -16,7 +16,7 @@ export const I18N = {
     readFrom: "Citit de noi din:", onlyCensus: "Vorbele despre deținător nu spun felul; acesta este felul moșiei, scris în catagrafie.",
     institution: "O școală, un spital, o epitropie, un oraș sau un consulat: niciunul dintre felurile de pe hartă.",
     noWords: "Textul nu spune ce fel de deținător era. Un nume singur nu este o dovadă.", partly: "Despre ceilalți deținători textul nu spune ce erau.", each: "fiecare în parte", splitByUs: "Despărțiți de noi, prin reguli; textul de mai sus este cel din carte.", unsureSplit: "Despărțire nesigură",
-    joinDoubt: "Legătură nesigură: poate fi alt așezământ", holderCount: "Moșii: {e} · sate: {v}", spelled: "Scris în catagrafie:", joinedByUs: "Legat de noi: cartea dă numai numele.", joinTable: "Tabelul legăturilor", itsVillages: "Satele", shared: "împreună cu alții", noPointShort: "fără punct pe hartă",
+    joinDoubt: "Legătură nesigură: poate fi alt așezământ", joinDoubtPerson: "Legătură nesigură: pot fi persoane diferite", holderCount: "Moșii: {e} · sate: {v}", spelled: "Scris în catagrafie:", joinedByUs: "Legat de noi: cartea dă numai numele.", joinTable: "Tabelul legăturilor", itsVillages: "Satele", shared: "împreună cu alții", noPointShort: "fără punct pe hartă",
     censusSays: "Moșia, după catagrafie:",
   },
   hu: {
@@ -36,7 +36,7 @@ export const I18N = {
     readFrom: "A mi olvasatunk ebből:", onlyCensus: "A birtokosról írt szavak nem árulják el a fajtáját; ez a birtok fajtája az összeírás szerint.",
     institution: "Iskola, kórház, alapítvány, város vagy konzulátus: a térkép egyik fajtája sem.", noWords: "A szöveg nem mondja meg, milyen birtokos volt. A név önmagában nem bizonyíték.",
     partly: "A többi birtokosról a szöveg nem mondja meg, mik voltak.", each: "egyenként", splitByUs: "Mi választottuk szét, szabályok szerint; a fenti szöveg a könyvé.", unsureSplit: "Bizonytalan szétválasztás",
-    joinDoubt: "Bizonytalan azonosítás: lehet másik intézmény is", holderCount: "Birtokok: {e} · falvak: {v}", spelled: "Az összeírásban így írva:", joinedByUs: "Mi kapcsoltuk össze: a könyv csak a neveket adja.", joinTable: "Az összekapcsolások táblázata", itsVillages: "Falvai", shared: "másokkal együtt", noPointShort: "nincs pontja a térképen",
+    joinDoubt: "Bizonytalan azonosítás: lehet másik intézmény is", joinDoubtPerson: "Bizonytalan azonosítás: több különböző személy is lehet", holderCount: "Birtokok: {e} · falvak: {v}", spelled: "Az összeírásban így írva:", joinedByUs: "Mi kapcsoltuk össze: a könyv csak a neveket adja.", joinTable: "Az összekapcsolások táblázata", itsVillages: "Falvai", shared: "másokkal együtt", noPointShort: "nincs pontja a térképen",
     censusSays: "A birtok az összeírás szerint:",
   },
   de: {
@@ -57,7 +57,7 @@ export const I18N = {
     onlyCensus: "Die Worte über den Inhaber sagen die Art nicht; dies ist die Art des Gutes laut Zählung.",
     institution: "Eine Schule, ein Spital, eine Stiftung, eine Stadt oder ein Konsulat: keine der Arten auf der Karte.",
     noWords: "Der Text sagt nicht, was für ein Inhaber es war. Ein Name allein ist kein Beleg.", partly: "Was die übrigen Inhaber waren, sagt der Text nicht.", each: "einzeln", splitByUs: "Von uns nach Regeln getrennt; der Text darüber ist der des Buches.", unsureSplit: "Trennung unsicher",
-    joinDoubt: "Zuordnung unsicher: es kann ein anderes Haus sein", holderCount: "Güter: {e} · Dörfer: {v}", spelled: "In der Zählung geschrieben:", joinedByUs: "Von uns zugeordnet: das Buch gibt nur die Namen.", joinTable: "Tabelle der Zuordnungen", itsVillages: "Die Dörfer", shared: "mit anderen zusammen", noPointShort: "ohne Punkt auf der Karte",
+    joinDoubt: "Zuordnung unsicher: es kann ein anderes Haus sein", joinDoubtPerson: "Zuordnung unsicher: es können verschiedene Personen sein", holderCount: "Güter: {e} · Dörfer: {v}", spelled: "In der Zählung geschrieben:", joinedByUs: "Von uns zugeordnet: das Buch gibt nur die Namen.", joinTable: "Tabelle der Zuordnungen", itsVillages: "Die Dörfer", shared: "mit anderen zusammen", noPointShort: "ohne Punkt auf der Karte",
     censusSays: "Das Gut laut Zählung:",
   },
   en: {
@@ -76,7 +76,7 @@ export const I18N = {
     readFrom: "Read by us from:", onlyCensus: "The words about the holder do not tell the kind; this is the kind of the estate, printed in the census.",
     institution: "A school, a hospital, a trust, a town or a consulate: none of the kinds on the map.", noWords: "The text does not say what kind of holder this was. A name alone is no evidence.",
     partly: "What the other holders were, the text does not say.", each: "one by one", splitByUs: "Split by us, by rules; the text above is that of the book.", unsureSplit: "The split is not sure",
-    joinDoubt: "The join is doubtful: it can be another house", holderCount: "Estates: {e} · villages: {v}", spelled: "Written in the census:", joinedByUs: "Joined by us: the book gives only the names.", joinTable: "Table of the joins", itsVillages: "Its villages", shared: "with others", noPointShort: "no point on the map",
+    joinDoubt: "The join is doubtful: it can be another house", joinDoubtPerson: "The join is doubtful: they can be different people", holderCount: "Estates: {e} · villages: {v}", spelled: "Written in the census:", joinedByUs: "Joined by us: the book gives only the names.", joinTable: "Table of the joins", itsVillages: "Its villages", shared: "with others", noPointShort: "no point on the map",
     censusSays: "The estate, in the census:",
   },
   tr: {
@@ -95,7 +95,7 @@ export const I18N = {
     kindDoubt: "Okuma, henüz denetlenmemiş bir metne dayanıyor.", readFrom: "Bizim okumamız, şundan:", onlyCensus: "Sahibi anlatan sözler türünü söylemiyor; bu, sayımda yazan mülk türüdür.",
     institution: "Okul, hastane, vakıf, şehir veya konsolosluk: haritadaki türlerden hiçbiri değil.", noWords: "Metin sahibin türünü söylemiyor. Tek başına bir ad kanıt değildir.",
     partly: "Öteki sahiplerin ne olduğunu metin söylemiyor.", each: "tek tek", splitByUs: "Kurallara göre biz ayırdık; yukarıdaki metin kitabındır.", unsureSplit: "Ayırma kesin değil",
-    joinDoubt: "Eşleştirme kesin değil: başka bir kurum olabilir", holderCount: "Mülkler: {e} · köyler: {v}", spelled: "Sayımdaki yazılışı:", joinedByUs: "Biz eşleştirdik: kitap yalnızca adları veriyor.", joinTable: "Eşleştirme tablosu", itsVillages: "Köyleri", shared: "başkalarıyla birlikte", noPointShort: "haritada noktası yok",
+    joinDoubt: "Eşleştirme kesin değil: başka bir kurum olabilir", joinDoubtPerson: "Eşleştirme kesin değil: farklı kişiler olabilir", holderCount: "Mülkler: {e} · köyler: {v}", spelled: "Sayımdaki yazılışı:", joinedByUs: "Biz eşleştirdik: kitap yalnızca adları veriyor.", joinTable: "Eşleştirme tablosu", itsVillages: "Köyleri", shared: "başkalarıyla birlikte", noPointShort: "haritada noktası yok",
     censusSays: "Sayıma göre mülk:",
   },
   crh: {
@@ -114,7 +114,7 @@ export const I18N = {
     kindDoubt: "Oquluş daa teşkerilmegen metinge esaslana.", readFrom: "Biz şundan oqudıq:", onlyCensus: "Saibi aqqındaki sözler çeşitini aytmay; bu, cedvelde yazılğan mülk çeşitidir.",
     institution: "Mektep, hastahane, vaqıf, şeer ya da konsulluq: haritadaki çeşitlerniñ iç biri degil.", noWords: "Metin saibiniñ çeşitini aytmay. Tek bir ad isbat degil.",
     partly: "Diger saipler kim olğanını metin aytmay.", each: "birer-birer", splitByUs: "Qaidelerge köre biz ayırdıq; yuqarıdaki metin kitapnıñdır.", unsureSplit: "Ayıruv qatiy degil",
-    joinDoubt: "Bağ qatiy degil: başqa müessise ola bile", holderCount: "Mülkler: {e} · köyler: {v}", spelled: "Cedvelde yazılışı:", joinedByUs: "Biz bağladıq: kitap yalıñız adlarnı bere.", joinTable: "Bağlar cedveli", itsVillages: "Köyleri", shared: "başqalarnen beraber", noPointShort: "haritada noqtası yoq",
+    joinDoubt: "Bağ qatiy degil: başqa müessise ola bile", joinDoubtPerson: "Bağ qatiy degil: başqa-başqa adamlar ola bile", holderCount: "Mülkler: {e} · köyler: {v}", spelled: "Cedvelde yazılışı:", joinedByUs: "Biz bağladıq: kitap yalıñız adlarnı bere.", joinTable: "Bağlar cedveli", itsVillages: "Köyleri", shared: "başqalarnen beraber", noPointShort: "haritada noqtası yoq",
     censusSays: "Cedvelge köre mülk:",
   },
   rom: {
@@ -134,7 +134,7 @@ export const I18N = {
     readFrom: "Amen drabardam andar:", onlyCensus: "E lava pala o xulaj na phenen so sas; kadava si so phenel o ginavipe pala e phuv.",
     institution: "Jekh škòla, špitàlo, epitropìa, fòro vaj konsulàto: khanči andar so si pe màpa.", noWords: "O teksto na phenel so sas o xulaj. Jekh anav korkoro naj dokumènto.",
     partly: "Pala e aver xulaja o teksto na phenel so sas.", each: "jekh po jekh", splitByUs: "Ulavde amendar, pala regule; o teksto opral si kodo andar o lil.", unsureSplit: "O ulavipe naj sigurno",
-    joinDoubt: "O phandipe naj sigurno: šaj te avel aver khangeri", holderCount: "Phuva: {e} · gava: {v}", spelled: "Sar si xramosardo ando ginavipe:", joinedByUs: "Phandlo amendar: o lil del numaj e anava.", joinTable: "E tabèla e phandimatenqi", itsVillages: "Lesqe gava", shared: "averença", noPointShort: "bi punktosqo pe mapa",
+    joinDoubt: "O phandipe naj sigurno: šaj te avel aver khangeri", joinDoubtPerson: "O phandipe naj sigurno: šaj te aven aver manuša", holderCount: "Phuva: {e} · gava: {v}", spelled: "Sar si xramosardo ando ginavipe:", joinedByUs: "Phandlo amendar: o lil del numaj e anava.", joinTable: "E tabèla e phandimatenqi", itsVillages: "Lesqe gava", shared: "averença", noPointShort: "bi punktosqo pe mapa",
     censusSays: "E phuv, ando ginavipe:",
   },
   he: {
@@ -151,7 +151,7 @@ export const I18N = {
     checkPlace: "Hotar חילק את המקום לכמה מקומות; לא ידוע איזה מהם.", disagree: "הסוג הכתוב במפקד אינו מתאים למילים על המחזיק; שניהם מוצגים.", kindDoubt: "הקריאה נשענת על טקסט שטרם נבדק.",
     readFrom: "קראנו זאת מתוך:", onlyCensus: "המילים על המחזיק אינן אומרות את סוגו; זהו סוג האחוזה לפי המפקד.", institution: "בית ספר, בית חולים, קרן נאמנות, עיר או קונסוליה: אף אחד מן הסוגים שבמפה.",
     noWords: "הטקסט אינו אומר איזה סוג מחזיק זה היה. שם לבדו אינו ראיה.", partly: "מה היו שאר המחזיקים, הטקסט אינו אומר.", each: "אחד אחד", splitByUs: "הופרדו על ידינו לפי כללים; הטקסט שלמעלה הוא של הספר.", unsureSplit: "ההפרדה אינה ודאית",
-    joinDoubt: "הזיהוי אינו ודאי: ייתכן שזה מוסד אחר", holderCount: "אחוזות: {e} · כפרים: {v}", spelled: "כתוב במפקד:", joinedByUs: "קושר על ידינו: הספר נותן רק את השמות.", joinTable: "טבלת הקישורים", itsVillages: "הכפרים שלו", shared: "יחד עם אחרים", noPointShort: "ללא נקודה במפה",
+    joinDoubt: "הזיהוי אינו ודאי: ייתכן שזה מוסד אחר", joinDoubtPerson: "הזיהוי אינו ודאי: ייתכן שמדובר באנשים שונים", holderCount: "אחוזות: {e} · כפרים: {v}", spelled: "כתוב במפקד:", joinedByUs: "קושר על ידינו: הספר נותן רק את השמות.", joinTable: "טבלת הקישורים", itsVillages: "הכפרים שלו", shared: "יחד עם אחרים", noPointShort: "ללא נקודה במפה",
     censusSays: "האחוזה לפי המפקד:",
   },
 };
