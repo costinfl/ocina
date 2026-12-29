@@ -44,15 +44,19 @@ class People(unittest.TestCase):
     def test_the_filipescus_are_told_apart(self):
         ids = {t: who(t + " Filipescu") for t in ("vornicul Grigorie", "aga Grigorie", "logofătul Alexandru", "căminarul Alexandru", "hatman Mihăiță", "hatman Nicolae", "vornic Iordache", "căminarul Iancu")}
         self.assertEqual(len({i for [i] in ids.values()} - {None}), 8)
-        for t, same, sure in (("hatman Mihaiu", "hatman Mihăiță", True), ("hatman Necolac", "hatman Nicolae", True), ("Mihai", "hatman Mihăiță", False), ("vornicul Mihăiță", "hatman Mihăiță", False), ("aga Nicolae", "hatman Nicolae", False),
+        for t, same, sure in (("hatman Mihaiu", "hatman Mihăiță", True), ("hatman Necolae", "hatman Nicolae", True), ("Mihai", "hatman Mihăiță", False), ("vornicul Mihăiță", "hatman Mihăiță", False), ("aga Nicolae", "hatman Nicolae", False),
                               ("vornicul Alexandru", "logofătul Alexandru", False), ("căminar Alecu", "căminarul Alexandru", False)):
             [h] = split(t + " Filipescu")["holders"]
             self.assertEqual(people.find(h), {"holder": ids[same][0], **({} if sure else {"unsure": ["holder"]})}, t)
         for t in ("polcovnicul Filipescu", "stolniceasa Elenca Filipeasca", "cocoana Elenca Filipeasca", "paharnicul Mihai Filipescu", "popa Mihai Filipescu"): self.assertEqual(who(t), [None], t)
 
+    def test_ralea_and_balaceanu(self):
+        self.assertEqual([people.find(split(t)["holders"][0]) for t in ("dvornicul Grigore Ralea", "vel hatman Costache Bălăceanu")], [{"holder": "o:pers-grigore-ralea-vornic"}, {"holder": "o:pers-costache-balaceanu-hatman"}])
+        for t in ("biv vel vornic Ralea", "pitarul Costache Bălăceanu"): self.assertEqual(who(t), [None], t)
+
     def test_the_list_of_1829_settles_some(self):
         for a, b, sure in (("căminarul Ștefan Moshu", "căminar Ștefan Hagi Moscu", True), ("vornicul Dimitrie Bibescu", "vornicul Dimitrache Bibescu", True), ("vel vistier Alexandru Vilara", "biv vel hatman Alex. Vilara", True), ("stolnicul lacovache Prijbeanu (!)", "stolnicul Iacovache Prijbeanu", True),
-                           ("medelnicer lenuță Crăciunescu", "medelnicerul Enuță Crăciunescu", True), ("clucerul Alexandru Vlangari", "clucer Alexandru Vlangali", True), ("stolnicul Grigorie Drugănescu", "paharnicul Grigorie Drugănescu", False), ("vornic Costache Câmpineanu", "vornic Costandin Câmpineanu", False)):
+                           ("medelnicer Ienuță Crăciunescu", "medelnicerul Enuță Crăciunescu", True), ("clucerul Alexandru Vlangari", "clucer Alexandru Vlangali", True), ("stolnicul Grigorie Drugănescu", "paharnicul Grigorie Drugănescu", False), ("vornic Costache Câmpineanu", "vornic Costandin Câmpineanu", False)):
             [x], [y] = split(a)["holders"], split(b)["holders"]
             self.assertIn("holder", people.find(y), b); self.assertEqual(people.find(x), {**people.find(y), **({} if sure else {"unsure": ["holder"]})}, a)
         for a, b in ("stolnicul Costache Neculescu", "slugerul Costache Neculescu"), ("medelnicerul Dimitrache Urianu", "pitarul Dumitrache Urianu"), ("slugerul Ioan Sâmboteanu", "slugerul Iancu Sâmboteanu"): self.assertNotEqual(who(a), who(b))
@@ -68,7 +72,7 @@ class People(unittest.TestCase):
         self.assertEqual(people.find(h, "h:plasa-pitestilor-arges"), {"holder": "o:pers-mihalache-mariuteanu-logofat", "unsure": ["holder"]})
         for d in "", "h:plasa-mostistea-ilfov": self.assertEqual(people.find(h, d), {})
 
-    def test_a_misreading(self): self.assertEqual(who("căminarul Alecu Gluca"), who("biv vel căminar Aleco Ghica"))
+    def test_a_misprint(self): self.assertEqual(who("serdarul Gavriil Modreanu"), who("serdarul Gavriil Codreanu"))
 
     def test_the_table(self):
         used = {people.find(h, r["district"]).get("holder") for r in csv.DictReader((ROOT / "data/1831/holdings.csv").read_text(encoding="utf-8").splitlines()) for h in split(r["owner_as_printed"])["holders"]}

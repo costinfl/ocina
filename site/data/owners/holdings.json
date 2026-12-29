@@ -12,5 +12,5 @@
 {"claim":"held","estate":"o:1831-plasa-jilava-ialomita-1","asPrinted":"I. Gheorghiu","part":"Lotul II","how":"purchase","from":"1883","to":"1892","src":["soare1942"],"page":25},
 {"claim":"held","estate":"o:1831-plasa-jilava-ialomita-1","asPrinted":"Moștenitorii I. Gheorghiu","part":"Lotul II","how":"inheritance","from":"1892","to":null,"src":["soare1942"],"page":25},
 {"claim":"held","estate":"o:1831-plasa-ramnicului-de-jos-ramnicu-sarat-29","asPrinted":"d-lui stolnic Costache Neculescu","holder":"o:pers-costache-niculescu-stolnic","note":"The census says that he held it, and has now sold it","from":null,"to":"1831","src":["catagrafie1831"],"page":141},
-{"claim":"held","estate":"o:1831-plasa-ramnicului-de-jos-ramnicu-sarat-29","asPrinted":"d-lui vel hatman Costache Bălăceanu","how":"purchase","note":"The holder whom the census counts","from":"1831","to":null,"src":["catagrafie1831"],"page":141}
+{"claim":"held","estate":"o:1831-plasa-ramnicului-de-jos-ramnicu-sarat-29","asPrinted":"d-lui vel hatman Costache Bălăceanu","how":"purchase","holder":"o:pers-costache-balaceanu-hatman","note":"The holder whom the census counts","from":"1831","to":null,"src":["catagrafie1831"],"page":141}
 ]}

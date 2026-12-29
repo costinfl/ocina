@@ -130,14 +130,14 @@ def split(text, names=()):
     out, left, sold, land, landing, carry, skip = [], [], [], [], False, None, 0
     free_list, since = False, 0                                                # names after "trei moși:" are its members; `since`: the holders after the last one of another kind
     for mark, start, end in pieces(text, plain, found, rest):
-        for e, names in lands:                                                 # the land comes first, its holders after it
-            if start < e <= end: land, start, landing = names, e, False
+        for e, own in lands:                                                   # the land comes first, its holders after it
+            if start < e <= end: land, start, landing = own, e, False
         if carry is not None: start, carry = carry, None
         start = max(start, skip)
         while start < end and (m := LEAD.match(plain, start, end)) and m.end() > start: start = m.end()
         if m := SOLD.match(plain[start:]): sold.append(person(text, plain, found, start + m.end(), start + len(plain[start:end].rstrip()))); continue
         if at := land_at(plain, names, start):
-            land, start, landing = [text[a:b] for a, b in at[0]], at[1], False
+            land, start, landing = (land if landing else []) + [text[a:b] for a, b in at[0]], at[1], False
             if start >= end: skip = start; continue
             while start < end and (m := LEAD.match(plain, start, end)) and m.end() > start: start = m.end()
         elif (m := ELLIPSIS.match(plain, start, end)) and (mark in ("iar", ";") or mark in (".", ",", "si") and lands) and not re.match(r"\s*al?e? ", plain[m.end(1):m.end()] if not lands else ""):
@@ -180,6 +180,7 @@ def split(text, names=()):
             f = here[0]; h = {"text": text[start:end], "type": first}
             if first == "church":
                 h["name"] = " ".join(text[f[0]:max(f[4], f[1])].split()).strip(" .,"); tail = plain[f[4]:end]
+                if m := re.match(r" ?\[([^\]]+)\]", text[f[4]:end]): h["name"] += " " + m[1]; tail = tail[m.end():]           # Episcopia [Buzăului]: the editor's word
                 if m := re.match(r" (?:al|ai) (?=\S)|(?: ce este)?,? metoh\w* (?:al )?(?=\S)", tail): h["under"] = text[f[4] + m.end():end]
                 elif m := PLACE.search(tail): h["from"] = text[f[4] + m.start():end].strip(" .,")
         elif "free" in rules and not (first in ("rank", "arms", "boieri", "title", "princely") and re.search(NAME, plain[here[0][1]:here[rules.index("free")][0]])):
