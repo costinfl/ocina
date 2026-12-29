@@ -39,6 +39,23 @@ class Split(unittest.TestCase):
     def test_land(self):
         self.assertEqual(short("moșia Plopi stăpânită de m-rea Cozia, iar moșia Sălcii de boierii Plopeni", "name", "land"), [("m-rea Cozia", ["Plopi"]), ("Plopeni", ["Sălcii"])])
 
+    def test_land_that_the_row_names(self):
+        for text, want in [("Plopi a biv vel clucerului Radu Sălceanu, iar Sălcii de Stan Lungu", [("Radu Sălceanu", ["Plopi"]), ("Stan Lungu", ["Sălcii"])]), ("Plopi și Sălcii, stăpânite de banul Radu Lungu", [("Radu Lungu", ["Plopi", "Sălcii"])]),
+                           ("Plopi megieșească, stăpânită de doi moși", [(None, ["Plopi"])])]:
+            self.assertEqual([(h.get("name"), h.get("land")) for h in split(text, ["Plopi și Sălcii"])["holders"]], want)
+        self.assertEqual(split("Tița a postelnicului Ion", ["Plopi"])["holders"][0]["name"], "Tița")
+
+    def test_holders_without_a_mark_between_them(self):
+        self.assertEqual(short("comis Radu Plopeanu căminăreasa Anica Lungeanca", "name"), [("Radu Plopeanu",), ("Anica Lungeanca",)])
+        self.assertEqual(short("sluger Radu Plopescu d-lui Stan Lungu", "name"), [("Radu Plopescu",), ("Stan Lungu",)])
+        self.assertEqual(short("sluger Radu Plopeanu Stan Lungu", "name"), [("Radu Plopeanu",), ("Stan Lungu",)])
+        self.assertEqual(short("Radu Plopeanu i vtori portar Stan", "name"), [("Radu Plopeanu",), ("Stan",)])
+        self.assertEqual(short("comis. Radu Plopeanu", "name", "kind"), [("Radu Plopeanu", "boyar")])
+
+    def test_one_who_sold_is_no_holder(self):
+        s = split("s-au stăpânit de stolnic Radu Plopeanu și acum au vândut-o hatman Stan Lungu")
+        self.assertEqual(([h["name"] for h in s["holders"]], [h["name"] for h in s["before"]]), (["Stan Lungu"], ["Radu Plopeanu"]))
+
     def test_unsure_is_said(self):
         for text, what in [("Ion și Radu Plopeanu", "surname"), ("m-rea Pasărea și Plumbuita", "type"), ("polcovnic", "no name"), ("biv vel Radu Plopeanu", "office")]:
             self.assertIn(what, [u for h in split(text)["holders"] for u in h.get("unsure", [])], text)
@@ -52,8 +69,8 @@ class Table(unittest.TestCase):
     def test_nothing_is_added_and_no_name_is_dropped(self):
         for text in self.cells:
             s = split(text); left = text
-            for h in s["holders"]: self.assertIn(h["text"], text)
-            for x in [x for h in s["holders"] for x in (h["text"], *h.get("with", []), *h.get("said", []), *h.get("land", []))] + s.get("rest", []): left = left.replace(x, " ", 1)
+            for h in s["holders"] + s.get("before", []): self.assertIn(h["text"], text)
+            for x in [x for h in s["holders"] + s.get("before", []) for x in (h["text"], *h.get("with", []), *h.get("said", []), *h.get("land", []))] + s.get("rest", []): left = left.replace(x, " ", 1)
             self.assertIsNone(re.search(r"[A-Z]\w\w", kinds.fold(left)), (text, left))
 
     def test_no_name_is_dropped_inside_a_holder(self):

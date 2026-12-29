@@ -44,14 +44,14 @@ def claims_of(r, estate, hotar):
     counted = {c: int(r[c]) for c in ("families", "labourers") if r[c]}
     if counted: yield claim("counted", counted)
     if r["estate_kind"]: yield claim("kind", kinds.printed(r["estate_kind"]) | {"asPrinted": r["estate_kind"]})
-    if r["owner_as_printed"]: yield claim("kind", kinds.read(r["owner_as_printed"]) | doubt, "ocina-rules"); yield claim("holders", joined(holders.split(r["owner_as_printed"]), r["district"]) | doubt, "ocina-rules")
+    if r["owner_as_printed"]: yield claim("kind", kinds.read(r["owner_as_printed"]) | doubt, "ocina-rules"); yield claim("holders", joined(holders.split(r["owner_as_printed"], [r["estate"], *split(r["villages"])]), r["district"]) | doubt, "ocina-rules")
 
 
 def joined(split, district):
     """Churches (churches.py), and the people that people.py joins, get the id of the one that is meant."""
-    for h in split["holders"]:
+    for h in [*split["holders"], *split.get("before", [])]:
         if h["type"] == "church": h.update(churches.find(h, district))
-        elif h["type"] in ("person", "house"): h.update(people.find(h))
+        elif h["type"] in ("person", "house"): h.update(people.find(h, district))
     return split
 
 

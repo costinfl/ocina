@@ -11,7 +11,8 @@ How the villages were read and matched: [Hotar's notes](https://github.com/costi
 3,550 rows in 18 counties and 160 plăși and plaiuri. They are in `data/1831/holdings.csv`; see [NOTICE.md](../NOTICE.md).
 
 - **Holders**: each was read twice and joined word by word. 3,538 rows have one; in 705 the readings differ, mostly by a letter, and
-  the row says `owner` in `check`. They have not been compared with the page by a person.
+  the row says `owner` in `check`. Those rows have not been compared with the page by a person.
+  On 2026-12-29 the scans 120, 127, 128 and 129 (pp. 178–179, 192–195, 197) and 17 rows elsewhere were read again on the page image and corrected; 646 rows still say `owner`.
 - **Families**: the numbers of about 1,900 rows were compared with the page image. In 82 of the 145 plăși with a printed total the sum is exactly
   that total, and in 129 it is within 2%. What remains is mostly rows without numbers in the book, or misprints in it.
 - **Known oddities**: misprints are kept as printed. One village of plaiul Dâmbovița has 1391 families, where the total

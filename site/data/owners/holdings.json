@@ -1,5 +1,5 @@
 {"format":1,
-"sources":{"soare1942":{"title":"Pr. Ion N. Soare, Satul Sălciile. Studiu monografic, 1942","licence":"facts, cited"}},
+"sources":{"soare1942":{"title":"Pr. Ion N. Soare, Satul Sălciile. Studiu monografic, 1942","licence":"facts, cited"},"catagrafie1831":{"title":"Catagrafia obștească a Țării Românești din 1831, ed. I. Donat, I. Pătroiu, D. Ciobotea, Craiova, 1999","url":"https://archive.org/details/catagrafia-tarii-romanesti-din-1831","credit":"Ion Donat, Ion Pătroiu, Dinică Ciobotea","licence":"CC0 1.0","licence_url":"https://creativecommons.org/publicdomain/zero/1.0/","changes":"Our transcription of facts; places matched by Hotar."}},
 "claims":[
 {"claim":"held","estate":"o:1831-plasa-jilava-ialomita-1","asPrinted":"Banul Barbu Văcărescu","from":null,"to":"1758","unsure":["from","to"],"src":["soare1942"],"page":22},
 {"claim":"held","estate":"o:1831-plasa-jilava-ialomita-1","asPrinted":"Banul Dumitrache Ghica","how":"marriage","note":"Married Maria, daughter of Barbu Văcărescu (p. 23)","from":"1758","to":"1780","unsure":["from","to"],"src":["soare1942"],"page":22},
@@ -10,5 +10,7 @@
 {"claim":"held","estate":"o:1831-plasa-jilava-ialomita-1","asPrinted":"D. Hariton","part":"Lotul I","how":"purchase","note":"Bought together with I. Gheorghiu; the estate was then split in two","from":"1883","to":"1913","src":["soare1942"],"page":25},
 {"claim":"held","estate":"o:1831-plasa-jilava-ialomita-1","asPrinted":"Moștenitorii D. Hariton","part":"Lotul I","how":"inheritance","from":"1913","to":null,"src":["soare1942"],"page":25},
 {"claim":"held","estate":"o:1831-plasa-jilava-ialomita-1","asPrinted":"I. Gheorghiu","part":"Lotul II","how":"purchase","from":"1883","to":"1892","src":["soare1942"],"page":25},
-{"claim":"held","estate":"o:1831-plasa-jilava-ialomita-1","asPrinted":"Moștenitorii I. Gheorghiu","part":"Lotul II","how":"inheritance","from":"1892","to":null,"src":["soare1942"],"page":25}
+{"claim":"held","estate":"o:1831-plasa-jilava-ialomita-1","asPrinted":"Moștenitorii I. Gheorghiu","part":"Lotul II","how":"inheritance","from":"1892","to":null,"src":["soare1942"],"page":25},
+{"claim":"held","estate":"o:1831-plasa-ramnicului-de-jos-ramnicu-sarat-29","asPrinted":"d-lui stolnic Costache Neculescu","holder":"o:pers-costache-niculescu-stolnic","note":"The census says that he held it, and has now sold it","from":null,"to":"1831","src":["catagrafie1831"],"page":141},
+{"claim":"held","estate":"o:1831-plasa-ramnicului-de-jos-ramnicu-sarat-29","asPrinted":"d-lui vel hatman Costache Bălăceanu","how":"purchase","note":"The holder whom the census counts","from":"1831","to":null,"src":["catagrafie1831"],"page":141}
 ]}

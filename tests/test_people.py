@@ -22,7 +22,7 @@ class People(unittest.TestCase):
         self.assertEqual(who("cneazul Grigorie Șutul"), who("măria sa beizadea Grigore Șuțu"))                  # the owner's decision
         self.assertNotEqual(who("medelnicerul Dimitrache Urianu"), who("pitarul Dumitrache Urianu"))      # two offices: not joined
         self.assertEqual(who("clucereasa Zmaranda Otetelișanca"), ["o:pers-zmaranda-otetelisanca-clucereasa"])
-        for t in ["cneazul Ipsilant", "Barbu Știrbei", "vornicul Știrbei"]: self.assertEqual(who(t), [None], t)
+        for t in ["cneazul Ipsilant", "vornicul Știrbei"]: self.assertEqual(who(t), [None], t)
 
     def test_a_doubtful_join_says_so(self):
         [h] = split("paharnicul Gheorghe Boldescu")["holders"]
@@ -57,10 +57,21 @@ class People(unittest.TestCase):
             self.assertIn("holder", people.find(y), b); self.assertEqual(people.find(x), {**people.find(y), **({} if sure else {"unsure": ["holder"]})}, a)
         for a, b in ("stolnicul Costache Neculescu", "slugerul Costache Neculescu"), ("medelnicerul Dimitrache Urianu", "pitarul Dumitrache Urianu"), ("slugerul Ioan Sâmboteanu", "slugerul Iancu Sâmboteanu"): self.assertNotEqual(who(a), who(b))
 
+    def test_a_name_that_leaves_something_out(self):
+        for a, b, sure in (("banul Brâncoveanu", "banul Grigore Brâncoveanu", True), ("banu Bălăceanu", "banul Costandin Bălăceanu", False), ("casa domnului Ipsilant", "domnul Costandin Ipsilant", False), ("casa răp. Marin Butculescu", "serdar Marin Butculescu", True),
+                           ("Barbu Știrbei", "vornicul Barbu Știrbei", False), ("d-ei Elenca Crețuleasca", "păhărniceasa Elenca Crețuleasca", False)):
+            [x], [y] = split(a)["holders"], split(b)["holders"]
+            self.assertIn("holder", people.find(y), b); self.assertEqual(people.find(x), {**people.find(y), **({} if sure else {"unsure": ["holder"]})}, a)
+
+    def test_a_form_can_hold_for_one_county(self):
+        [h] = split("Mihalache Măriuțeanu")["holders"]
+        self.assertEqual(people.find(h, "h:plasa-pitestilor-arges"), {"holder": "o:pers-mihalache-mariuteanu-logofat", "unsure": ["holder"]})
+        for d in "", "h:plasa-mostistea-ilfov": self.assertEqual(people.find(h, d), {})
+
     def test_a_misreading(self): self.assertEqual(who("căminarul Alecu Gluca"), who("biv vel căminar Aleco Ghica"))
 
     def test_the_table(self):
-        used = {people.find(h).get("holder") for r in csv.DictReader((ROOT / "data/1831/holdings.csv").read_text(encoding="utf-8").splitlines()) for h in split(r["owner_as_printed"])["holders"]}
+        used = {people.find(h, r["district"]).get("holder") for r in csv.DictReader((ROOT / "data/1831/holdings.csv").read_text(encoding="utf-8").splitlines()) for h in split(r["owner_as_printed"])["holders"]}
         self.assertEqual({r["id"] for r in people.ROWS}, used - {None})
         was = [i for r in people.ROWS for i in r["was"].split("|") if i]
         self.assertFalse(set(was) & {r["id"] for r in people.ROWS})                       # an id is never used again

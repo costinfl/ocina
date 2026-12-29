@@ -36,7 +36,7 @@ Every claim has `estate`, `claim`, `src`, and dates as in [Hotar](https://github
   - `src: ["ocina-rules"]`: our reading of the holder's words, with the `words` it rests on and, for each of them, its `rule` in
     `builders/tables/kinds.csv`, where the limits of each rule are written.
   - `of`: the kinds of a `mixed` one.
-- **holders** (`src: ["ocina-rules"]`): the cell of **held** split into holders by `builders/holders.py`, see below.
+- **holders** (`src: ["ocina-rules"]`): the cell of **held** split into holders by `builders/holders.py`, see below. `before`: who had sold it by then, in the words of the census; not a holder.
 - `check` stands on the claim or name it is about: `owner` on **held** and on our **kind** and **holders**, `estate` on the name. It is copied from the table and only
   leaves when it leaves the table.
 
@@ -46,7 +46,7 @@ secularisation of 1863, the expropriations of 1864, 1921 and 1945, 1949).
 
 ### Holders over time
 
-`owners/holdings.json`, from `data/owners/holdings.csv`: claims **held** by other sources than the census, for one estate, in the order of the source. This can begin before 1775, if the source does.
+`owners/holdings.json`, from `data/owners/holdings.csv`: claims **held** by other sources than the census, or by the census where it tells of a sale (Lamba), for one estate, in the order of the source. This can begin before 1775, if the source does.
 
     { "claim": "held", "estate": "o:1831-plasa-jilava-ialomita-1", "asPrinted": "Vornicul Moruzi", "how": "marriage", "note": "…", "from": "1780", "to": "1797", "unsure": ["from", "to"], "src": ["soare1942"], "page": 24 }
 
@@ -75,7 +75,7 @@ Each one is a **mention** in one row. Only churches are joined, by `holder`; two
 | `kind` | the kind, as in the claim **kind**, from the words about this holder; none if there are none. `member`: he is called *moșnean* by the words around his name |
 | `under` | the church it belongs to, in the source's words: *schitul Seaca, metohul m-rii Cozia* |
 | `shares` | number of *moși*, where it is read |
-| `land` | the part of the estate he is named for, if the cell names parts |
+| `land` | the part of the estate he is named for, if the cell names parts; also *Braneții a vornicului …*, where the row has an estate or a village of this name |
 | `with` | people held with, not named: *cu cetașii lor*. `said`: other words about him |
 | `family` | the surname, if one in the plural stands for several: *Costache și Alecu Plopeștii* |
 | `unsure` | what a person should look at: `name`, `no name`, `office`, `surname` (*Ion și Radu Plopeanu*: is the first a Plopeanu too?), `type` (*m-rea Pasărea și Plumbuita*; a person or a piece of land?), `kinds`, `land`, `holder` (the join is doubtful) |
@@ -105,10 +105,11 @@ changes and is never reused. The joins are written one by one in `builders/table
 - One name with two offices is two people, until the owner says otherwise (Grigore Ghica, *domn* and *cneaz*; Alexandru Vilara, *hatman* and *vistier*; others only as doubtful, such as Alecu Ghica, *spătar* and *vornic*).
 - The list of boyars of 1829 (Filitti, 1929) helps: one man in it, with this name and office, is a reason to join *Niță*, *Ioniță* and *Ioan Drugănescu*; two men are a reason not to (Costache Neculescu, *stolnic* and *sluger*).
   Where it is silent, a difference of spelling is joined only as doubtful.
-- A surname and an office without a given name: only where the owner approves that row, and doubtful. `?` after the office of a form (`Văcărescu:ban?`) puts `unsure: ["holder"]` on the mentions of this form alone.
+- A surname and an office without a given name: only where the owner approves that row, and doubtful, unless a source has nobody else (*banul Brâncoveanu*). `?` after the office of a form (`Văcărescu:ban?`) puts `unsure: ["holder"]` on the mentions of this form alone.
 - Doubtful, so joined with `unsure: ["holder"]` on every mention (`unsure` in the table): a lower office in counties that do not touch, a grade that differs,
   dead (*răposat*) in one row but not in another, the house (*casa*) in one row and the person in another.
 - Not joined: a surname that differs by a letter (unless the owner calls it a misreading, as *Gluca* for *Ghica*); a name without an office, unless the owner approves that row (`Mihai Filipescu:?`), and then doubtful.
+  `@arges` after a form: only in that county.
 - Two that turn out to be one keep one id; the other stands in `was`, and links to it still work.
 - One row can have a page too, if a source tells who it is; so people of one name are told apart (Alexandru Scarlat Ghica, *vornic*, and Alecu Ghica, *vornic* and *spătar*).
 - A father and a son with the same name and office cannot be told apart by this rule.

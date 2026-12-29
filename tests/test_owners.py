@@ -14,7 +14,7 @@ class Owners(unittest.TestCase):
         c = owners.claim(ROW | {"from": "1913", "to": ""}); self.assertEqual((c["from"], c["to"]), ("1913", None)); self.assertNotIn("unsure", c)
 
     def test_what_cannot_be_read_is_refused(self):
-        for bad in {"from": "c. 1780"}, {"from": ""}, {"how": "theft"}, {"src": "somebody"}, {"page": ""}:
+        for bad in {"from": "c. 1780"}, {"from": "", "to": ""}, {"from": "", "to": "?"}, {"how": "theft"}, {"src": "somebody"}, {"page": ""}:
             with self.assertRaises(SystemExit, msg=bad): owners.claim(ROW | bad)
 
     def test_the_source_is_in_the_notice(self):

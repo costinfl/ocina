@@ -3,7 +3,8 @@
 A form is `Given Surname:office`, the office as in offices.csv; `wife of` before it for a woman who is named by her husband's office (clucereasa). Names are compared
 without diacritics, without the article of the surname (Drugănescu, Drugănescul), and with one spelling of a given name. The kin of the one who is
 named are joined to nobody. Without an office, a title as printed (cocoana), only where a source tells who it is.
-A surname alone with an office, or a name without an office (`Mihai Filipescu:?`), only where the table has it so. `?` after the office: this form is doubtful, the others are not.
+A surname alone with an office, or a name without an office (`Mihai Filipescu:?`), only where the table has it so. `?` after the office: this form is doubtful, the others are not;
+`@arges` after that: only in the plăși of this county.
 `unsure`: yes, if the whole join is doubtful; the note says why. `was`: ids of people who turned out to be this one."""
 import csv, re
 from pathlib import Path
@@ -27,19 +28,20 @@ def key(name):
 BY = {}
 for r in ROWS:
     for f in r["forms"].split("|"):
-        name, _, office = f.rpartition(":")
+        name, _, office = f.rpartition(":"); office, _, county = office.partition("@")
         sure = not (r["unsure"] or office.endswith("?"))
-        if BY.setdefault((key(name), office.rstrip("?")), (r, sure))[0] is not r: raise SystemExit(f"people.csv: {f} is in two rows")
+        if BY.setdefault((key(name), office.rstrip("?"), county), (r, sure))[0] is not r: raise SystemExit(f"people.csv: {f} is in two rows")
 
 
-def find(h):
+def find(h, district=""):
     """The fields that a mention gets: { holder, unsure? }, or nothing."""
+    name = key(h.get("name", "")); by = lambda office: BY.get((name, office, "")) or BY.get((name, office, district.rsplit("-", 1)[-1]))
     if "name" in h.get("unsure", []) or re.match(r"(nepo[tț]|fii|frați|moștenitor|clironom)", h["text"], re.I): return {}
     for o in h.get("office", []):
-        if hit := BY.get((key(h.get("name", "")), "wife of " * ("wife" in o) + o["name"])): return joined(h, *hit)
+        if hit := by("wife of " * ("wife" in o) + o["name"]): return joined(h, *hit)
     for title in h.get("title", []):
-        if hit := BY.get((key(h.get("name", "")), title)): return joined(h, *hit)
-    if not h.get("office") and not h.get("title") and (hit := BY.get((key(h.get("name", "")), ""))): return joined(h, *hit)
+        if hit := by(title): return joined(h, *hit)
+    if not h.get("office") and not h.get("title") and (hit := by("")): return joined(h, *hit)
     return {}
 
 
