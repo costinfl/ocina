@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4      # Hotar's data at the version that site/data was built with; to follow Hotar, change it and run builders/build.py
         with:
           repository: costinfl/hotar
-          ref: de372bec317cb58c623b33ff65f1d2a7b7bcd110
+          ref: 7389564b68004e0b725babdeff776ec6cbcd31b3
           path: .hotar
           sparse-checkout: site/data
       - uses: actions/setup-python@v5

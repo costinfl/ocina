@@ -17,7 +17,7 @@ How the villages were read and matched: [Hotar's notes](https://github.com/costi
   except after a word cut short (*răp.*, *logof.*) and once where a new sentence begins.
 - **Two rows were missing until 2026-12-29**: Găița și Pietroiu de Jos (Stelnica, Ialomița, no. 18) and Vulpeni (Oltețul de Sus, Romanați, no. 8 in the book). Ids
   never change, so Vulpeni is `7a`, and from Găvănești on our numbers in that plasă are one lower than those of the book. The end of every plasă was
-  compared with the book, and no other row is missing there. Pietroiu de Jos has no place of its own in Hotar; the row stands at Găița.
+  compared with the book, and no other row is missing there. Pietroiu de Jos has no point in Hotar yet, so the row is shown at Găița.
 - **Estates**: 260 names were marked `estate` in `check`. All were compared with the page image on 2026-12-29, by Claude and not by a person;
   none is marked now. An estate that the book prints as a dash has no name in the table.
 - **Families**: the numbers of about 1,900 rows were compared with the page image. In 82 of the 145 plăși with a printed total the sum is exactly
