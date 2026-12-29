@@ -70,6 +70,7 @@
 {"id":"rohgis:001539","level":"village","type":"sat","names":[{"name":"Dimieni","lang":"ro"}],"coord":[44.609,27.5617]},
 {"id":"rohgis:001541","level":"village","type":"sat","names":[{"name":"Ghimpați","lang":"ro"}],"coord":[44.5482,27.228]},
 {"id":"rohgis:001563","level":"village","type":"sat","names":[{"name":"Lăteni","lang":"ro"}],"coord":[44.5254,27.906]},
+{"id":"rohgis:001580","level":"village","type":"sat","names":[{"name":"Găița","lang":"ro"}],"coord":[44.5632,27.8905]},
 {"id":"rohgis:001583","level":"village","type":"sat","names":[{"name":"Chioara","lang":"ro"}],"coord":[44.6525,27.8273]},
 {"id":"rohgis:001632","level":"village","type":"sat","names":[{"name":"Fundul Crăsanilor","lang":"ro"}],"coord":[44.6187,26.8253]},
 {"id":"rohgis:001638","level":"village","type":"sat","names":[{"name":"Broștenii Vechi","lang":"ro"}],"coord":[44.6695,26.7413]},

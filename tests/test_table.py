@@ -10,7 +10,7 @@ GOOD = next(r for r in ROWS if r["id"] == "c1831:plasa-jilava-ialomita-1")
 
 
 class Table(unittest.TestCase):
-    def test_the_table_is_sound(self): self.assertEqual((len(ROWS), problems(ROWS)), (3550, []))
+    def test_the_table_is_sound(self): self.assertEqual((len(ROWS), problems(ROWS)), (3552, []))
 
     def test_salciile(self):
         r = next(r for r in ROWS if "siruta:135155" in r["places"])

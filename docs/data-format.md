@@ -163,7 +163,7 @@ One row for each row of the printed table.
 | Column | Meaning |
 |---|---|
 | `id` | `c1831:<plasă>-<number>`; never changes |
-| `district`, `no` | Hotar's id of the plasă or plai; the row in it |
+| `district`, `no` | Hotar's id of the plasă or plai; the row in it, a letter if it was added later (`7a`) |
 | `villages`, `places`, `place_match` | names as printed, Hotar's ids, and how Hotar found them; separated by `; ` |
 | `estate` | name of the estate, if printed |
 | `estate_kind` | `boierească`, `mănăstirească`, `megieșească`; empty in most rows, so empty does not mean boyar land |

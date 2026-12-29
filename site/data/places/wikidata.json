@@ -578,6 +578,7 @@
 {"id":"siruta:130080","level":"village","type":"sat","names":[{"name":"Blaj","lang":"ro"}],"coord":[44.2763,24.17393]},
 {"id":"siruta:130099","level":"village","type":"sat","names":[{"name":"Mărgăritești","lang":"ro"}],"coord":[44.29796,24.14794]},
 {"id":"siruta:130106","level":"village","type":"sat","names":[{"name":"Racovița","lang":"ro"}],"coord":[44.31522,24.12008]},
+{"id":"siruta:130133","level":"village","type":"sat","names":[{"name":"Vulpeni","lang":"ro"}],"coord":[44.47012,23.90928]},
 {"id":"siruta:130151","level":"village","type":"sat","names":[{"name":"Gropșani","lang":"ro"},{"name":"Satul Gropșani","lang":"ro"}],"coord":[44.44072,23.97047]},
 {"id":"siruta:130188","level":"village","type":"sat","names":[{"name":"Plopșorelu","lang":"ro"},{"name":"Bâzgărei","lang":"ro"}],"coord":[44.48178,23.89271]},
 {"id":"siruta:130197","level":"village","type":"sat","names":[{"name":"Prisaca","lang":"ro"}],"coord":[44.47262,23.9131]},
