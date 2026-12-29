@@ -1,18 +1,19 @@
-"""Who held one estate over time, from studies of single villages: data/owners/holdings.csv → site/data/owners/holdings.json.
+"""Who held one estate over time, from studies of single villages, or where the census itself tells of a sale: data/owners/holdings.csv → site/data/owners/holdings.json.
 
-`from`, `to`: a year; `1758?` if the source puts a question mark; `?` alone: it does not know; empty: the source gives no end. `how` it came to this holder: only what the source says.
+`from`, `to`: a year; `1758?` if the source puts a question mark; `?` alone: it does not know; empty: the source gives no beginning or no end. `how` it came to this holder: only what the source says.
 `holder`: the same person in holders/people.json; `unsure`: yes, if that is doubtful. `note`: in our words. Heirs are not named: they can be living people."""
 import csv, re
+from catagrafie_1831 import SOURCES as CENSUS
 from common import ROOT, write
 
 TABLE = ROOT / "data/owners/holdings.csv"
 HOW = {"", "marriage", "inheritance", "purchase", "agreement"}
-SOURCES = {"soare1942": {"title": "Pr. Ion N. Soare, Satul Sălciile. Studiu monografic, 1942", "licence": "facts, cited"}}
+SOURCES = {"soare1942": {"title": "Pr. Ion N. Soare, Satul Sălciile. Studiu monografic, 1942", "licence": "facts, cited"}, "catagrafie1831": CENSUS["catagrafie1831"]}
 
 
 def claim(r):
     years = [r["from"], r["to"]]
-    if not all(re.fullmatch(r"(\d{4})?\??", y) for y in years) or not years[0] or r["how"] not in HOW or r["src"] not in SOURCES or not r["page"].isdigit(): raise SystemExit(f"owners: cannot read {r}")
+    if not all(re.fullmatch(r"(\d{4})?\??", y) for y in years) or not re.search(r"\d", "".join(years)) or r["how"] not in HOW or r["src"] not in SOURCES or not r["page"].isdigit(): raise SystemExit(f"owners: cannot read {r}")
     unsure = [k for k in ("from", "to") if r[k].endswith("?")] + ["holder"] * (r["unsure"] == "yes")
     return {"claim": "held", "estate": r["estate"], "asPrinted": r["owner_as_printed"], **{k: r[k] for k in ("part", "how", "holder", "note") if r[k]},
             **{k: r[k].strip("?") or None for k in ("from", "to")}, **({"unsure": unsure} if unsure else {}), "src": [r["src"]], "page": int(r["page"])}

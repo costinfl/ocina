@@ -365,7 +365,7 @@ c1831:plasa-jiului-de-sus-gorj-22,h:plasa-jiului-de-sus-gorj,22,Preajba Mare,sir
 c1831:plasa-jiului-de-sus-gorj-23,h:plasa-jiului-de-sus-gorj,23,Preajba Mică,rohgis:005767,name,,,,logofeteasa Zmaranda Brăiloaica: stolnicul Costache Brăiloiu și părintele popa Mihai Cliiriscul,50,14,40,
 c1831:plasa-jiului-de-jos-gorj-1,h:plasa-jiului-de-jos-gorj,1,Broșteni,h:sat-brosteni-plasa-jiului-de-jos-gorj,several,,,,Zamfirache și Aleco Broștenii,111,19,40,owner
 c1831:plasa-jiului-de-jos-gorj-2,h:plasa-jiului-de-jos-gorj,2,Izvoarele,h:sat-izvoarele-plasa-jiului-de-jos-gorj,far,,megieșească,,trei tr<st i-1- mnri moși iiiu i,82,31,40,owner
-c1831:plasa-jiului-de-jos-gorj-3,h:plasa-jiului-de-jos-gorj,3,Văleni; Daia,siruta:81371; rohgis:005608,name; name,,,,vornicul Barbu Știrbei șimegiașT pe patru moși,83,29,40,owner
+c1831:plasa-jiului-de-jos-gorj-3,h:plasa-jiului-de-jos-gorj,3,Văleni; Daia,siruta:81371; rohgis:005608,name; name,,,,vornicul Barbu Știrbei și megiași pe patru moși,83,29,40,
 c1831:plasa-jiului-de-jos-gorj-4,h:plasa-jiului-de-jos-gorj,4,Sărdănești,siruta:81362,name,,,,medelnicerul Răducan Sărdănescu și megiași pe șapte moși,190,58,40,
 c1831:plasa-jiului-de-jos-gorj-5,h:plasa-jiului-de-jos-gorj,5,Plopșorul,siruta:81273,name,,megieșească,,unsprezece moși,151,25,40,
 c1831:plasa-jiului-de-jos-gorj-6,h:plasa-jiului-de-jos-gorj,6,Olari,siruta:81344,name,,,,m-rea Strâmba,43,6,40,
@@ -450,7 +450,7 @@ c1831:plasa-amarazii-de-sus-gorj-11,h:plasa-amarazii-de-sus-gorj,11,Ponoarele,ro
 c1831:plasa-amarazii-de-sus-gorj-12,h:plasa-amarazii-de-sus-gorj,12,Poenari,siruta:79399,name,,megieșească,,șase moși,121,18,41,
 c1831:plasa-amarazii-de-sus-gorj-13,h:plasa-amarazii-de-sus-gorj,13,Zorilești,siruta:81488,spelling,,megieșească,,patru moși,157,26,41,
 c1831:plasa-amarazii-de-sus-gorj-14,h:plasa-amarazii-de-sus-gorj,14,Pițicu; Bumbești,siruta:79371; siruta:79371,part; part,,,,logofăt Răducan Busuioceanu și doi moși,110,13,41,
-c1831:plasa-amarazii-de-sus-gorj-15,h:plasa-amarazii-de-sus-gorj,15,Stoiana,h:sat-stoiana-plasa-amarazii-de-sus-gorj,,,megieșească,,doi moși între care are puțintică parte și sărdărcasa Anica Ruset,49,9,41,owner
+c1831:plasa-amarazii-de-sus-gorj-15,h:plasa-amarazii-de-sus-gorj,15,Stoiana,h:sat-stoiana-plasa-amarazii-de-sus-gorj,,,megieșească,,doi moși între care are puțintică parte și sărdăreasa Anica Ruset,49,9,41,
 c1831:plasa-amarazii-de-sus-gorj-16,h:plasa-amarazii-de-sus-gorj,16,Cârligei,siruta:79380,name,,megieșească,,un moș,62,16,41,
 c1831:plasa-amarazii-de-sus-gorj-17,h:plasa-amarazii-de-sus-gorj,17,Sâtești,siruta:78301,name,,megieșească,,doi moși,31,8,41,
 c1831:plasa-amarazii-de-sus-gorj-18,h:plasa-amarazii-de-sus-gorj,18,Pereștii,rohgis:005448,spelling,,megieșească,,un moș,73,12,41,
@@ -942,7 +942,7 @@ c1831:plasa-amarazii-de-jos-dolj-10,h:plasa-amarazii-de-jos-dolj,10,Mileștii de
 c1831:plasa-amarazii-de-jos-dolj-11,h:plasa-amarazii-de-jos-dolj,11,Cornetu,siruta:70209,name,Cornetu și Valea Popeștilor,,,"medelnicerul Nicolae Caloianu, slugereasa Catinca Crăznăreasa. polcovnicul Ștefan Pârâianu. chir Crăciun. frații Ioanovici, Dumitrache sin Călugăru și Dofta Mortu. moșneni",99,30,55,owner
 c1831:plasa-amarazii-de-jos-dolj-12,h:plasa-amarazii-de-jos-dolj,12,Cioroiașu,h:sat-cioroiasu-plasa-amarazii-de-jos-dolj,far,Cioroiașu,,,Epitropia sărmanilor evgheniți,43,19,55,
 c1831:plasa-amarazii-de-jos-dolj-13,h:plasa-amarazii-de-jos-dolj,13,Izvoru,siruta:70254,name,Izvoru,,,clucereasa Zmaranda Otetelișanca,55,9,55,
-c1831:plasa-amarazii-de-jos-dolj-14,h:plasa-amarazii-de-jos-dolj,14,Băzgărei,siruta:130188,name,Murgașu de Jos,,,sărdăreasa Catinca Stenoica și losofeteasa Ruxandra Murpășanca,60,13,55,owner
+c1831:plasa-amarazii-de-jos-dolj-14,h:plasa-amarazii-de-jos-dolj,14,Băzgărei,siruta:130188,name,Murgașu de Jos,,,sărdăreasa Catinca Stenoica și logofeteasa Ruxandra Murgășanca,60,13,55,
 c1831:plasa-amarazii-de-jos-dolj-15,h:plasa-amarazii-de-jos-dolj,15,Motocii,siruta:73291,spelling,Motoci,,de-a valma,"Albu căpitan Motocu. Ene Motocu, Costandin Călugărescu Belivacă - adică trei moșneni împreună cu cetașii lor",36,8,55,
 c1831:plasa-amarazii-de-jos-dolj-16,h:plasa-amarazii-de-jos-dolj,16,Ureicheștii,siruta:73308,spelling,Ureicheștii,,de-a valma,medelnicereasa Safta Prisiceanca. medelnicereasa Safta Greceanca și armăsoaia Uta Vlădăianca,39,10,55,owner
 c1831:plasa-amarazii-de-jos-dolj-17,h:plasa-amarazii-de-jos-dolj,17,Mischii,siruta:73255,name,Mischii,,de-a valma,"patru moși: popa Păun sin popa Pătrașcu, Ion sin Stăncuțu, Nicolae Buză ot Craiova și Pătrașcu Zăbavă cu alți cetași ai lor moșneni. și armășoaia Golfineanca",98,13,55,
@@ -964,7 +964,7 @@ c1831:plasa-amarazii-de-jos-dolj-32,h:plasa-amarazii-de-jos-dolj,32,Pârsani,roh
 c1831:plasa-amarazii-de-jos-dolj-33,h:plasa-amarazii-de-jos-dolj,33,Breaza,h:sat-breaza-plasa-amarazii-de-jos-dolj,,Albeștii de Jos,,de-a valma,Ghiță Săndoiu cu 7 tovarăși ai săi,49,8,55,owner; estate
 c1831:plasa-amarazii-de-jos-dolj-34,h:plasa-amarazii-de-jos-dolj,34,Albeștii,siruta:70192,spelling,Albestii de Sus,,,m-rea Obedeanu,22,,55,estate
 c1831:plasa-amarazii-de-jos-dolj-35,h:plasa-amarazii-de-jos-dolj,35,Isalnita,siruta:70101,name,Isalnita,,,Ghiță Opran,294,56,55,
-c1831:plasa-amarazii-de-jos-dolj-36,h:plasa-amarazii-de-jos-dolj,36,Șitoaia,siruta:70628,name,Șitoaia,,,clucer za arie Grigorie Murgășanu șilancu Socoteanu,49,13,55,owner
+c1831:plasa-amarazii-de-jos-dolj-36,h:plasa-amarazii-de-jos-dolj,36,Șitoaia,siruta:70628,name,Șitoaia,,,clucer za arie Grigorie Murgășanu și Iancu Socoteanu,49,13,55,
 c1831:plasa-amarazii-de-jos-dolj-37,h:plasa-amarazii-de-jos-dolj,37,Almăju Birnici,siruta:70575,name,Almăju,,,păhărniceasa Sultana Almăjanca,110,24,55,owner
 c1831:plasa-amarazii-de-jos-dolj-38,h:plasa-amarazii-de-jos-dolj,38,Almăju Moșneni,siruta:70593,name,Almăju,,de-a valma,doi moși: Matei Pașa și căpitanul Costandin Almăijanu,55,8,55,owner
 c1831:plasa-amarazii-de-jos-dolj-39,h:plasa-amarazii-de-jos-dolj,39,Coțofenii de Mijloc,h:sat-cotofenii-de-mijloc-plasa-amarazii-de-jos-dolj,,Coțofeni,,,biv vel paharnic Ghiță Coțofeanu,62,9,55,
@@ -1125,7 +1125,7 @@ c1831:plasa-oltetului-de-sus-romanati-27,h:plasa-oltetului-de-sus-romanati,27,Ba
 c1831:plasa-oltetului-de-sus-romanati-28,h:plasa-oltetului-de-sus-romanati,28,Baloșul,h:sat-balosul-plasa-oltetului-de-sus-romanati-10,several,Belgunu,,de-a valma,boierii Brătășani,28,3,61,owner; estate
 c1831:plasa-oltetului-de-jos-romanati-1,h:plasa-oltetului-de-jos-romanati,1,Vladuleni,siruta:127992,name,VIlăduleni,,,banul Grigore Brâncoveanu,33,14,61,estate
 c1831:plasa-oltetului-de-jos-romanati-2,h:plasa-oltetului-de-jos-romanati,2,Șopârlița,siruta:128212,name,Brătășani,,de-a valma,"Costache Brătășanu. Grigore Brătășanu, Gh. Brătășanu și Costache Brătășanu sin polcovnicul Ioniță",166,38,61,
-c1831:plasa-oltetului-de-jos-romanati-3,h:plasa-oltetului-de-jos-romanati,3,Pârșcoveni,siruta:128187,name,"Pârșcoveni, Butoiu și Copozuia",,,"Pârșcoveni a biv vel clucerului loan Vlădăianu, Butoiu a m-rii Metaura (sic) și Copozuiaa polcovnicului Tudor Târnoveanu",224,55,61,owner
+c1831:plasa-oltetului-de-jos-romanati-3,h:plasa-oltetului-de-jos-romanati,3,Pârșcoveni,siruta:128187,name,"Pârșcoveni, Butoiu și Copozuia",,,"Pârșcoveni a biv vel clucerului Ioan Vlădăianu, Butoiu a m-rii Metaura (sic) și Copozuia a polcovnicului Tudor Târnoveanu",224,55,61,
 c1831:plasa-oltetului-de-jos-romanati-4,h:plasa-oltetului-de-jos-romanati,4,Racovița; Adunații ot Racovița,siruta:130106; h:sat-adunatii-ot-racovita-plasa-oltetului-de-jos-romanati,name; ,Racovița și Adunații ot Racovița,,,moșia Racovița a medelnicerului Dumitrache Jianu și Adunații ot Racovița a aceluiași,94,25,61,estate
 c1831:plasa-oltetului-de-jos-romanati-5,h:plasa-oltetului-de-jos-romanati,5,Fălcoiu,siruta:126987,name,,,de-a valma,medelnicer Dumitrache Jianu și sluger Amza Jianu cu frații lor,171,48,61,owner
 c1831:plasa-oltetului-de-jos-romanati-6,h:plasa-oltetului-de-jos-romanati,6,Braneții,siruta:125864,spelling,Brancții și Gorganu,,,"Braneții a vornicului Barbu Știrbei și Gorganu megieșească, stăpânită de doi moși",111,16,61,owner; estate
@@ -1133,7 +1133,7 @@ c1831:plasa-oltetului-de-jos-romanati-7,h:plasa-oltetului-de-jos-romanati,7,Vâl
 c1831:plasa-oltetului-de-jos-romanati-8,h:plasa-oltetului-de-jos-romanati,8,Bârza,siruta:125855,name,,,,"moșia Bârza stăpânită de postelnic Ioniță Bârzanul, moșia Vlăduțului sin Stanciu Belicâine și moșia de-a valma stăpânită de Nicolae Bârzanul și Tănasie și Mihai Bârzanii",100,26,61,
 c1831:plasa-oltetului-de-jos-romanati-9,h:plasa-oltetului-de-jos-romanati,9,Osica de Sus,siruta:128016,name,,,,banul Grigore Brâncoveanu,224,93,61,
 c1831:plasa-oltetului-de-jos-romanati-10,h:plasa-oltetului-de-jos-romanati,10,Cioroiul,h:sat-cioroiul-plasa-oltetului-de-jos-romanati,far,,,,cocoana Zinca Farfaroaica și m-rea Brâncoveni,228,57,61,
-c1831:plasa-oltetului-de-jos-romanati-11,h:plasa-oltetului-de-jos-romanati,11,Mărgăritărești,siruta:130099,name,,,,moșia armașului Șerban Mărgăritescu. moșie stăpânită de-a valma de Toma sin Ion. Niță Mărgăritescu și Andrei logofăt Băbeanul și moșia Radci polcovniceasa și Șerban postelnicul,109,17,61,owner
+c1831:plasa-oltetului-de-jos-romanati-11,h:plasa-oltetului-de-jos-romanati,11,Mărgăritărești,siruta:130099,name,,,,moșia armașului Șerban Mărgăritescu. moșie stăpânită de-a valma de Toma sin Ion. Niță Mărgăritescu și Andrei logofăt Băbeanul și moșia Radci polcovniceasa și Șerban postelnicul,109,17,61,
 c1831:plasa-oltetului-de-jos-romanati-12,h:plasa-oltetului-de-jos-romanati,12,Greci,siruta:128007,name,,,de-a valma,"casa răp. medelnicer Costache Greceanul, sluger Dumitrache Greceanu și Ioniță Viișoreanu",181,48,61,
 c1831:plasa-oltetului-de-jos-romanati-13,h:plasa-oltetului-de-jos-romanati,13,Blajul,siruta:130080,name,,,,căminar Alecu Ghica,25,7,61,
 c1831:plasa-oltetului-de-jos-romanati-14,h:plasa-oltetului-de-jos-romanati,14,Chiliile,rohgis:004296,name,,,,medelnicer Scarlat Mâinescul și pitar Ioniță Pleșoianul,21,3,61,
@@ -1385,7 +1385,7 @@ c1831:plasa-pitestilor-arges-9,h:plasa-pitestilor-arges,9,Noapteșu,siruta:13640
 c1831:plasa-pitestilor-arges-10,h:plasa-pitestilor-arges,10,Bărbătești-Zăgoneni,h:sat-barbatesti-zagoneni-plasa-pitestilor-arges,,Zăgoneni,,,"Episcopia,Argeș și Răducanu Văr za.ru V ‘",66,17,67,owner
 c1831:plasa-pitestilor-arges-11,h:plasa-pitestilor-arges,11,Bâțcovul,h:sat-batcovul-plasa-pitestilor-arges,,Batcovul,,,ni-rea Tutana și nurca Cotmeana,234,38,67,owner
 c1831:plasa-pitestilor-arges-12,h:plasa-pitestilor-arges,12,Groșii,siruta:14138,spelling,Groșii,,,Aleco Rătescu. casa răp. Iordache Ungurelu și moșie megieșească stăpânită de-a valma de trei moși,84,,67,
-c1831:plasa-pitestilor-arges-13,h:plasa-pitestilor-arges,13,Gura Bațcovului,h:sat-gura-batcovului-plasa-pitestilor-arges,,"Gura = Bațcovului, Valea Scheiului, Negovanii, Băbana, Păișești, Glâmbocul și Prăslopul",,,"moșia Gura.Bațcovuluf.stăpânită de Mitropolie, păhămiceasa Măriuța Drugăneasca și Radul zet: Gheorghe:. Valea Scheiului și. Negovani de stolnicul Costandin Bucșănescu, medelnicerul loau Budișteariu și Grigorie Tigveanu: Băbana, de slugereasa Elencă.. Lereasca și-vistierul Nicolae . Miculescu, iar Păișești. - + Glâmbocul și Prăslopul moșii --megieșești stăpânite de-a valma de doi. unu și patru moși V",274,31,67,owner
+c1831:plasa-pitestilor-arges-13,h:plasa-pitestilor-arges,13,Gura Bațcovului,h:sat-gura-batcovului-plasa-pitestilor-arges,,"Gura Bațcovului, Valea Scheiului, Negovanii, Băbana, Păișești, Glâmbocul și Prăslopul",,,"moșia Gura Bațcovului, stăpânită de Mitropolie, păhărniceasa Măriuța Drugăneasca și Radul zet Gheorghe; Valea Scheiului și Negovani de stolnicul Costandin Bucșănescu, medelnicerul Ioan Budișteanu și Grigorie Tigveanu; Băbana, de slugereasa Elenca Lereasca și vistierul Nicolae Miculescu, iar Păișești, Glâmbocul și Prăslopul, moșii megieșești stăpânite de-a valma de doi, unu și patru moși",274,31,67,
 c1831:plasa-pitestilor-arges-14,h:plasa-pitestilor-arges,14,Vâlcelele,siruta:17192,name,,,,m-rea Tutana și moșie megieșească stăpânită de-a valma de cinci moși,71,30,68,
 c1831:plasa-pitestilor-arges-15,h:plasa-pitestilor-arges,15,Găvana,rohgis:003597,name,'Găvana,,,"vistierul Nicolae Lerescu. slugereasa TitaLereasa, părintele Filaret. egumenul m-rii Cotmenii. m-rea Tutana, casa răp. Dumitrache Beșteleiu, schitul Otmerea (7). m-rea Vierosului și Irina Budișteanca",133,27,68,owner
 c1831:plasa-pitestilor-arges-16,h:plasa-pitestilor-arges,16,Flești,h:sat-flesti-plasa-pitestilor-arges,,Flești,,,Mitropolia,38,4,68,
@@ -1665,7 +1665,7 @@ c1831:plasa-carcinovului-muscel-13,h:plasa-carcinovului-muscel,13,Goleștii Badi
 c1831:plasa-carcinovului-muscel-14,h:plasa-carcinovului-muscel,14,Ciulnița Mică,h:sat-ciulnita-mica-plasa-carcinovului-muscel,,Ciulnița,,,biv vel postelnic Filip Lenju și paharnicul Matei Colceag. de-a valma,95,15,76,
 c1831:plasa-carcinovului-muscel-15,h:plasa-carcinovului-muscel,15,Țigănești,siruta:13800,name,Țigănești,,,biv vel logofăt Mihalache Racoviță și moșie megieșească stăpânită de-a valma de trei moși,165,20,76,
 c1831:plasa-carcinovului-muscel-16,h:plasa-carcinovului-muscel,16,Beleți,siruta:14370,name,Beleți,megieșească,de-a valma,patru moși,48,7,76,
-c1831:plasa-carcinovului-muscel-17,h:plasa-carcinovului-muscel,17,Leurdeni,siruta:16766,name,Leurdeni,,,"vornicul Iordache Golescu, sărdarul Iordache Chirculescu, doi frați Leurdeni medelnicerul Toma și Ioniță brat ego. Safta Castrișoaia și Bălașa zet sărdar Dinu Rătescu",222,51,76,
+c1831:plasa-carcinovului-muscel-17,h:plasa-carcinovului-muscel,17,Leurdeni,siruta:16766,name,Leurdeni,,,"vornicul Iordache Golescu, sărdarul Iordache Chirculescu, doi frați Leurdeni, medelnicerul Toma și Ioniță brat ego. Safta Castrișoaia și Bălașa zet sărdar Dinu Rătescu",222,51,76,
 c1831:plasa-carcinovului-muscel-18,h:plasa-carcinovului-muscel,18,Vițichești,rohgis:003283,name,Vițichești,,,m-rea Cozia,63,7,76,
 c1831:plasa-carcinovului-muscel-19,h:plasa-carcinovului-muscel,19,Călugărița,siruta:16864,name,Călugărița,,,m-rea Câmpulung și moșie megieșească stăpânită de patru moși Mierlești,78,7,76,
 c1831:plasa-carcinovului-muscel-20,h:plasa-carcinovului-muscel,20,Topoloveni,siruta:13766,name,Topoloveni,,,medelnicerul Toma Leurdeanu și moierii Topoloveni,121,21,76,
@@ -1909,9 +1909,9 @@ c1831:plasa-ialomita-dambovita-22,h:plasa-ialomita-dambovita,22,Butimanul,siruta
 c1831:plasa-ialomita-dambovita-23,h:plasa-ialomita-dambovita,23,Cârsteasca,siruta:67050,name,Cârsteasca',,,Gligore Cârstescu,68,5,84,
 c1831:plasa-ialomita-dambovita-24,h:plasa-ialomita-dambovita,24,Podul Văleni,siruta:134602,name,Văleni,,,"parte stăpânită de biv vel vornic Ralea, parte de m-rea Radu Vodă, parte de m-rea Cotroceni, parte de Iancu Colocăreanu",85,11,84,owner
 c1831:plasa-ialomita-dambovita-25,h:plasa-ialomita-dambovita,25,Vălenii,rohgis:002518,spelling,Vălenii,,,"parte stăpânită de stolnic Costache Buruca, parte de m-rea Mihai Vodă, parte de Iancu Cojocăreanu și parte megieșească stăpânită de-a valma de Stan Dugheană și Manole sin Zaharia cu părtașii lor",118,18,84,owner
-c1831:plasa-ialomita-dambovita-26,h:plasa-ialomita-dambovita,26,Băltița,siruta:134210,name,Băltița,,,medelnicer Nicolae Cafegibașa vătaf za Vistierie Scarlat Lipoianu și păhărniceasa Catinca Neculeasca,48,7,84,owner
-c1831:plasa-ialomita-dambovita-27,h:plasa-ialomita-dambovita,27,Slobozia ot Moara Stareții și cătunul Măneștii de Sus,h:sat-slobozia-ot-moara-staretii-si-catunul-manestii-de-sus-plasa-ialomita-dambovita,,Băltița și Măneștii de Sus,,,"moșia Băltița stăpânită de medelnicer Nicolae Cafegibașa, Catinca Nicoleasca păhărniceasa și vătaf za Vistierie Scarlat Lipoianu și Măneștii de Sus stăpânită de Costache Lipoveanu",30,1,84,owner
-c1831:plasa-ialomita-dambovita-28,h:plasa-ialomita-dambovita,28,Adunații ot Băltița,h:sat-adunatii-ot-baltita-plasa-ialomita-dambovita,,,,,medelnicer Nicolae Cafegibașa păhărniceasa Catinca Niculeasca și Scarlat Lipoianu,19,1,84,owner
+c1831:plasa-ialomita-dambovita-26,h:plasa-ialomita-dambovita,26,Băltița,siruta:134210,name,Băltița,,,"medelnicer Nicolae Cafegibașa, vătaf za Vistierie Scarlat Lipoianu și păhărniceasa Catinca Neculeasca",48,7,84,
+c1831:plasa-ialomita-dambovita-27,h:plasa-ialomita-dambovita,27,Slobozia ot Moara Stareții și cătunul Măneștii de Sus,h:sat-slobozia-ot-moara-staretii-si-catunul-manestii-de-sus-plasa-ialomita-dambovita,,Băltița și Măneștii de Sus,,,"moșia Băltița stăpânită de medelnicer Nicolae Cafegibașa, Catinca Nicoleasca păhărniceasa și vătaf za Vistierie Scarlat Lipoianu și Măneștii de Sus stăpânită de Costache Lipoveanu",30,1,84,
+c1831:plasa-ialomita-dambovita-28,h:plasa-ialomita-dambovita,28,Adunații ot Băltița,h:sat-adunatii-ot-baltita-plasa-ialomita-dambovita,,,,,"medelnicer Nicolae Cafegibașa, păhărniceasa Catinca Niculeasca și Scarlat Lipoianu",19,1,84,
 c1831:plasa-ialomita-dambovita-29,h:plasa-ialomita-dambovita,29,Poenari,rohgis:002553,name,Poenari,,,casa pitarului Matei Poenaru,59,10,84,
 c1831:plasa-ialomita-dambovita-30,h:plasa-ialomita-dambovita,30,Cătunul,siruta:130641,name,Odărăști,,,stolnic Ioniță Cătuneanu,138,15,84,
 c1831:plasa-ialomita-dambovita-31,h:plasa-ialomita-dambovita,31,Odărăști,siruta:67087,spelling,Odărăști,,,stolnic Ioan Cătuneanu,98,13,84,
@@ -2648,7 +2648,7 @@ c1831:plasa-milcovului-ramnicu-sarat-12,h:plasa-milcovului-ramnicu-sarat,12,Pitu
 c1831:plasa-milcovului-ramnicu-sarat-13,h:plasa-milcovului-ramnicu-sarat,13,Priveghiu,h:sat-priveghiu-plasa-milcovului-ramnicu-sarat,,Priveghiu,,,m-rea Sf.Ioan ot Focșani,93,17,105,
 c1831:plasa-milcovului-ramnicu-sarat-14,h:plasa-milcovului-ramnicu-sarat,14,Andreiașu,rohgis:000152,spelling,Andreiașu,,,postelnicul Costache Suțul și postelnicul Plaino,158,18,105,
 c1831:plasa-milcovului-ramnicu-sarat-15,h:plasa-milcovului-ramnicu-sarat,15,Vâlcăneasa,siruta:176739,name,Vâlcăneasa,,,postelnicul Costache Sutul,63,10,105,
-c1831:plai-ramnic-ramnicu-sarat-1,h:plai-ramnic-ramnicu-sarat,1,Chiojdeni,siruta:175518,name,Chiojdeni,,,slugerul Costache Neculescu d-lui Dumitrică Marghiloman căminarul lordache Dedulescu și moșnenii Trocărești,181,18,105,
+c1831:plai-ramnic-ramnicu-sarat-1,h:plai-ramnic-ramnicu-sarat,1,Chiojdeni,siruta:175518,name,Chiojdeni,,,slugerul Costache Neculescu d-lui Dumitrică Marghiloman căminarul Iordache Dedulescu și moșnenii Trocărești,181,18,105,
 c1831:plai-ramnic-ramnicu-sarat-2,h:plai-ramnic-ramnicu-sarat,2,Dumitrești,siruta:175992,name,Dumitreasca,,,moșneni,160,24,105,
 c1831:plai-ramnic-ramnicu-sarat-3,h:plai-ramnic-ramnicu-sarat,3,Mucești,h:sat-mucesti-plai-ramnic-ramnicu-sarat,several,Mucești,,,m-rea Râmnic și moșnenii Tușculești,68,17,105,
 c1831:plai-ramnic-ramnicu-sarat-4,h:plai-ramnic-ramnicu-sarat,4,Biceștii de Sus,siruta:176016,name,Bicești,,,moșnenii Roșculești și Lungești,85,11,105,
@@ -3211,11 +3211,11 @@ c1831:plasa-dambovitei-de-jos-ilfov-14,h:plasa-dambovitei-de-jos-ilfov,14,Moara 
 c1831:plasa-dambovitei-de-jos-ilfov-15,h:plasa-dambovitei-de-jos-ilfov,15,Cucueți,siruta:104653,name,Cucueți,,,Mitropolia,59,16,119,
 c1831:plasa-dambovitei-de-jos-ilfov-16,h:plasa-dambovitei-de-jos-ilfov,16,Frunzenești,rohgis:001811,spelling,Frunzenesti,,,maior Grigore Caribolu,53,5,119,
 c1831:plasa-dambovitei-de-jos-ilfov-17,h:plasa-dambovitei-de-jos-ilfov,17,Fundenii Căminarului Iorgu Văcărescu,h:sat-fundenii-caminarului-iorgu-vacarescu-plasa-dambovitei-de-jos-ilfov,,Fundeni,,,căminarul Iorgu Văcărescu,54,10,119,
-c1831:plasa-dambovitei-de-jos-ilfov-18,h:plasa-dambovitei-de-jos-ilfov,18,Fundenii de Sus,siruta:103023,nearest,Fundeni,,,clucerul Nicolae Trăsnea +,29,,120,
+c1831:plasa-dambovitei-de-jos-ilfov-18,h:plasa-dambovitei-de-jos-ilfov,18,Fundenii de Sus,siruta:103023,nearest,Fundeni,,,clucerul Nicolae Trăsnea,29,,120,
 c1831:plasa-dambovitei-de-jos-ilfov-19,h:plasa-dambovitei-de-jos-ilfov,19,Găneasa,siruta:103149,name,Găneasa,,,sovetnicu Nicolae Mavru,35,3,120,
 c1831:plasa-dambovitei-de-jos-ilfov-20,h:plasa-dambovitei-de-jos-ilfov,20,Glina Filipescului,h:sat-glina-filipescului-plasa-dambovitei-de-jos-ilfov,,Glina,,,căminarul Alexandru Filipescu,29,5,120,
 c1831:plasa-dambovitei-de-jos-ilfov-21,h:plasa-dambovitei-de-jos-ilfov,21,Moara Păroaia,h:sat-moara-paroaia-plasa-dambovitei-de-jos-ilfov,,Păroaia,,,m-rea Sf.Gheorghe Nou,5,1,120,
-c1831:plasa-dambovitei-de-jos-ilfov-22,h:plasa-dambovitei-de-jos-ilfov,22,Pițigaia,siruta:102990,name,Pițigaia,,,m-rea Sf.Spiridon Nou și clucerul Iordache Cârcotă,16,1,120,owner
+c1831:plasa-dambovitei-de-jos-ilfov-22,h:plasa-dambovitei-de-jos-ilfov,22,Pițigaia,siruta:102990,name,Pițigaia,,,m-rea Sf.Spiridon Nou și clucerul Iordache Cârcotă,16,1,120,
 c1831:plasa-dambovitei-de-jos-ilfov-23,h:plasa-dambovitei-de-jos-ilfov,23,Pasărea,siruta:101323,nearest,Pasărea,,,m-rea Pasărea și casa lui Manuc,44,3,120,
 c1831:plasa-dambovitei-de-jos-ilfov-24,h:plasa-dambovitei-de-jos-ilfov,24,Moara Domnească,siruta:103167,name,Moara Domnească,,,șetrarul Dumitrache,18,,120,
 c1831:plasa-dambovitei-de-jos-ilfov-25,h:plasa-dambovitei-de-jos-ilfov,25,Vatra Poștii Tânganu,h:sat-vatra-postii-tanganu-plasa-dambovitei-de-jos-ilfov,,Tânganu,,,Ioniță zet Potoceanu,28,,120,
@@ -3223,43 +3223,43 @@ c1831:plasa-dambovitei-de-jos-ilfov-26,h:plasa-dambovitei-de-jos-ilfov,26,Plăt�
 c1831:plasa-dambovitei-de-jos-ilfov-27,h:plasa-dambovitei-de-jos-ilfov,27,Vitanu,rohgis:001790,name,Vitanu,,,căminarul Ștefan Moshu,200,1,120,
 c1831:plasa-dambovitei-de-jos-ilfov-28,h:plasa-dambovitei-de-jos-ilfov,28,Șindrilata,siruta:103185,spelling,Șindrilata,,,sovetnicu Nicolae Mavru,11,1,120,
 c1831:plasa-dambovitei-de-jos-ilfov-29,h:plasa-dambovitei-de-jos-ilfov,29,Vatra Poștii Șindrilata,h:sat-vatra-postii-sindrilata-plasa-dambovitei-de-jos-ilfov,,Șindrilata,,,sovetnicu Nicolae Mavru,23,,120,
-c1831:plasa-dambovitei-de-jos-ilfov-30,h:plasa-dambovitei-de-jos-ilfov,30,Dudești,rohgis:001785,name,Dudești,,,căminarul Stefan Moshu,140,5,120,owner
+c1831:plasa-dambovitei-de-jos-ilfov-30,h:plasa-dambovitei-de-jos-ilfov,30,Dudești,rohgis:001785,name,Dudești,,,căminarul Ștefan Moshu,140,5,120,
 c1831:plasa-dambovitei-de-jos-ilfov-31,h:plasa-dambovitei-de-jos-ilfov,31,Cățelu,siruta:179365,name,Cățelu,,,căminarul Ștefan Moshu,77,1,120,
 c1831:plasa-dambovitei-de-jos-ilfov-32,h:plasa-dambovitei-de-jos-ilfov,32,Morile lui Manuc,h:sat-morile-lui-manuc-plasa-dambovitei-de-jos-ilfov,,Morile lui Manuc,,,căminarul Ștefan Moshu,9,,120,
-c1831:plasa-dambovitei-de-jos-ilfov-33,h:plasa-dambovitei-de-jos-ilfov,33,Popești,siruta:179542,nearest,Popești,,,clucereasa Zoila Condurata,26,1,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-1,h:plasa-gherghitei-de-sus-ilfov,1,Crețulești,h:sat-cretulesti-plasa-gherghitei-de-sus-ilfov,several,Crețulești,,,banul Costandin Crelulescu,90,8,120,
-c1831:plasa-gherghitei-de-sus-ilfov-2,h:plasa-gherghitei-de-sus-ilfov,2,Dragomireștii din Vale,rohgis:002166,name,Dragomirești,,,casa lui Manuc,53,6,120,estate
+c1831:plasa-dambovitei-de-jos-ilfov-33,h:plasa-dambovitei-de-jos-ilfov,33,Popești,siruta:179542,nearest,Popești,,,clucereasa Zoița Condurata,26,1,120,
+c1831:plasa-gherghitei-de-sus-ilfov-1,h:plasa-gherghitei-de-sus-ilfov,1,Crețulești,h:sat-cretulesti-plasa-gherghitei-de-sus-ilfov,several,Crețulești,,,banul Costandin Crețulescu,90,8,120,
+c1831:plasa-gherghitei-de-sus-ilfov-2,h:plasa-gherghitei-de-sus-ilfov,2,Dragomireștii din Vale,rohgis:002166,name,Dragomirești,,,casa lui Manuc,53,6,120,
 c1831:plasa-gherghitei-de-sus-ilfov-3,h:plasa-gherghitei-de-sus-ilfov,3,Buciumeni,siruta:100594,name,Buciumeni,,,vistierul Alexandru Nenciulescu,47,3,120,
-c1831:plasa-gherghitei-de-sus-ilfov-4,h:plasa-gherghitei-de-sus-ilfov,4,Flămânzeni,rohgis:002075,name,Flămânzeni,,,lm-rea Radu Vodă,50,11,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-5,h:plasa-gherghitei-de-sus-ilfov,5,Bogătești,h:sat-bogatesti-plasa-gherghitei-de-sus-ilfov,,Bogătești,,,slugereasa Sanda Drasodănoaia,53,11,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-6,h:plasa-gherghitei-de-sus-ilfov,6,Buftea de Sus,siruta:100585,part,Buftea,,,lm-rea Radu Vodă,40,7,120,owner
+c1831:plasa-gherghitei-de-sus-ilfov-4,h:plasa-gherghitei-de-sus-ilfov,4,Flămânzeni,rohgis:002075,name,Flămânzeni,,,m-rea Radu Vodă,50,11,120,
+c1831:plasa-gherghitei-de-sus-ilfov-5,h:plasa-gherghitei-de-sus-ilfov,5,Bogătești,h:sat-bogatesti-plasa-gherghitei-de-sus-ilfov,,Bogătești,,,slugereasa Sanda Dragodănoaia,53,11,120,
+c1831:plasa-gherghitei-de-sus-ilfov-6,h:plasa-gherghitei-de-sus-ilfov,6,Buftea de Sus,siruta:100585,part,Buftea,,,m-rea Radu Vodă,40,7,120,
 c1831:plasa-gherghitei-de-sus-ilfov-7,h:plasa-gherghitei-de-sus-ilfov,7,Buftea de Jos,siruta:100585,part,Buftea,,,Barbu Știrbei,25,6,120,
-c1831:plasa-gherghitei-de-sus-ilfov-8,h:plasa-gherghitei-de-sus-ilfov,8,Tărtășeștii paharnicului Ruset,h:sat-tartasestii-paharnicului-ruset-plasa-gherghitei-de-sus-ilfov,,Tărtășești,,,E Iancu Ruset,40,6,120,
-c1831:plasa-gherghitei-de-sus-ilfov-9,h:plasa-gherghitei-de-sus-ilfov,9,Adunații-Tărtășeștii lui Nicolae Tărtășescu,h:sat-adunatii-tartasestii-lui-nicolae-tartasescu-plasa-gherghitei-de-sus-ilfov,,E,,,Nicolae Tărtășescu,19,4,120,
+c1831:plasa-gherghitei-de-sus-ilfov-8,h:plasa-gherghitei-de-sus-ilfov,8,Tărtășeștii paharnicului Ruset,h:sat-tartasestii-paharnicului-ruset-plasa-gherghitei-de-sus-ilfov,,Tărtășești,,,paharnicul Iancu Ruset,40,6,120,
+c1831:plasa-gherghitei-de-sus-ilfov-9,h:plasa-gherghitei-de-sus-ilfov,9,Adunații-Tărtășeștii lui Nicolae Tărtășescu,h:sat-adunatii-tartasestii-lui-nicolae-tartasescu-plasa-gherghitei-de-sus-ilfov,,Tărtășești,,,Nicolae Tărtășescu,19,4,120,
 c1831:plasa-gherghitei-de-sus-ilfov-10,h:plasa-gherghitei-de-sus-ilfov,10,Tărtășeștii Episcopiei,h:sat-tartasestii-episcopiei-plasa-gherghitei-de-sus-ilfov,,Tărtășești,,,Episcopia Buzăului,24,,120,
-c1831:plasa-gherghitei-de-sus-ilfov-11,h:plasa-gherghitei-de-sus-ilfov,11,Adunații Tărtășeștii Bujoreanului,h:sat-adunatii-tartasestii-bujoreanului-plasa-gherghitei-de-sus-ilfov,,Tărtășești,,,casa răp.Dinu I,6,,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-12,h:plasa-gherghitei-de-sus-ilfov,12,Adunații Tărtășeștii polcovnicului Costache,h:sat-adunatii-tartasestii-polcovnicului-costache-plasa-gherghitei-de-sus-ilfov,,Tărtășești,,,polcovnicul Cc,4,1,120,owner
+c1831:plasa-gherghitei-de-sus-ilfov-11,h:plasa-gherghitei-de-sus-ilfov,11,Adunații Tărtășeștii Bujoreanului,h:sat-adunatii-tartasestii-bujoreanului-plasa-gherghitei-de-sus-ilfov,,Tărtășești,,,casa răp.Dinu Bujoreanu,6,,120,
+c1831:plasa-gherghitei-de-sus-ilfov-12,h:plasa-gherghitei-de-sus-ilfov,12,Adunații Tărtășeștii polcovnicului Costache,h:sat-adunatii-tartasestii-polcovnicului-costache-plasa-gherghitei-de-sus-ilfov,,Tărtășești,,,polcovnicul Costache Bălănescu,4,1,120,
 c1831:plasa-gherghitei-de-sus-ilfov-13,h:plasa-gherghitei-de-sus-ilfov,13,Adunații Tărtășești Moșneni,h:sat-adunatii-tartasesti-mosneni-plasa-gherghitei-de-sus-ilfov,,Tărtășești,,,moșneni,6,,120,
-c1831:plasa-gherghitei-de-sus-ilfov-14,h:plasa-gherghitei-de-sus-ilfov,14,Adunații Tărtășeștii polcovnicesii Floarii,h:sat-adunatii-tartasestii-polcovnicesii-floarii-plasa-gherghitei-de-sus-ilfov,,Tărtășești,,,polcovniceasa Floarea,4,7,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-15,h:plasa-gherghitei-de-sus-ilfov,15,Adunații Tărtășești,h:sat-adunatii-tartasesti-plasa-gherghitei-de-sus-ilfov,,Tărtășești,,,căminăreasa Li,37,2,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-16,h:plasa-gherghitei-de-sus-ilfov,16,Adunații Tărtășeștii Bujoreanului,h:sat-adunatii-tartasestii-bujoreanului-plasa-gherghitei-de-sus-ilfov-2,,Tărtășești,,,casa răp.cămin Bujoreanu,9,,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-17,h:plasa-gherghitei-de-sus-ilfov,17,Cretu,siruta:101868,name,Crețu,,,biserica Sf.Ioan,36,5,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-18,h:plasa-gherghitei-de-sus-ilfov,18,Aleșii ot Ciocănești,h:sat-alesii-ot-ciocanesti-plasa-gherghitei-de-sus-ilfov,,Aleșii,,,utViuivui wiif,26,8,120,owner; estate
-c1831:plasa-gherghitei-de-sus-ilfov-19,h:plasa-gherghitei-de-sus-ilfov,19,Urziceanca,siruta:101886,name,Urziceanca,,,slugerul Petrișor,16,3,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-20,h:plasa-gherghitei-de-sus-ilfov,20,Buești,h:sat-buesti-plasa-gherghitei-de-sus-ilfov,,Buesti,,,medelnicerul Nicolae Mihăescu,57,9,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-21,h:plasa-gherghitei-de-sus-ilfov,21,Dârza,siruta:102311,part,Dârza,,,ciucciui vuigvi,21,2,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-22,h:plasa-gherghitei-de-sus-ilfov,22,Dârza,siruta:102311,part,Dârza,,,serdăreasa Zim,26,4,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-23,h:plasa-gherghitei-de-sus-ilfov,23,Sterianu,h:sat-sterianu-plasa-gherghitei-de-sus-ilfov,taken,Sterianu,,,clucereasa Ani<,12,1,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-24,h:plasa-gherghitei-de-sus-ilfov,24,Sterianu,h:sat-sterianu-plasa-gherghitei-de-sus-ilfov-2,taken,Sterianu,,,stolnicul Scări?,9,1,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-25,h:plasa-gherghitei-de-sus-ilfov,25,Ciocănești,siruta:101859,name,Ciocănești,,,dvormcul Gng,160,28,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-26,h:plasa-gherghitei-de-sus-ilfov,26,Cocani,siruta:102302,name,Cocani,,,treti logofătul 1,26,5,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-27,h:plasa-gherghitei-de-sus-ilfov,27,Cocanii Polcovnicesii,h:sat-cocanii-polcovnicesii-plasa-gherghitei-de-sus-ilfov,,Cocani,,,polcovniceasa Sultana,15,1,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-28,h:plasa-gherghitei-de-sus-ilfov,28,Butimanu,h:sat-butimanu-plasa-gherghitei-de-sus-ilfov,taken,Butimanu,,,stolnicul Scark,67,14,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-29,h:plasa-gherghitei-de-sus-ilfov,29,Poenarii lui Polizache,h:sat-poenarii-lui-polizache-plasa-gherghitei-de-sus-ilfov,,Poenari,,,căminarul P,39,2,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-30,h:plasa-gherghitei-de-sus-ilfov,30,Poenarii lui Cantacuzino,h:sat-poenarii-lui-cantacuzino-plasa-gherghitei-de-sus-ilfov,,Poenari,,,comisul Grigoi,11,2,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-31,h:plasa-gherghitei-de-sus-ilfov,31,Poenarii Niculescului,rohgis:002155,spelling,Poenari și Crevedia,,,d-lui Costache Niculescu,27,5,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-32,h:plasa-gherghitei-de-sus-ilfov,32,Movila Niculescului,h:sat-movila-niculescului-plasa-gherghitei-de-sus-ilfov,,Movila,,,d-lui Costache Niculescu,13,3,120,owner
-c1831:plasa-gherghitei-de-sus-ilfov-33,h:plasa-gherghitei-de-sus-ilfov,33,Movila lui Cantacuzino,h:sat-movila-lui-cantacuzino-plasa-gherghitei-de-sus-ilfov,,Movila,,,c comisul Grigore Cantacuzino,10,4,121,owner
+c1831:plasa-gherghitei-de-sus-ilfov-14,h:plasa-gherghitei-de-sus-ilfov,14,Adunații Tărtășeștii polcovnicesii Floarii,h:sat-adunatii-tartasestii-polcovnicesii-floarii-plasa-gherghitei-de-sus-ilfov,,Tărtășești,,,polcovniceasa Floarea,4,,120,
+c1831:plasa-gherghitei-de-sus-ilfov-15,h:plasa-gherghitei-de-sus-ilfov,15,Adunații Tărtășești,h:sat-adunatii-tartasesti-plasa-gherghitei-de-sus-ilfov,,Tărtășești,,,căminăreasa Luxandra Bujoreanu,37,2,120,
+c1831:plasa-gherghitei-de-sus-ilfov-16,h:plasa-gherghitei-de-sus-ilfov,16,Adunații Tărtășeștii Bujoreanului,h:sat-adunatii-tartasestii-bujoreanului-plasa-gherghitei-de-sus-ilfov-2,,Tărtășești,,,casa răp.căminar Grigore Bujoreanu,9,,120,
+c1831:plasa-gherghitei-de-sus-ilfov-17,h:plasa-gherghitei-de-sus-ilfov,17,Cretu,siruta:101868,name,Crețu,,,biserica Sf.Ioan,36,5,120,
+c1831:plasa-gherghitei-de-sus-ilfov-18,h:plasa-gherghitei-de-sus-ilfov,18,Aleșii ot Ciocănești,h:sat-alesii-ot-ciocanesti-plasa-gherghitei-de-sus-ilfov,,Aleșii,,,dvornicul Grigore Ralea,26,8,120,
+c1831:plasa-gherghitei-de-sus-ilfov-19,h:plasa-gherghitei-de-sus-ilfov,19,Urziceanca,siruta:101886,name,Urziceanca,,,slugerul Petrișor,16,3,120,
+c1831:plasa-gherghitei-de-sus-ilfov-20,h:plasa-gherghitei-de-sus-ilfov,20,Buești,h:sat-buesti-plasa-gherghitei-de-sus-ilfov,,Buești,,,medelnicerul Nicolae Mihăescu,57,9,120,
+c1831:plasa-gherghitei-de-sus-ilfov-21,h:plasa-gherghitei-de-sus-ilfov,21,Dârza,siruta:102311,part,Dârza,,,clucerul Grigore Rădulescu,21,2,120,
+c1831:plasa-gherghitei-de-sus-ilfov-22,h:plasa-gherghitei-de-sus-ilfov,22,Dârza,siruta:102311,part,Dârza,,,serdăreasa Zmaranda Dârzeanca,26,4,120,
+c1831:plasa-gherghitei-de-sus-ilfov-23,h:plasa-gherghitei-de-sus-ilfov,23,Sterianu,h:sat-sterianu-plasa-gherghitei-de-sus-ilfov,taken,Sterianu,,,clucereasa Anica Deșli,12,1,120,
+c1831:plasa-gherghitei-de-sus-ilfov-24,h:plasa-gherghitei-de-sus-ilfov,24,Sterianu,h:sat-sterianu-plasa-gherghitei-de-sus-ilfov-2,taken,Sterianu,,,stolnicul Scarlat Petrescu,9,1,120,
+c1831:plasa-gherghitei-de-sus-ilfov-25,h:plasa-gherghitei-de-sus-ilfov,25,Ciocănești,siruta:101859,name,Ciocănești,,,dvornicul Grigore Ralea,160,28,120,
+c1831:plasa-gherghitei-de-sus-ilfov-26,h:plasa-gherghitei-de-sus-ilfov,26,Cocani,siruta:102302,name,Cocani,,,treti logofătul Nițu,26,5,120,
+c1831:plasa-gherghitei-de-sus-ilfov-27,h:plasa-gherghitei-de-sus-ilfov,27,Cocanii Polcovnicesii,h:sat-cocanii-polcovnicesii-plasa-gherghitei-de-sus-ilfov,,Cocani,,,polcovniceasa Sultana,15,1,120,
+c1831:plasa-gherghitei-de-sus-ilfov-28,h:plasa-gherghitei-de-sus-ilfov,28,Butimanu,h:sat-butimanu-plasa-gherghitei-de-sus-ilfov,taken,Butimanu,,,stolnicul Scarlat Petrescu,67,14,120,
+c1831:plasa-gherghitei-de-sus-ilfov-29,h:plasa-gherghitei-de-sus-ilfov,29,Poenarii lui Polizache,h:sat-poenarii-lui-polizache-plasa-gherghitei-de-sus-ilfov,,Poenari,,,căminarul ... Polizache,39,2,120,
+c1831:plasa-gherghitei-de-sus-ilfov-30,h:plasa-gherghitei-de-sus-ilfov,30,Poenarii lui Cantacuzino,h:sat-poenarii-lui-cantacuzino-plasa-gherghitei-de-sus-ilfov,,Poenari,,,comisul Grigore Cantacuzino,11,2,120,
+c1831:plasa-gherghitei-de-sus-ilfov-31,h:plasa-gherghitei-de-sus-ilfov,31,Poenarii Niculescului,rohgis:002155,spelling,Poenari și Crevedia,,,d-lui Costache Niculescu,27,5,120,
+c1831:plasa-gherghitei-de-sus-ilfov-32,h:plasa-gherghitei-de-sus-ilfov,32,Movila Niculescului,h:sat-movila-niculescului-plasa-gherghitei-de-sus-ilfov,,Movila,,,d-lui Costache Niculescu,13,3,120,
+c1831:plasa-gherghitei-de-sus-ilfov-33,h:plasa-gherghitei-de-sus-ilfov,33,Movila lui Cantacuzino,h:sat-movila-lui-cantacuzino-plasa-gherghitei-de-sus-ilfov,,Movila,,,comisul Grigore Cantacuzino,10,4,121,
 c1831:plasa-gherghitei-de-sus-ilfov-34,h:plasa-gherghitei-de-sus-ilfov,34,Movila Radului Vodă,h:sat-movila-radului-voda-plasa-gherghitei-de-sus-ilfov,,Movila și Cociocu,,,m-rea Radu Vodă,26,4,121,owner; estate
 c1831:plasa-gherghitei-de-sus-ilfov-35,h:plasa-gherghitei-de-sus-ilfov,35,Crevedia,siruta:102295,name,Crevedia,,,comisul Grigore Cantacuzino,18,2,121,
 c1831:plasa-gherghitei-de-sus-ilfov-36,h:plasa-gherghitei-de-sus-ilfov,36,Crețulești,h:sat-cretulesti-plasa-gherghitei-de-sus-ilfov-2,several,Crețulești,,,comisul Grigore Cantacuzino,26,1,121,
@@ -3303,7 +3303,7 @@ c1831:plasa-gherghitei-de-jos-ilfov-19,h:plasa-gherghitei-de-jos-ilfov,19,Stroe�
 c1831:plasa-gherghitei-de-jos-ilfov-20,h:plasa-gherghitei-de-jos-ilfov,20,Merii Petchii; Sudiți,siruta:104458; rohgis:001824,name; name,Gherghița și Merii Petchii,,,moșia Gherghița stăpânită de Mitropolie și Merii Petchii de stolniceasa Zamfira,145,21,121,
 c1831:plasa-gherghitei-de-jos-ilfov-21,h:plasa-gherghitei-de-jos-ilfov,21,Ungurenii ot Gherghița,h:sat-ungurenii-ot-gherghita-plasa-gherghitei-de-jos-ilfov,,Gherghița,,,Mitropolia,73,11,121,
 c1831:plasa-gherghitei-de-jos-ilfov-22,h:plasa-gherghitei-de-jos-ilfov,22,Rălești,h:sat-ralesti-plasa-gherghitei-de-jos-ilfov,,Ghergliița,,,Mitropolia,43,3,121,estate
-c1831:plasa-mostistea-ilfov-1,h:plasa-mostistea-ilfov,1,Dârvari,siruta:105482,name,Dârvari,,,medelnicerul Alecu Borănescu de-valma cu m-rea Gorgota,43,2,122,owner
+c1831:plasa-mostistea-ilfov-1,h:plasa-mostistea-ilfov,1,Dârvari,siruta:105482,name,Dârvari,,,medelnicerul Alecu Borănescu de-valma cu m-rea Gorgota,43,2,122,
 c1831:plasa-mostistea-ilfov-2,h:plasa-mostistea-ilfov,2,Tămădău de Sus,siruta:105464,spelling,Tămădău,,,\ baronul Hristofor Sachelarie de-a valma cu m-rea Pasărea și Plumbuita,92,8,122,estate
 c1831:plasa-mostistea-ilfov-3,h:plasa-mostistea-ilfov,3,Tămădău de Jos,siruta:105525,spelling,Tămădău,,,m-rea Plumbuita,41,4,122,estate
 c1831:plasa-mostistea-ilfov-4,h:plasa-mostistea-ilfov,4,Fundulea de Sus,siruta:103041,part,Fundulea,,,m-rea Văcărești,38,4,122,owner
@@ -3368,7 +3368,7 @@ c1831:plasa-negoestilor-ilfov-5,h:plasa-negoestilor-ilfov,5,Popești,siruta:1058
 c1831:plasa-negoestilor-ilfov-6,h:plasa-negoestilor-ilfov,6,Crivățu,siruta:101494,spelling,,,,,,,123,owner missing; families missing
 c1831:plasa-negoestilor-ilfov-7,h:plasa-negoestilor-ilfov,7,Stănești,rohgis:001887,name,Stănești,,,păhărniceasa Elenca Crețuleasca,27,3,123,owner
 c1831:plasa-negoestilor-ilfov-8,h:plasa-negoestilor-ilfov,8,Hotaru Herăști,h:sat-hotaru-herasti-plasa-negoestilor-ilfov,,Herăști,,,cneazul Miloș Oprenovici (sic),81,5,123,owner; estate
-c1831:plasa-negoestilor-ilfov-9,h:plasa-negoestilor-ilfov,9,Vasilați; Prosenichiu,siruta:105838; h:sat-prosenichiu-plasa-negoestilor-ilfov,name; ,Vasilați și Proscenichiu,,,moșia Vasilați stăpânită de căminarul Aleco-Comăneanu și moșia Prosenichiu stăpânită de Mitropolie de-a valma cu m-rea Văcărești,82,16,123,owner; estate
+c1831:plasa-negoestilor-ilfov-9,h:plasa-negoestilor-ilfov,9,Vasilați; Prosenichiu,siruta:105838; h:sat-prosenichiu-plasa-negoestilor-ilfov,name; ,Vasilați și Prosenichiu,,,moșia Vasilați stăpânită de căminarul Aleco Comăneanu și moșia Prosenichiu stăpânită de Mitropolie de-a valma cu m-rea Văcărești,82,16,123,
 c1831:plasa-negoestilor-ilfov-10,h:plasa-negoestilor-ilfov,10,Frumușani; Frumușani,siruta:102954; siruta:102954,part; part,Frumușani,,,moșia Frumușanii stăpânită de Mitropolie și cătunul Frumușani pe acecași moșie. stăpânită de stolnicul Ioniță Răhtivanu,75,9,123,owner
 c1831:plasa-negoestilor-ilfov-11,h:plasa-negoestilor-ilfov,11,Hotaru Mitropoliei,h:sat-hotaru-mitropoliei-plasa-negoestilor-ilfov,,Hotaru,,,Mitropolia,61,7,123,owner; estate
 c1831:plasa-negoestilor-ilfov-12,h:plasa-negoestilor-ilfov,12,Custureni,rohgis:001926,name,Custureni,,,polcovnicul Filipescu,49,8,123,owner
@@ -3441,9 +3441,9 @@ c1831:plasa-hagieni-ialomita-10,h:plasa-hagieni-ialomita,10,Gimbășani,siruta:9
 c1831:plasa-hagieni-ialomita-11,h:plasa-hagieni-ialomita,11,Cosâmbești,siruta:93245,name,,megieșească,de-a valma,"preotul popa Badea, popa Ilie, Stan Belcin. Duțu și Gheorghe Rabe (?) și Ion sin Manea. cu cetașii lor",59,8,125,
 c1831:plasa-hagieni-ialomita-12,h:plasa-hagieni-ialomita,12,Bora,siruta:92676,name,,,de-a valma,"moșie stăpânită de-a valma de slugerul Dumitrașcu Doicescu cu logofeteasa Maria Doiceasa, împreună cu surugii ot Poșta Slobozia, ce stă pe numita moșie și cu surugii ot Poșta Zlata, ce este a slugerului Silivestru Rădulescu",36,6,125,
 c1831:plasa-orasului-ialomita-1,h:plasa-orasului-ialomita,1,Bucul,siruta:93030,name,,,,m-rea Cotroceni,27,4,125,
-c1831:plasa-orasului-ialomita-2,h:plasa-orasului-ialomita,2,Sărățeni cu poșta Zmeul,h:sat-sarateni-cu-posta-zmeul-plasa-orasului-ialomita,,,,de-a valma,"biv căpitan za lefegii Stan Pisculescu i polcovnicul Costandin Orășanu: m-rea Sărindarul și m-rea Slobozia, împreunați cu surugii ot poșta Zmeul, ce sânt cu șăderea lor tot pe această moșie",28,6,125,owner
+c1831:plasa-orasului-ialomita-2,h:plasa-orasului-ialomita,2,Sărățeni cu poșta Zmeul,h:sat-sarateni-cu-posta-zmeul-plasa-orasului-ialomita,,,,de-a valma,"biv căpitan za lefegii Stan Pisculescu i polcovnicul Costandin Orășanu: m-rea Sărindarul și m-rea Slobozia, împreunați cu surugii ot poșta Zmeul, ce sânt cu șăderea lor tot pe această moșie",28,6,125,
 c1831:plasa-orasului-ialomita-3,h:plasa-orasului-ialomita,3,Dimieni,rohgis:001539,name,,,,spătarul Nicolae Șuțu cu câțiva oameni șezători peste apa Ialomiții în plasa Hagieni. tot supt această numire de sat și tot pe această moșie,56,8,125,
-c1831:plasa-orasului-ialomita-4,h:plasa-orasului-ialomita,4,Ograda cu Coconul,h:sat-ograda-cu-coconul-plasa-orasului-ialomita,,,,,căminarul Ștefan Ogrădeanu împreună cu satul Coconul ce stau cu săderea lor tot pe această moșie,46,9,126,owner
+c1831:plasa-orasului-ialomita-4,h:plasa-orasului-ialomita,4,Ograda cu Coconul,h:sat-ograda-cu-coconul-plasa-orasului-ialomita,,,,,căminarul Ștefan Ogrădeanu împreună cu satul Coconul ce stau cu șăderea lor tot pe această moșie,46,9,126,
 c1831:plasa-orasului-ialomita-5,h:plasa-orasului-ialomita,5,Țăndărei cu Colceagul și Cărăreni,h:sat-tandarei-cu-colceagul-si-carareni-plasa-orasului-ialomita,,,,,"biv vel logofăt Filip Lenș și cu câțiva ce locuiesc pe moșia Căineasca tot a d-lui. ce sunt șezători peste Ialomița, plasa Hazieni",132,16,126,owner
 c1831:plasa-orasului-ialomita-6,h:plasa-orasului-ialomita,6,Brăilița (cu surugii ot poșta Cotu lui Epure),h:sat-brailita-cu-surugii-ot-posta-cotu-lui-epure-plasa-orasului-ialomita,,,,,m-rea Mărcuța. împreună cu surugii ot poșta Cotu lui Epure ce sunt cu șăderea lor pe moșia m-rii Mislea,44,6,126,owner
 c1831:plasa-orasului-ialomita-7,h:plasa-orasului-ialomita,7,Piua Pietrii (și Poșta ot tam),h:sat-piua-pietrii-si-posta-ot-tam-plasa-orasului-ialomita,,,,,m-rea Mărcuța împreună cu surugii poștii ot tam ce sunt șăzători cu lăcuința lor tot pe această moșie,67,6,126,owner
@@ -3478,18 +3478,18 @@ c1831:plasa-slobozia-ialomita-20,h:plasa-slobozia-ialomita,20,Ivănești,siruta:
 c1831:plasa-slobozia-ialomita-21,h:plasa-slobozia-ialomita,21,Larga,siruta:93174,name,,,,m-rea Vatopedu,23,,126,
 c1831:plasa-slobozia-ialomita-22,h:plasa-slobozia-ialomita,22,Ciulnița,siruta:93165,name,,,de-a valma,"serdarul Scarlat Urlățeanu, Costandin Doicescu și m-rea Slobozia",53,17,126,
 c1831:plasa-garbovi-ialomita-1,h:plasa-garbovi-ialomita,1,Crunți,siruta:94287,name,,,,casa domnului Costandin Vodă Ipsilant și moșnenii Mircești. Nicola căpitanul cu cetașii lui,66,11,127,
-c1831:plasa-garbovi-ialomita-2,h:plasa-garbovi-ialomita,2,Reviga,siruta:94278,name,,,,r Sf. Apostoli și m-rea Căldărușani,11,,127,owner
-c1831:plasa-garbovi-ialomita-3,h:plasa-garbovi-ialomita,3,Grindul Făgărașului,h:sat-grindul-fagarasului-plasa-garbovi-ialomita,,,,,biv vătaf za vistierie Ispas Făgărășanu cu casa log.Lazăr Lupascu,203,41,127,owner
+c1831:plasa-garbovi-ialomita-2,h:plasa-garbovi-ialomita,2,Reviga,siruta:94278,name,,,,m-rea Sf.Apostoli și m-rea Căldărușani,11,,127,
+c1831:plasa-garbovi-ialomita-3,h:plasa-garbovi-ialomita,3,Grindul Făgărașului,h:sat-grindul-fagarasului-plasa-garbovi-ialomita,,,,,biv vătaf za vistierie Ispas Făgărășanu cu casa log.Lazăr Lupașcu,203,41,127,
 c1831:plasa-garbovi-ialomita-4,h:plasa-garbovi-ialomita,4,Meteleu cu Surugii ot tam,h:sat-meteleu-cu-surugii-ot-tam-plasa-garbovi-ialomita,,,,,moșie stăpânită de aga Grigorie Filipescu și medelnicerul Costache Lipănescu,44,3,127,
 c1831:plasa-garbovi-ialomita-5,h:plasa-garbovi-ialomita,5,Cotorca Mică; Frecăței,siruta:46974; h:sat-frecatei-plasa-garbovi-ialomita,name; ,,,,m-rea Mărcuța,91,17,127,
-c1831:plasa-garbovi-ialomita-6,h:plasa-garbovi-ialomita,6,Glodeanu,siruta:46929,longer name,—,,,clucereasa Anica Filipeasca,89,21,127,estate
-c1831:plasa-garbovi-ialomita-7,h:plasa-garbovi-ialomita,7,Gârbovi,siruta:103292,name,—,,,casa domnului Costandin Vodă Ipsilant,164,18,127,estate
+c1831:plasa-garbovi-ialomita-6,h:plasa-garbovi-ialomita,6,Glodeanu,siruta:46929,longer name,,,,clucereasa Anica Filipeasca,89,21,127,
+c1831:plasa-garbovi-ialomita-7,h:plasa-garbovi-ialomita,7,Gârbovi,siruta:103292,name,,,,casa domnului Costandin Vodă Ipsilant,164,18,127,
 c1831:plasa-garbovi-ialomita-8,h:plasa-garbovi-ialomita,8,Valea Măcrișului,siruta:105801,name,,,,paharnicul Dumitrache Voinescu,44,10,127,
-c1831:plasa-garbovi-ialomita-9,h:plasa-garbovi-ialomita,9,Slujitori,h:sat-slujitori-plasa-garbovi-ialomita,,,,,paharnicul Dumitrache Voinescu vmvowu,117,22,127,owner
+c1831:plasa-garbovi-ialomita-9,h:plasa-garbovi-ialomita,9,Slujitori,h:sat-slujitori-plasa-garbovi-ialomita,,,,,paharnicul Dumitrache Voinescu,117,22,127,
 c1831:plasa-garbovi-ialomita-10,h:plasa-garbovi-ialomita,10,Manasia; Răcărești,siruta:100745; h:sat-racaresti-plasa-garbovi-ialomita,name; ,,,,casa domnului Costandin Vodă Ipsilant,84,4,127,
 c1831:plasa-garbovi-ialomita-11,h:plasa-garbovi-ialomita,11,Uluiți,h:sat-uluiti-plasa-garbovi-ialomita,,,,,casa domnului Costandin Vodă Ipsilant,83,13,127,
-c1831:plasa-garbovi-ialomita-12,h:plasa-garbovi-ialomita,12,Pupezeni,rohgis:001676,name,,,,(biserica Sf.Vineri. Gheorghe Mălcescu și Ghiță Lipshanu cu cetașii lui,39,1,127,
-c1831:plasa-garbovi-ialomita-13,h:plasa-garbovi-ialomita,13,Alexeni,siruta:100861,name,,,de-a valma,stolnic Gheorghe Zehliu și medelnicereasa Elenca Brezoianca,78,16,127,owner
+c1831:plasa-garbovi-ialomita-12,h:plasa-garbovi-ialomita,12,Pupezeni,rohgis:001676,name,,,,biserica Sf.Vineri. Gheorghe Mălcescu și Ghiță Lipshanu cu cetașii lui,39,1,127,
+c1831:plasa-garbovi-ialomita-13,h:plasa-garbovi-ialomita,13,Alexeni,siruta:100861,name,,,de-a valma,stolnic Gheorghe Zehliu și medelnicereasa Elenca Brezoianca,78,16,127,
 c1831:plasa-garbovi-ialomita-14,h:plasa-garbovi-ialomita,14,Broștenii Noi,rohgis:001678,name,,,,biv vel aga Grigorie Filipescu,129,34,127,
 c1831:plasa-garbovi-ialomita-15,h:plasa-garbovi-ialomita,15,Broștenii Vechi,rohgis:001638,name,,,,m-rea Sf.Gheorghe,29,4,127,
 c1831:plasa-garbovi-ialomita-16,h:plasa-garbovi-ialomita,16,Malul cu Osebiții ot Slujitori,h:sat-malul-cu-osebitii-ot-slujitori-plasa-garbovi-ialomita,,,,de-a valma,vătaful Ispas Făgărășanul cu casa log.Lazăr Lupașcu,26,6,127,
@@ -3506,43 +3506,43 @@ c1831:plasa-jilava-ialomita-8,h:plasa-jilava-ialomita,8,Armășești,siruta:1008
 c1831:plasa-jilava-ialomita-9,h:plasa-jilava-ialomita,9,Bărbulești cu Surugii ot poșta Urziceni,h:sat-barbulesti-cu-surugii-ot-posta-urziceni-plasa-jilava-ialomita,,,,,căminarul Iordache Arion,120,20,127,
 c1831:plasa-dridu-ialomita-1,h:plasa-dridu-ialomita,1,Dridu,h:sat-dridu-plasa-dridu-ialomita,far,,,,m-rea Dealul,30,6,127,
 c1831:plasa-dridu-ialomita-2,h:plasa-dridu-ialomita,2,Giurești,h:sat-giuresti-plasa-dridu-ialomita,,,,de-a valma,serdar Nicolae Giurescu și casa ciaușului Costandin Dănciulescu,254,34,127,
-c1831:plasa-dridu-ialomita-3,h:plasa-dridu-ialomita,3,Sântești,siruta:102277,name,,,,copiii logofătului Nicolae sin polcovnicul Costandin Pitișteanu și logofătul Bănică zet pitarul Stanciu sin protopopul Ștefan,36,11,127,owner
+c1831:plasa-dridu-ialomita-3,h:plasa-dridu-ialomita,3,Sântești,siruta:102277,name,,,,copiii logofătului Nicolae sin polcovnicul Costandin Pitișteanu și logofătul Bănică zet pitarul Stanciu sin protopopul Ștefan,36,11,127,
 c1831:plasa-dridu-ialomita-4,h:plasa-dridu-ialomita,4,Borănești,siruta:102268,name,,,,"log.Matache Borănescu. Ene brat Nicolae Măcelaru, Tănase Carabulea cu ai săi. Nicolae Motorcu cu ai săi. postelniceasa Ilinca cu ai săi și log.Tănase Nenoveanu",77,14,127,
 c1831:plasa-dridu-ialomita-5,h:plasa-dridu-ialomita,5,Spăteni,rohgis:001660,spelling,,,,"treti log.Ivan Speteanu cu ai săi. Costandin sin Stan Speteanu cu ai săi, și Ghinea Șoarice cu cetașii lor",55,15,127,
 c1831:plasa-dridu-ialomita-6,h:plasa-dridu-ialomita,6,Bărcănești,siruta:101065,name,,,,casa domnului Costandin Vodă Ipsilant și casa postelnicului Răducan Dorobanțul cu cetașii săi,17,25,127,
-c1831:plasa-dridu-ialomita-7,h:plasa-dridu-ialomita,7,Stoeneștii amândoi,h:sat-stoenestii-amandoi-plasa-dridu-ialomita,,,,,polcovnicul Enache Roșca și dohtoroaia Elenca Panaiotachina,107,11,127,owner
-c1831:plasa-dridu-ialomita-8,h:plasa-dridu-ialomita,8,Condeești,siruta:101074,name,I- 1,megieșească,de-a valma,serdarul Nicolae Giurescu cu Maria Diiconeasa. preotul Radu. log.loniță cu ai săi. log.Frangulea. log.Marin cu ai săi și treti vistier Hristea Condeeseu cu ai săi,69,10,128,owner; estate
-c1831:plasa-dridu-ialomita-9,h:plasa-dridu-ialomita,9,Uleștii de Sus,siruta:101074,part,,,de-a valma,panamicui îviaici serdarul Nicolae Giurescu L,65,19,128,owner
-c1831:plasa-dridu-ialomita-10,h:plasa-dridu-ialomita,10,Uleștii de Jos,siruta:101074,part,,,,stolnicul Costandin o și loniță Ulescu 1,48,17,128,owner
-c1831:plasa-dridu-ialomita-11,h:plasa-dridu-ialomita,11,Frumușica,rohgis:001664,name,,,de-a valma,biv clucer za arie Dumitrache Cruțescu,38,2,128,owner
-c1831:plasa-dridu-ialomita-12,h:plasa-dridu-ialomita,12,Panduri,rohgis:001667,name,,,,biv clucer za arie Dumitrache Cruțescu. Grigorie sin slugerul Dragomir Uliescu și m-rea Cernica,45,11,128,owner
-c1831:plasa-dridu-ialomita-13,h:plasa-dridu-ialomita,13,Odaia Stăneștii,h:sat-odaia-stanestii-plasa-dridu-ialomita,,Brătia,,,1 stolnicul Iancu Dănăianu,14,6,128,
+c1831:plasa-dridu-ialomita-7,h:plasa-dridu-ialomita,7,Stoeneștii amândoi,h:sat-stoenestii-amandoi-plasa-dridu-ialomita,,,,,polcovnicul Enache Roșca și dohtoroaia Elenca Panaiotachina,107,11,127,
+c1831:plasa-dridu-ialomita-8,h:plasa-dridu-ialomita,8,Condeești,siruta:101074,name,,megieșească,de-a valma,serdarul Nicolae Giurescu cu Maria Diiconeasa. preotul Radu. log.Ioniță cu ai săi. log.Frangulea. log.Marin cu ai săi și treti vistier Hristea Condeescu cu ai săi,69,10,128,
+c1831:plasa-dridu-ialomita-9,h:plasa-dridu-ialomita,9,Uleștii de Sus,siruta:101074,part,,,de-a valma,paharnicul Matei Colceag cu serdarul Nicolae Giurescu,65,19,128,
+c1831:plasa-dridu-ialomita-10,h:plasa-dridu-ialomita,10,Uleștii de Jos,siruta:101074,part,,,,stolnicul Costandin Niculescu și log.Ioniță Ulescu,48,17,128,
+c1831:plasa-dridu-ialomita-11,h:plasa-dridu-ialomita,11,Frumușica,rohgis:001664,name,,,de-a valma,biv clucer za arie Dumitrache Cruțescu,38,2,128,
+c1831:plasa-dridu-ialomita-12,h:plasa-dridu-ialomita,12,Panduri,rohgis:001667,name,,,,biv clucer za arie Dumitrache Cruțescu. Grigorie sin slugerul Dragomir Uliescu și m-rea Cernica,45,11,128,
+c1831:plasa-dridu-ialomita-13,h:plasa-dridu-ialomita,13,Odaia Stăneștii,h:sat-odaia-stanestii-plasa-dridu-ialomita,,Brătia,,,stolnicul Iancu Dănăianu,14,6,128,
 c1831:plasa-dridu-ialomita-14,h:plasa-dridu-ialomita,14,Axintea,siruta:100932,spelling,,,,casa polcovnicului Petrache Goruneanu,82,21,128,
-c1831:plasa-dridu-ialomita-15,h:plasa-dridu-ialomita,15,Bărbătescul,siruta:100941,spelling,,,,dascălul Ioan zet treti logofăt Andronache Habudeanu,29,2,128,owner
+c1831:plasa-dridu-ialomita-15,h:plasa-dridu-ialomita,15,Bărbătescul,siruta:100941,spelling,,,,dascălul Ioan zet treti logofăt Andronache Habudeanu,29,2,128,
 c1831:plasa-dridu-ialomita-16,h:plasa-dridu-ialomita,16,Vadul Pietros împreună cu Sârbii ot tam,h:sat-vadul-pietros-impreuna-cu-sarbii-ot-tam-plasa-dridu-ialomita,,,,,comisul Costache Damaria și m-rea Sf.Apostoli,39,12,128,
 c1831:plasa-dridu-ialomita-17,h:plasa-dridu-ialomita,17,Crăsanii de Sus,siruta:92943,name,,,,comisul Costache Damaria,29,4,128,
-c1831:plasa-dridu-ialomita-18,h:plasa-dridu-ialomita,18,Crăsanii de Jos,siruta:92934,name,T,,,stolnicul Gheorghe Lehliu,17,3,128,estate
+c1831:plasa-dridu-ialomita-18,h:plasa-dridu-ialomita,18,Crăsanii de Jos,siruta:92934,name,,,,stolnicul Gheorghe Lehliu,17,3,128,
 c1831:plasa-dridu-ialomita-19,h:plasa-dridu-ialomita,19,Copuzul,siruta:92925,name,Cervenia,,,m-rea Căldărușani,16,1,128,
 c1831:plasa-dridu-ialomita-20,h:plasa-dridu-ialomita,20,Săpunari,siruta:93879,name,,,,căminarul Ștefan Moshu,83,5,128,
 c1831:plasa-dridu-ialomita-21,h:plasa-dridu-ialomita,21,Lehliu,siruta:93860,nearest,,,,comisul Alecu Ritoridis,73,7,128,
 c1831:plasa-dridu-ialomita-22,h:plasa-dridu-ialomita,22,Satul Nou ce-i zice; Ștefănești,h:sat-satul-nou-ce-i-zice-plasa-dridu-ialomita; siruta:103844,; name,,,,comisul Iancu Grădișteanu,90,16,128,
-c1831:plasa-dridu-ialomita-23,h:plasa-dridu-ialomita,23,Odaia Protopopului,siruta:103835,name,Săpunari,,,căminarul Ștefan Moshu,28,3,128,owner; estate
-c1831:plasa-dridu-ialomita-24,h:plasa-dridu-ialomita,24,Arțarul,siruta:103782,spelling,,,de-a valma,serdarul Nicolae Giurescu. popa Ion cu ai săi. Nicolae popa Duțul. popa Păun cu Mincu și loniță Curcă cu cetasii lui,103,23,128,
-c1831:plasa-dridu-ialomita-25,h:plasa-dridu-ialomita,25,Vlăiculești,siruta:103853,name,J,,de-a valma,vistierul Hristea Condeescu cu ai săi și log. Ioniță Aldea cu ai săi,36,15,128,owner; estate
-c1831:plasa-vadenilor-braila-1,h:plasa-vadenilor-braila,1,Vădeni,siruta:44408,name,Moșia Raclii,,,contracciii Cantorului,100,8,129,estate
-c1831:plasa-vadenilor-braila-2,h:plasa-vadenilor-braila,2,Iboolu,h:sat-iboolu-plasa-vadenilor-braila,,Moșia Raclii,,,contracciii Cantorului,35,5,129,estate
-c1831:plasa-vadenilor-braila-3,h:plasa-vadenilor-braila,3,Odaia Pașii,h:sat-odaia-pasii-plasa-vadenilor-braila,,,,,moșia d-lui Tudorașcu Ghica și moșia Raclii,8,,129,owner
+c1831:plasa-dridu-ialomita-23,h:plasa-dridu-ialomita,23,Odaia Protopopului,siruta:103835,name,Săpunari,,,căminarul Ștefan Moshu,28,3,128,
+c1831:plasa-dridu-ialomita-24,h:plasa-dridu-ialomita,24,Arțarul,siruta:103782,spelling,,,de-a valma,serdarul Nicolae Giurescu. popa Ion cu ai săi. Nicolae popa Duțul. popa Păun cu Mincu și Ioniță Curcă cu cetașii lui,103,23,128,
+c1831:plasa-dridu-ialomita-25,h:plasa-dridu-ialomita,25,Vlăiculești,siruta:103853,name,,,de-a valma,vistierul Hristea Condeescu cu ai săi și log. Ioniță Aldea cu ai săi,56,15,128,
+c1831:plasa-vadenilor-braila-1,h:plasa-vadenilor-braila,1,Vădeni,siruta:44408,name,Moșia Raclii,,,contracciii Cantorului,100,8,129,
+c1831:plasa-vadenilor-braila-2,h:plasa-vadenilor-braila,2,Iboolu,h:sat-iboolu-plasa-vadenilor-braila,,Moșia Raclii,,,contracciii Cantorului,35,5,129,
+c1831:plasa-vadenilor-braila-3,h:plasa-vadenilor-braila,3,Odaia Pașii,h:sat-odaia-pasii-plasa-vadenilor-braila,,,,,moșia d-lui Tudorașcu Ghica și moșia Raclii,8,,129,
 c1831:plasa-vadenilor-braila-4,h:plasa-vadenilor-braila,4,Pietroiu,siruta:44426,name,,,,"moșia d-lui biv vel logofăt Costandin Câmpineanu, stăpânită de contracciii Cantorului",29,,129,
-c1831:plasa-vadenilor-braila-5,h:plasa-vadenilor-braila,5,Mimișu,h:sat-mimisu-plasa-vadenilor-braila,,Gurgueți,,,postelnicul Iancu Costandache ot Tecucii Moldovei a,29,6,129,owner
-c1831:plasa-vadenilor-braila-6,h:plasa-vadenilor-braila,6,Omăreni,h:sat-omareni-plasa-vadenilor-braila,,Gurgueți,,,"postelnicul Costandin (1) ot Tecuciu Moldovii, moșie stăpânită de însuși prin arendași",23,4,129,
+c1831:plasa-vadenilor-braila-5,h:plasa-vadenilor-braila,5,Mimișu,h:sat-mimisu-plasa-vadenilor-braila,,Gurgueți,,,postelnicul Iancu Costandache ot Tecucii Moldovei,29,6,129,
+c1831:plasa-vadenilor-braila-6,h:plasa-vadenilor-braila,6,Omăreni,h:sat-omareni-plasa-vadenilor-braila,,Gurgueți,,,"postelnicul Costandin (!) ot Tecuciu Moldovii, moșie stăpânită de însuși prin arendași",23,4,129,
 c1831:plasa-vadenilor-braila-7,h:plasa-vadenilor-braila,7,Scorțaru,h:sat-scortaru-plasa-vadenilor-braila,taken,Cioranca,,,"Episcopia Buzău, moșie stăpânită de însuși prin arendași",90,10,129,
 c1831:plasa-vadenilor-braila-8,h:plasa-vadenilor-braila,8,Muftiu,siruta:44211,name,Raiaua,,,contracciii Cantorului,45,4,129,
 c1831:plasa-vadenilor-braila-9,h:plasa-vadenilor-braila,9,Carabățu,h:sat-carabatu-plasa-vadenilor-braila,,Raiaua,,,contracciii Cantorului,10,,129,
-c1831:plasa-vadenilor-braila-10,h:plasa-vadenilor-braila,10,Cosoru,h:sat-cosoru-plasa-vadenilor-braila,,,,,"moșia boierilor Niculești de la sud Slam-Râmnic, stăpânită de contracciii Cantorului '",34,11,129,owner
-c1831:plasa-vadenilor-braila-11,h:plasa-vadenilor-braila,11,Silistraru,siruta:44239,name,Raia,,,contracciii Cantorului,23,8,129,
+c1831:plasa-vadenilor-braila-10,h:plasa-vadenilor-braila,10,Cosoru,h:sat-cosoru-plasa-vadenilor-braila,,,,,"moșia boierilor Niculești de la sud Slam-Râmnic, stăpânită de contracciii Cantorului",34,11,129,
+c1831:plasa-vadenilor-braila-11,h:plasa-vadenilor-braila,11,Silistraru,siruta:44239,name,Raia,,,contracciii Cantorului,23,3,129,
 c1831:plasa-vadenilor-braila-12,h:plasa-vadenilor-braila,12,Poșta Puțurile,h:sat-posta-puturile-plasa-vadenilor-braila,,,,,pe moșia d-lui Tudorașco Ghica,6,,129,
-c1831:plasa-vadenilor-braila-13,h:plasa-vadenilor-braila,13,Ciucea,siruta:44195,name,Raiaua,,,contracciii Cantorului,24,3,129,estate
-c1831:plasa-vadenilor-braila-14,h:plasa-vadenilor-braila,14,Vărsătura,siruta:42735,name,Raiaua,,,contracciii Cantorului,39,5,129,estate
+c1831:plasa-vadenilor-braila-13,h:plasa-vadenilor-braila,13,Ciucea,siruta:44195,name,Raiaua,,,contracciii Cantorului,24,3,129,
+c1831:plasa-vadenilor-braila-14,h:plasa-vadenilor-braila,14,Vărsătura,siruta:42735,name,Raiaua,,,contracciii Cantorului,39,5,129,
 c1831:plasa-vadenilor-braila-15,h:plasa-vadenilor-braila,15,Iarba Dulce,h:sat-iarba-dulce-plasa-vadenilor-braila,far,Raia,,,contracciii Cantorului,22,2,129,
 c1831:plasa-vadenilor-braila-16,h:plasa-vadenilor-braila,16,Cazasu; Căpitanu,siruta:44275; h:sat-capitanu-plasa-vadenilor-braila,name; ,Raiaua,,,contracciii Cantorului,31,2,129,
 c1831:plasa-vadenilor-braila-17,h:plasa-vadenilor-braila,17,Izmicu,h:sat-izmicu-plasa-vadenilor-braila,,Raiaua,,,contracciii Cantorului,19,3,129,
