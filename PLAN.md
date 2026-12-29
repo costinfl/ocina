@@ -23,7 +23,7 @@
 - [x] Site: map of a county coloured by kind of holder; card of a village with estate, holder as printed, families, source
 - [x] The rows with `owner` in `check`, compared with the page image (2026-12-29)
 - [x] The 243 rows with a point between two names, compared with the page image
-- [ ] Two rows missing in the table: Vulpeni (Romanați), Găița și Pietroiu de Jos (Ialomița)
+- [x] Two rows that were missing in the table: Vulpeni (Romanați), Găița și Pietroiu de Jos (Ialomița)
 - [x] The rows with `estate` in `check`, compared with the page image: 260
 - [x] Online at https://www.costinfl.dev/ocina/, updated by `.github/workflows/pages.yml`
 - [ ] Crimean Tatar, Romani and the other translations read by a speaker
