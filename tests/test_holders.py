@@ -45,6 +45,13 @@ class Split(unittest.TestCase):
             self.assertEqual([(h.get("name"), h.get("land")) for h in split(text, ["Plopi și Sălcii"])["holders"]], want)
         self.assertEqual(split("Tița a postelnicului Ion", ["Plopi"])["holders"][0]["name"], "Tița")
 
+    def test_a_row_with_several_lands_keeps_all_their_names(self):
+        cell = "moșia Plopeni a clucerului Radu Plopeanu, Strâmba megieșească, stăpânită de patru moși; iar Oaneasca, numai de stolnic"
+        self.assertEqual([(h["type"], h["land"]) for h in split(cell, ["Plopeni, Strâmba și Oaneasca"])["holders"]], [("person", ["Plopeni"]), ("free", ["Strâmba"]), ("person", ["Oaneasca"])])
+
+    def test_the_editors_word_belongs_to_the_name(self):
+        self.assertEqual(short("Episcopia [Buzăului], Radu Plopeanu", "name"), [("Episcopia Buzăului",), ("Radu Plopeanu",)])
+
     def test_holders_without_a_mark_between_them(self):
         self.assertEqual(short("comis Radu Plopeanu căminăreasa Anica Lungeanca", "name"), [("Radu Plopeanu",), ("Anica Lungeanca",)])
         self.assertEqual(short("sluger Radu Plopescu d-lui Stan Lungu", "name"), [("Radu Plopescu",), ("Stan Lungu",)])

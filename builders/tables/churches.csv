@@ -3,7 +3,7 @@ o:inst-alunisu,schitul Alunișu,alunis,,,
 o:inst-aninoasa,mănăstirea Aninoasa,aninoasa,,s:aninoasa,The skete in Teleorman can be another one
 o:inst-antim,mănăstirea Antim,antim|b:antim,,b:antim sacuieni,Church and monastery of one name in Dâmbovița
 o:inst-apostolache,mănăstirea Apostolache,apostolache,,,
-o:inst-arges-episcopia,Episcopia Argeș,e:arges|e:,,e:,"Once printed Episcopia,Argeș"
+o:inst-arges-episcopia,Episcopia Argeș,e:arges,,,
 o:inst-arges,mănăstirea Argeș,m:arges,,,Kept apart from the bishopric: the book says m-rea
 o:inst-arnota,mănăstirea Arnota,arnota,,,
 o:inst-babeni,mănăstirea Băbeni,babeni|babenilor,,,
@@ -99,7 +99,7 @@ o:inst-obedeanu,mănăstirea Obedeanu (Craiova),obedeanu|b:obedeanu,,,Church and
 o:inst-ostrov-arges,schitul Ostrovul (Argeș),ostrovu,arges,,
 o:inst-ostrov-romanati,schitul Ostrovul (Romanați),ostrovu,romanati,,The book says al m-rii Argeșul: it can be the one in Argeș
 o:inst-otmerea,schitul Otmerea,otmerea,,,
-o:inst-pantelimon,mănăstirea Sf. Pantelimon (București),m:pantelimon|m:pandeleimon|m:pandelimonu|m:sf pantelimon|m:sf panielimon,,m:pantelimon romanati|m:pantelimon buzau,"Pandeleimon is the Greek form; in Buzău there is a skete of that name"
+o:inst-pantelimon,mănăstirea Sf. Pantelimon (București),m:pantelimon|m:pandeleimon|m:pandelimonu|m:sf pantelimon|m:sf panielimon,,m:pantelimon romanati|m:pantelimon buzau,Pandeleimon is the Greek form; in Buzău there is a skete of that name
 o:inst-pantelimon-buzau,schitul Sf. Pantelimon (Buzău),s:sf pantelimon,buzau,,
 o:inst-pasarea,mănăstirea Pasărea,pasarea,,,
 o:inst-patroaia,mănăstirea Pătroaia,patroaia,,s:patroaia,Dâmbovița and Muscel
@@ -128,10 +128,10 @@ o:inst-scaieni,schitul Scăieni,scaieni,,,
 o:inst-schei-brasov,biserica Șcheilor din Brașov,b:scheilor,,,
 o:inst-seaca,schitul Seaca,seaca|saaca,,m:saaca,Saaca (sic) is in Argeș
 o:inst-segarcea,mănăstirea Segarcea,segarcea,,,
-o:inst-serbanesti-morunglav,schitul Șerbănești-Morunglav,serbanesti|serbanestimorunslav|stefanestii morunglavului,,s:stefanestii morunglavului,Ștefăneștii can be a misreading of Șerbăneștii
+o:inst-serbanesti-morunglav,schitul Șerbănești-Morunglav,serbanesti|serbanesti morunglav|stefanestii morunglavului,,s:stefanestii morunglavului,Ștefăneștii can be a misreading of Șerbăneștii
 o:inst-sf-apostoli,mănăstirea Sf. Apostoli,m:sf apostoli,,,
 o:inst-sf-apostoli-targoviste,biserica Sf. Apostoli din Târgoviște,b:sf apostoli@targoviste,,,
-o:inst-sf-dumitru-craiova,biserica Sf. Dumitru din Craiova,b:sf dumuitru@craiova,,,
+o:inst-sf-dumitru-craiova,biserica Sf. Dumitru din Craiova,b:sf dumitru@craiova,,,
 o:inst-sf-ecaterina,mănăstirea Sf. Ecaterina,sf ecaterina,,,
 o:inst-sf-gheorghe-nou,mănăstirea Sf. Gheorghe Nou (București),m:sf gheorghe nou|m:sf gheorghe cel nou,,,
 o:inst-sf-gheorghe-vechi,mănăstirea Sf. Gheorghe Vechi,m:sf gheorghe vechi,,,
@@ -146,7 +146,7 @@ o:inst-sf-sava,mănăstirea Sf. Sava,sf sava,,,
 o:inst-sf-spiridon-nou,mănăstirea Sf. Spiridon Nou,m:sf spiridon nou,,,
 o:inst-sf-spiridon-vechi,mănăstirea Sf. Spiridon Vechi,m:sf spiridon vechi,,,
 ,,m:sf spiridon,,,Can be Sf. Spiridon Nou or Vechi: not joined
-o:inst-sf-treime-craiova,biserica Sf. Troiță din Craiova,b:sf troita@craiova|m:sf troila craiova,,m:sf troila craiova,Troilă can be a misreading
+o:inst-sf-treime-craiova,biserica Sf. Troiță din Craiova,b:sf troita@craiova|m:sf troita craiova,,,
 o:inst-sf-vineri,biserica Sf. Vineri,b:sf vineri,,,
 o:inst-sinaia,mănăstirea Sinaia,sinaia|sinaii,,,
 o:inst-slatioara,schitul Slătioara,slatioara,,,
@@ -158,7 +158,7 @@ o:inst-stavropoleos,mănăstirea Stavropoleos,stavropoleos,,,
 o:inst-stelea,mănăstirea Stelea,stelea|stelii,,,Stelii is the genitive
 o:inst-stramba,mănăstirea Strâmba,stramba,,,
 o:inst-strehaia,mănăstirea Strehaia,strehaia,,,
-o:inst-strihareti,schitul Strihareți,strihariti|b:schitului striharcti,,,
+o:inst-strihareti,schitul Strihareți,strihariti|b:schitului strihareti,,,
 o:inst-surpatele,schitul Surpatele,surpatele|surpatile,,m:surpatele|s:surpatile,Vâlcea; the others are in Romanați and Argeș
 o:inst-tantareni,mănăstirea Țânțăreni,tantareni,,,
 o:inst-targsor,mănăstirea Târșor,tarsor,,,

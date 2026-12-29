@@ -10,11 +10,14 @@ How the villages were read and matched: [Hotar's notes](https://github.com/costi
 
 3,550 rows in 18 counties and 160 plăși and plaiuri. They are in `data/1831/holdings.csv`; see [NOTICE.md](../NOTICE.md).
 
-- **Holders**: each was read twice and joined word by word. 3,538 rows have one; in 705 the readings differ, mostly by a letter, and
-  the row says `owner` in `check`. Those rows have not been compared with the page by a person.
-  On 2026-12-29 the scans 120, 127, 128 and 129 (pp. 178–179, 192–195, 197) and 17 rows elsewhere were read again on the page image and corrected; 646 rows still say `owner`.
+- **Holders**: each was read twice and joined word by word. 3,538 rows have one; in 705 the readings differed, mostly by a letter, and
+  the row said `owner` in `check`. On 2026-12-29 all of these were compared with the page image, by Claude and not by a person, and no row says `owner` now.
+  In the last 646 of them 275 cells were corrected, about 70 only in the punctuation. In the other rows the points between names are often printed commas.
+- **Estates**: 260 names were marked `estate` in `check`. All were compared with the page image on 2026-12-29, by Claude and not by a person;
+  none is marked now. An estate that the book prints as a dash has no name in the table.
 - **Families**: the numbers of about 1,900 rows were compared with the page image. In 82 of the 145 plăși with a printed total the sum is exactly
   that total, and in 129 it is within 2%. What remains is mostly rows without numbers in the book, or misprints in it.
+  Nine more numbers were corrected on the page on 2026-12-29.
 - **Known oddities**: misprints are kept as printed. One village of plaiul Dâmbovița has 1391 families, where the total
   of the plai leaves room for 141. The printed 121 labourers of plasa Telega are those of its last village.
 
