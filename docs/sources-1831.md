@@ -13,6 +13,8 @@ How the villages were read and matched: [Hotar's notes](https://github.com/costi
 - **Holders**: each was read twice and joined word by word. 3,538 rows have one; in 705 the readings differed, mostly by a letter, and
   the row said `owner` in `check`. On 2026-12-29 all of these were compared with the page image, by Claude and not by a person, and no row says `owner` now.
   In the last 646 of them 275 cells were corrected, about 70 only in the punctuation. In the other rows the points between names are often printed commas.
+- **Estates**: 260 names were marked `estate` in `check`. All were compared with the page image on 2026-12-29, by Claude and not by a person;
+  none is marked now. An estate that the book prints as a dash has no name in the table.
 - **Families**: the numbers of about 1,900 rows were compared with the page image. In 82 of the 145 plăși with a printed total the sum is exactly
   that total, and in 129 it is within 2%. What remains is mostly rows without numbers in the book, or misprints in it.
   Nine more numbers were corrected on the page on 2026-12-29.
