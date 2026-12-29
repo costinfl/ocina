@@ -102,7 +102,9 @@ changes and is never reused. The joins are written one by one in `builders/table
 `builders/tables/people.csv`: a given name, a surname and an office together, never a name alone. The owner approves each.
 
 - A woman named by her husband's office is a person of her own (`wife of clucer` in the table), not joined to him.
-- One name with two offices is two people, until the owner says otherwise (Grigore Ghica, *domn* and *cneaz*; Alecu Ghica, *spătar* and *vornic*, and three Filipescu, doubtful).
+- One name with two offices is two people, until the owner says otherwise (Grigore Ghica, *domn* and *cneaz*; Alexandru Vilara, *hatman* and *vistier*; others only as doubtful, such as Alecu Ghica, *spătar* and *vornic*).
+- The list of boyars of 1829 (Filitti, 1929) helps: one man in it, with this name and office, is a reason to join *Niță*, *Ioniță* and *Ioan Drugănescu*; two men are a reason not to (Costache Neculescu, *stolnic* and *sluger*).
+  Where it is silent, a difference of spelling is joined only as doubtful.
 - A surname and an office without a given name: only where the owner approves that row, and doubtful. `?` after the office of a form (`Văcărescu:ban?`) puts `unsure: ["holder"]` on the mentions of this form alone.
 - Doubtful, so joined with `unsure: ["holder"]` on every mention (`unsure` in the table): a lower office in counties that do not touch, a grade that differs,
   dead (*răposat*) in one row but not in another, the house (*casa*) in one row and the person in another.

@@ -20,7 +20,7 @@ class People(unittest.TestCase):
     def test_name_surname_and_office_must_agree(self):
         self.assertEqual(set(who("banul Grigore Brâncoveanu") + who("biv vel ban Gr. Brâncoveanu")), {"o:pers-grigore-brancoveanu-ban"})
         self.assertEqual(who("cneazul Grigorie Șutul"), who("măria sa beizadea Grigore Șuțu"))                  # the owner's decision
-        self.assertNotEqual(who("paharnicul Grigorie Drugănescu"), who("stolnicul Grigorie Drugănescu"))      # two offices: not joined
+        self.assertNotEqual(who("medelnicerul Dimitrache Urianu"), who("pitarul Dumitrache Urianu"))      # two offices: not joined
         self.assertEqual(who("clucereasa Zmaranda Otetelișanca"), ["o:pers-zmaranda-otetelisanca-clucereasa"])
         for t in ["cneazul Ipsilant", "Barbu Știrbei", "vornicul Știrbei"]: self.assertEqual(who(t), [None], t)
 
@@ -49,6 +49,13 @@ class People(unittest.TestCase):
             [h] = split(t + " Filipescu")["holders"]
             self.assertEqual(people.find(h), {"holder": ids[same][0], **({} if sure else {"unsure": ["holder"]})}, t)
         for t in ("polcovnicul Filipescu", "stolniceasa Elenca Filipeasca", "cocoana Elenca Filipeasca", "paharnicul Mihai Filipescu", "popa Mihai Filipescu"): self.assertEqual(who(t), [None], t)
+
+    def test_the_list_of_1829_settles_some(self):
+        for a, b, sure in (("căminarul Ștefan Moshu", "căminar Ștefan Hagi Moscu", True), ("vornicul Dimitrie Bibescu", "vornicul Dimitrache Bibescu", True), ("vel vistier Alexandru Vilara", "biv vel hatman Alex. Vilara", True), ("stolnicul lacovache Prijbeanu (!)", "stolnicul Iacovache Prijbeanu", True),
+                           ("medelnicer lenuță Crăciunescu", "medelnicerul Enuță Crăciunescu", True), ("clucerul Alexandru Vlangari", "clucer Alexandru Vlangali", True), ("stolnicul Grigorie Drugănescu", "paharnicul Grigorie Drugănescu", False), ("vornic Costache Câmpineanu", "vornic Costandin Câmpineanu", False)):
+            [x], [y] = split(a)["holders"], split(b)["holders"]
+            self.assertIn("holder", people.find(y), b); self.assertEqual(people.find(x), {**people.find(y), **({} if sure else {"unsure": ["holder"]})}, a)
+        for a, b in ("stolnicul Costache Neculescu", "slugerul Costache Neculescu"), ("medelnicerul Dimitrache Urianu", "pitarul Dumitrache Urianu"), ("slugerul Ioan Sâmboteanu", "slugerul Iancu Sâmboteanu"): self.assertNotEqual(who(a), who(b))
 
     def test_a_misreading(self): self.assertEqual(who("căminarul Alecu Gluca"), who("biv vel căminar Aleco Ghica"))
 
