@@ -12,7 +12,11 @@ How the villages were read and matched: [Hotar's notes](https://github.com/costi
 
 - **Holders**: each was read twice and joined word by word. 3,538 rows have one; in 705 the readings differed, mostly by a letter, and
   the row said `owner` in `check`. On 2026-12-29 all of these were compared with the page image, by Claude and not by a person, and no row says `owner` now.
-  In the last 646 of them 275 cells were corrected, about 70 only in the punctuation. In the other rows the points between names are often printed commas.
+  In the last 646 of them 275 cells were corrected, about 70 only in the punctuation. In 243 other rows a point stood
+  between two names; these were compared too, and 234 corrected. The scan often lost the tail of a comma, so a point between names is read as a comma,
+  except after a word cut short (*răp.*, *logof.*) and once where a new sentence begins.
+- **Two rows of the book are missing in the table**: Vulpeni (Oltețul de Sus, Romanați, no. 8) and Găița și Pietroiu de Jos (Stelnica, Ialomița, no. 18). From
+  Găvănești on, our numbers in Oltețul de Sus are one lower than those of the book. The end of every other plasă was compared: the last numbers agree.
 - **Estates**: 260 names were marked `estate` in `check`. All were compared with the page image on 2026-12-29, by Claude and not by a person;
   none is marked now. An estate that the book prints as a dash has no name in the table.
 - **Families**: the numbers of about 1,900 rows were compared with the page image. In 82 of the 145 plăși with a printed total the sum is exactly

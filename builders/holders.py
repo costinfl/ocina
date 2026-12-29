@@ -136,7 +136,8 @@ def split(text, names=()):
         start = max(start, skip)
         while start < end and (m := LEAD.match(plain, start, end)) and m.end() > start: start = m.end()
         if m := SOLD.match(plain[start:]): sold.append(person(text, plain, found, start + m.end(), start + len(plain[start:end].rstrip()))); continue
-        if at := land_at(plain, names, start):
+        people = mark == "si" and out and out[-1]["type"] == "free" and "name" in out[-1] and re.search(r"\bmosn\w+ \S+$", fold(out[-1]["text"]))      # moșnenilor Colțești și Cărăimănești, stăpânită de …
+        if not people and (at := land_at(plain, names, start)):
             land, start, landing = (land if landing else []) + [text[a:b] for a, b in at[0]], at[1], False
             if start >= end: skip = start; continue
             while start < end and (m := LEAD.match(plain, start, end)) and m.end() > start: start = m.end()

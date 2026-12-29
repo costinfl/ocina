@@ -49,6 +49,9 @@ class Split(unittest.TestCase):
         cell = "moșia Plopeni a clucerului Radu Plopeanu, Strâmba megieșească, stăpânită de patru moși; iar Oaneasca, numai de stolnic"
         self.assertEqual([(h["type"], h["land"]) for h in split(cell, ["Plopeni, Strâmba și Oaneasca"])["holders"]], [("person", ["Plopeni"]), ("free", ["Strâmba"]), ("person", ["Oaneasca"])])
 
+    def test_peasants_named_after_a_village_of_the_row_are_people(self):
+        self.assertEqual([h.get("name") for h in split("moșie a moșnenilor Plopești și Ulmești, stăpânită de numiții", ["Ulmești"])["holders"]], ["Plopești", "Ulmești"])
+
     def test_the_editors_word_belongs_to_the_name(self):
         self.assertEqual(short("Episcopia [Buzăului], Radu Plopeanu", "name"), [("Episcopia Buzăului",), ("Radu Plopeanu",)])
 
