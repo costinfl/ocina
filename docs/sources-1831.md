@@ -64,5 +64,13 @@ Moruzi family (the book gives two accounts, p. 252 and p. 569–570), *Florești
 Plasa Crivina and the mountain districts Prahova and Peleș, read in the same way; some of their estates were in the county of Dâmbovița in 1831. Left out: *Crivina* (the state, before of the monastery Gorgota, sold, the
 buyer is not named, p. 154; the census has a private owner), *Pucheni* under the widow of Rasti (no date, p. 471; the census names her too), *Câmpina* under Grigore Bujoreanu (his gift to Cernica has no clear date, p. 101–102), *Bărcănești*, *Pietroșani*,
 *Românești*, *Râfov* and *Comarnic*, where the article names no owner of 1864–1897, and the mountains and forests of the Peleș, which have no row of 1831.
+The mountain districts Telejen and Vărbilău, read in the same way, end the county; in 1831 most of them belonged to the county of Săcuieni. Left out, because the articles name no owner, or only an estate without saying whose it was:
+*Homoriciu* (four estates, one of the monastery Cotroceni, p. 236), *Bughea de Jos* (p. 84), *Cătunu* (p. 99–100), *Cerașu* ("the owners", p. 113), *Bătrâni* (p. 49–50), *Izvoarele* apart from the parts of the state (p. 242), *Livadea* (private
+estates and the state, p. 254), *Olteni* with *Ștubeiu* and *Valea Stâlpului* (the state and a private owner, p. 301–302), *Târlești* (p. 572) and *Vâlcănești* (p. 630; D-l Dimitrie Păcurețeanu has only the mineral waters). *Gura Vitioarei* (the
+state, before of Mislea, p. 230) and *Slănic* (p. 523) have no row of 1831. *Misleanca* (the state's Găgeni-Mislea, p. 210, 280) may be the estate of 1831 at Plopeni, but the book does not place it.
+
+**Owners of the dictionary who are holders of 1831** (approved by the owner on 2026-12-30). Joined where the estate and the name agree; as doubtful where the office, the spelling or the time leaves room for another person.
+Not joined: *Scarlat Bărcănescu* at Sălciile (the son of the owner, says Soare, p. 95), the hatman *M. Filipescu* at Nedelea (1793), the logofăt *Mihail Filipescu* at Bobolia (1834), prince *G. Bibescu* at Ciorani and
+*G. Gr. Cantacuzino* (perhaps sons of holders of 1831), *Prințul Știrbei* at Șotrile, and all who have only a surname.
 
 None of the others has been checked yet for access or licence. Moldavia, Transylvania, Bukovina, Bessarabia and Dobrogea need sources of their own.

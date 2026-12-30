@@ -3,9 +3,9 @@ o:1831-plasa-jilava-ialomita-1,,Banul Barbu Văcărescu,?,1758?,,,,,soare1942,22
 o:1831-plasa-jilava-ialomita-1,,Banul Dumitrache Ghica,1758?,1780?,,marriage,,,soare1942,22,"Married Maria, daughter of Barbu Văcărescu (p. 23)"
 o:1831-plasa-jilava-ialomita-1,,Vornicul Moruzi,1780?,1797?,,marriage,,,soare1942,24,"Ion Moruzi. Married Elena, daughter of Dumitrache Ghica; dead by August 1797"
 o:1831-plasa-jilava-ialomita-1,,Beizadea Costache Caragea,?,1826?,,,o:pers-costache-caragea-beizadea,,soare1942,24,"Son of prince Nicolae Caragea. Married Ralița, daughter of Ion Moruzi"
-o:1831-plasa-jilava-ialomita-1,,Elena Bărcănescu,1826?,1869,,,o:pers-elenca-barcaneasca,yes,soare1942,25,Daughter of Costache Caragea. The year 1826 is from notes in church books
-o:1831-plasa-jilava-ialomita-1,,Scarlat Bărcănescu,1864,1897,yes,,,,prahova1897,498,"Soare names Elena Bărcănescu until 1869, and other holders after her"
-o:1831-plasa-jilava-ialomita-1,,Maria și Radu Oscar Eliade,1869,1883,,agreement,,,soare1942,25,"Under age, through their guardian"
+o:1831-plasa-jilava-ialomita-1,,Elena Bărcănescu,1826?,1869,,,o:pers-elenca-caragea,,soare1942,25,"Daughter of Costache Caragea. The year 1826 is from notes in church books; she married Scarlat Bărcănescu on 24 April 1832 (C. Senchea, historia.ro)"
+o:1831-plasa-jilava-ialomita-1,,Scarlat Bărcănescu,1864,1897,yes,,,,prahova1897,498,"Soare names Elena Bărcănescu until 1869, and other holders after her. In 1865 lieutenant-colonel Scarlat Bărcănescu acted here for his mother Elena (Soare, p. 95), so the dictionary may take him for the owner"
+o:1831-plasa-jilava-ialomita-1,,Maria și Radu Oscar Eliade,1869,1883,,agreement,,,soare1942,25,"Under age, through their guardian. Sister and brother; Maria was later called Rasti, then Laptev. A court calls them successors of the late Anica Bărcăneasca (Curierul Judiciar, 28 June 1898, p. 201): perhaps their mother Ana, a daughter of Elena, but only a family tree on Geni.com says so, without sources"
 o:1831-plasa-jilava-ialomita-1,Lotul I,D. Hariton,1883,1913,,purchase,,,soare1942,25,Bought together with I. Gheorghiu; the estate was then split in two
 o:1831-plasa-jilava-ialomita-1,Lotul I,Moștenitorii D. Hariton,1913,,,inheritance,,,soare1942,25,
 o:1831-plasa-jilava-ialomita-1,Lotul II,I. Gheorghiu,1883,1892,,purchase,,,soare1942,25,
@@ -46,7 +46,7 @@ o:1831-plasa-cricov-sacuieni-17,,Vasile G. Paapa,1864,1897,yes,,,,prahova1897,22
 o:1831-plasa-cricov-sacuieni-25,Ceptura,Statul,1897,1897,,,,estate,prahova1897,112,"Before, of the monastery Cotroceni. Perhaps the estate Văleanca, which the census gives to another holder"
 o:1831-plasa-cricov-sacuieni-25,Bălăceanca,D-l Colonel Cica,1897,1897,,,,,prahova1897,110,
 o:1831-plasa-podgoriei-sacuieni-12,,Banul Filipescu,1791,1791,,,,,prahova1897,80,From a charter of prince Mihail Șuțu of 17 November 1791
-o:1831-plasa-rafovului-prahova-6,,Banul Constantin Bălăceanu și familia lui,1826,1826,,,,,prahova1897,145,"From the inscription of the church, which calls Cozlegii their estate"
+o:1831-plasa-rafovului-prahova-6,,Banul Constantin Bălăceanu și familia lui,1826,1826,,,o:pers-costandin-balaceanu-ban,,prahova1897,145,"From the inscription of the church, which calls Cozlegii their estate"
 o:1831-plasa-cricov-sacuieni-6,,Statul,1897,1897,,,,,prahova1897,625,"Before, of the monastery Mărgineni, on which Vărbila depended"
 o:1831-plasa-cricov-sacuieni-9,Vatra Schitului,Statul,1897,1897,,,,,prahova1897,619,"Before, of the Metropolitan See of Bucharest"
 o:1831-plasa-podgoriei-sacuieni-5,Valea Manti,Eforia Spitalelor Civile din București,1897,1897,,,,,prahova1897,293,"Before, of the monastery Poiana"
@@ -57,10 +57,12 @@ o:1831-plasa-scaenilor-sacuieni-2,,Moșnenii,1897,1897,,,,,prahova1897,224,The a
 o:1831-plasa-scaenilor-sacuieni-3,,Moșnenii,1897,1897,,,,,prahova1897,224,The article is on the commune Gornetu-Cuib
 o:1831-plasa-scaenilor-sacuieni-10,,Sava Bălăceanu,1850,1855,yes,,,,prahova1897,506,"Named as owner when the church was built, in 1850–1855"
 o:1831-plasa-scaenilor-sacuieni-10,,"Bălăceanu, Anghelache, P. Filitis și Eforia",1864,1897,yes,,,,prahova1897,505,The article names the estates by their owners
-o:1831-plasa-scaenilor-sacuieni-12,,"Costache, Ion și Sultana Lipănescu",1810,1810,,,,,prahova1897,60,"Former owners, who built the church in 1810"
+o:1831-plasa-scaenilor-sacuieni-12,,Costache Lipănescu,1810,1810,,,o:pers-costache-lipanescu,yes,prahova1897,60,"Former owners, who built the church in 1810. Printed together: Costache, Ion și Sultana Lipănescu. The name and the estate agree, 21 years before the census"
+o:1831-plasa-scaenilor-sacuieni-12,,Ion Lipănescu,1810,1810,,,,,prahova1897,60,"Former owners, who built the church in 1810. Printed together: Costache, Ion și Sultana Lipănescu"
+o:1831-plasa-scaenilor-sacuieni-12,,Sultana Lipănescu,1810,1810,,,,,prahova1897,60,"Former owners, who built the church in 1810. Printed together: Costache, Ion și Sultana Lipănescu"
 o:1831-plasa-scaenilor-sacuieni-14,,Moșnenii,1897,1897,,,,,prahova1897,312,"Free peasants, holding undivided. The article on a spring says it"
 o:1831-plasa-scaenilor-sacuieni-15,,Statul,1897,1897,,,,,prahova1897,275,"Before, of the Bishopric of Buzău"
-o:1831-plasa-scaenilor-sacuieni-16,,Gheorghe Boldescu,1812,1812,,,,,prahova1897,60,"A former owner, who built the church in 1812"
+o:1831-plasa-scaenilor-sacuieni-16,,Gheorghe Boldescu,1812,1812,,,o:pers-gheorghe-boldescu-paharnic,,prahova1897,60,"A former owner, who built the church in 1812"
 o:1831-plasa-scaenilor-sacuieni-16,,Eforia Spitalelor Civile din București,1864,1897,yes,,,estate,prahova1897,60,"Named for the commune Boldești, which had several villages"
 o:1831-plasa-scaenilor-sacuieni-18,,Statul,1897,1897,,,,,prahova1897,244,"Before, of the Bishopric of Buzău"
 o:1831-plasa-scaenilor-sacuieni-22,,Moșnenii,1897,1897,,,,,prahova1897,360,"The article says of the people that they are free peasants, and names no other owner"
@@ -83,16 +85,18 @@ o:1831-plasa-tarsor-prahova-9,,D-l Băleanu,1864,1897,yes,,,,prahova1897,619,"Th
 o:1831-plasa-tarsor-prahova-10,,Statul,1864,1897,yes,,,,prahova1897,555,"Before, of the monastery Mislea. A part of 246 hectares was later sold to the people"
 o:1831-plasa-tarsor-prahova-12,,D-l N. N. Turnescu,1897,1897,,,,,prahova1897,291,"Called only ""owner"", in the article on the commune"
 o:1831-plasa-tarsor-prahova-14,,D-l Dr. Turnescu,1888,1897,,purchase,,estate,prahova1897,211,"Bought from the state; before, of the church Sărindaru, which the census does not name here"
-o:1831-plasa-tarsor-prahova-15,,D-na Elena Bărcănescu,1864,1897,yes,,,,prahova1897,544,
+o:1831-plasa-tarsor-prahova-15,,D-na Elena Bărcănescu,1864,1897,yes,,o:pers-elenca-caragea,,prahova1897,544,"The census has her as Elenca Caragea, before her marriage to Scarlat Bărcănescu in 1832"
 o:1831-plasa-tarsor-prahova-16,,Eforia Spitalelor Civile din București,1897,1897,,,,,prahova1897,568,Part of it before of the skete Târgșor (p. 620)
 o:1831-plasa-filipestilor-prahova-1,,Hatmanul M. Filipescu,1793,1793,,,,,prahova1897,289,Named as owner when the church was built
 o:1831-plasa-filipestilor-prahova-1,,D-l C. Filipescu,1849,1849,,,,,prahova1897,289,Named as owner when the church was repaired
-o:1831-plasa-filipestilor-prahova-2,,Biserica Crețulescu,1897,1897,,,,,prahova1897,568,
+o:1831-plasa-filipestilor-prahova-2,,Biserica Crețulescu,1897,1897,,,o:inst-cretulescu,,prahova1897,568,
 o:1831-plasa-filipestilor-prahova-6,,D-nii C. Filipescu și Maior Mișu,1864,1897,yes,,,,prahova1897,166,
 o:1831-plasa-filipestilor-prahova-6,Fundul Văii Cervenia,D-na Maria C. Filipescu,1897,1897,,,,,prahova1897,116,
-o:1831-plasa-filipestilor-prahova-9,,D-l Grigore Caribolu,1826,1826,,,,,prahova1897,131,Named as owner when the church was built
-o:1831-plasa-filipestilor-prahova-9,,D-nii Costache Cantacuzino și Constantin Caribolu,1864,1897,yes,,,,prahova1897,261,Named for the commune Măgureni; the census has a Cantacuzino at Măgurenii Stolnicesii and a Caribolu at Cocorăștii Caplii
-o:1831-plasa-filipestilor-prahova-32,,D-nii Costache Cantacuzino și Constantin Caribolu,1864,1897,yes,,,,prahova1897,261,Named for the commune Măgureni; the census has a Cantacuzino at Măgurenii Stolnicesii and a Caribolu at Cocorăștii Caplii
+o:1831-plasa-filipestilor-prahova-9,,D-l Grigore Caribolu,1826,1826,,,o:pers-grigore-caribolu-paharnic,,prahova1897,131,Named as owner when the church was built
+o:1831-plasa-filipestilor-prahova-9,,Costache Cantacuzino,1864,1897,yes,,o:pers-costache-cantacuzino-aga,yes,prahova1897,261,"Named for the commune Măgureni; the census has a Cantacuzino at Măgurenii Stolnicesii and a Caribolu at Cocorăștii Caplii. Printed together: D-nii Costache Cantacuzino și Constantin Caribolu. At least 33 years after the census, so he can be a younger man"
+o:1831-plasa-filipestilor-prahova-9,,Constantin Caribolu,1864,1897,yes,,,,prahova1897,261,Named for the commune Măgureni; the census has a Cantacuzino at Măgurenii Stolnicesii and a Caribolu at Cocorăștii Caplii. Printed together: D-nii Costache Cantacuzino și Constantin Caribolu
+o:1831-plasa-filipestilor-prahova-32,,Costache Cantacuzino,1864,1897,yes,,o:pers-costache-cantacuzino-aga,yes,prahova1897,261,"Named for the commune Măgureni; the census has a Cantacuzino at Măgurenii Stolnicesii and a Caribolu at Cocorăștii Caplii. Printed together: D-nii Costache Cantacuzino și Constantin Caribolu. At least 33 years after the census, so he can be a younger man"
+o:1831-plasa-filipestilor-prahova-32,,Constantin Caribolu,1864,1897,yes,,,,prahova1897,261,Named for the commune Măgureni; the census has a Cantacuzino at Măgurenii Stolnicesii and a Caribolu at Cocorăștii Caplii. Printed together: D-nii Costache Cantacuzino și Constantin Caribolu
 o:1831-plasa-filipestilor-prahova-10,,Locuitorii,1891,1897,,purchase,,estate,prahova1897,272,"The state, which had it before from the monastery Mărgineni, sold it to the people. In 1831 the census has a private owner here"
 o:1831-plasa-filipestilor-prahova-12,Brătășanca,Locuitorii,1891,1897,,purchase,,,prahova1897,272,"The state, which had it before from the monastery Mărgineni, sold it to the people"
 o:1831-plasa-filipestilor-prahova-11,,Statul,1864,1879,,,,,prahova1897,273,By 1897 it was sold in lots
@@ -112,17 +116,17 @@ o:1831-plasa-filipestilor-prahova-34,,D-nii Anton Arion și Alex. Zisu,1864,1897
 o:1831-plasa-filipestilor-prahova-35,,D-nii Anton Arion și Alex. Zisu,1864,1897,yes,,,estate,prahova1897,200,Named for the commune Filipeștii de Pădure
 o:1831-plasa-teleaga-prahova-1,,Statul,1897,1897,,,,,prahova1897,596,"Before, of the monastery Mărgineni"
 o:1831-plasa-teleaga-prahova-4,,Costache Ghica,1792,1792,,,,,prahova1897,42,He got leave from prince Mihail Șuțu for a weekly market
-o:1831-plasa-teleaga-prahova-4,,Principesa Cleopatra Trumbescoi,1864,1897,yes,,,,prahova1897,42,"Probably Trubețkoi. She also built a church here in 1838–1845, as owner (p. 41)"
+o:1831-plasa-teleaga-prahova-4,,Principesa Cleopatra Trumbescoi,1864,1897,yes,,o:pers-cleopatra-principesa,,prahova1897,42,"Probably Trubețkoi. She also built a church here in 1838–1845, as owner (p. 41)"
 o:1831-plasa-teleaga-prahova-5,,Moșnenii,1897,1897,,,,,prahova1897,543,The article on the commune Strâmbeni-Blejoi says it of most of the people
 o:1831-plasa-teleaga-prahova-7,,"D-nii Cantili și I. Cireșanu, Eforia și Dr. Sachelarie",1864,1897,yes,,,,prahova1897,357,
 o:1831-plasa-teleaga-prahova-7,,Eforia Spitalelor Civile din București,1897,1897,,,,,prahova1897,358,"Before, of the monastery Târgșor"
 o:1831-plasa-teleaga-prahova-8,,Eforia Spitalelor Civile din București,1864,1897,yes,,,estate,prahova1897,543,Named for the commune Strâmbeni-Blejoi
 o:1831-plasa-teleaga-prahova-19,,"D-nii G. Gr. Cantacuzino, Gabrielescu, Caracaș și statul",1864,1897,yes,,,,prahova1897,314,Most of the people were free peasants
-o:1831-plasa-rafovului-prahova-4,,Doamna Elena Crețulescu,1864,1897,yes,,,,prahova1897,140,The article continues on p. 141
+o:1831-plasa-rafovului-prahova-4,,Doamna Elena Crețulescu,1864,1897,yes,,o:pers-elenca-cretuleasca-paharniceasa,yes,prahova1897,140,The article continues on p. 141. She can be a younger woman: an Elena Crețulescu held Drajna de Jos in 1897
 o:1831-plasa-rafovului-prahova-8,,Statul,1864,1897,yes,,,,prahova1897,140,
 o:1831-plasa-rafovului-prahova-5,,Marioara Filitis,1818,1818,,,,,prahova1897,318,Named as owner in the story of the night that prince Caragea spent here in his flight
 o:1831-plasa-rafovului-prahova-9,,D-l Emanoil Lahovari,1864,1897,yes,,,,prahova1897,563,
-o:1831-plasa-rafovului-prahova-19,,Scarlat Bărcănescu,1838,1838,,,,,prahova1897,47,Named as owner when he built the church
+o:1831-plasa-rafovului-prahova-19,,Scarlat Bărcănescu,1838,1838,,,o:pers-scarlat-barcanescu-comis,,prahova1897,47,Named as owner when he built the church
 o:1831-plasa-rafovului-prahova-20,,Statul,1897,1897,,,,,prahova1897,471,"Before, of the monasteries Snagov and Țigănești"
 o:1831-plasa-rafovului-prahova-21,,Statul,1897,1897,,,,,prahova1897,471,"Before, of the monasteries Snagov and Țigănești. A part was given to the people in lots in 1892 (p. 48)"
 o:1831-plasa-ialomita-dambovita-8,,D-l Alex. Ioanidis,1864,1897,yes,,,,prahova1897,475,"The village was once called Comăneanca, after its old owner Comăneanu, says the article"
@@ -135,7 +139,7 @@ o:1831-plasa-prahova-prahova-1,,Logofătul Mihail Filipescu și soția lui Elena
 o:1831-plasa-prahova-prahova-1,,Statul,1897,1897,,,,,prahova1897,58,"Before, of the monastery Predeal"
 o:1831-plasa-prahova-prahova-2,,Eforia Spitalelor Civile din București,1897,1897,,,,,prahova1897,532,"Printed Slobozia-Vrăjitoarea. Before, of the monastery Sinaia"
 o:1831-plasa-prahova-prahova-3,,Statul,1897,1897,,,,,prahova1897,584,"Before, of the monastery Mărgineni"
-o:1831-plasa-prahova-prahova-4,,Serdarul Nicolae Saigiu,1808,1808,,,,,prahova1897,72,From the inscription of a bell
+o:1831-plasa-prahova-prahova-4,,Serdarul Nicolae Saigiu,1808,1808,,,o:pers-nicolae-saegiu-sluger,yes,prahova1897,72,"From the inscription of a bell. The spelling and the office differ, and the bell may name his brother"
 o:1831-plasa-prahova-prahova-4,,Brâncoveanu,1864,1897,yes,,,,prahova1897,72,"The article says only ""the Brâncoveanu estate"""
 o:1831-plasa-prahova-prahova-4,,Prințul Bibescu,1897,1897,,,,,prahova1897,72,
 o:1831-plasa-prahova-prahova-5,,Principesa Zoe Brâncoveanu,1864,1897,yes,,,,prahova1897,69,
@@ -143,14 +147,18 @@ o:1831-plasa-prahova-prahova-6,,Eforia Spitalelor Civile din București,1897,189
 o:1831-plasa-prahova-prahova-7,,Moșnenii,1897,1897,,,,,prahova1897,77,"The article says of the people that they are free peasants, and names no other owner"
 o:1831-plasa-prahova-prahova-8,Provița,Statul,1864,1897,yes,,,,prahova1897,467,"Before, of the church Sf. Gheorghe-Nou (p. 466)"
 o:1831-plasa-prahova-prahova-8,Cătunul,D-l G. Gr. Cantacuzino,1864,1897,yes,,,,prahova1897,467,
-o:1831-plasa-prahova-prahova-23,,D-l C. Ștefănescu,1864,1897,yes,,,,prahova1897,467,
+o:1831-plasa-prahova-prahova-23,,D-l C. Ștefănescu,1864,1897,yes,,o:pers-costache-stefanescu-paharnic,yes,prahova1897,467,"Only an initial, and at least 33 years after the census"
 o:1831-plasa-prahova-prahova-9,,Statul,1864,1897,yes,,,,prahova1897,469,Named for the commune Provița de Sus; the estate is Provița Mănăstirii
 o:1831-plasa-prahova-prahova-10,,Statul,1864,1897,yes,,,,prahova1897,469,
 o:1831-plasa-prahova-prahova-11,,Locuitorii,1897,1897,,,,,prahova1897,47,"The estate was the state's, and was given to the people in lots"
 o:1831-plasa-prahova-prahova-12,,Prințul Panait Ghica și casa Zoe Brâncoveanu,1864,1897,yes,,,,prahova1897,560,
-o:1831-plasa-prahova-prahova-15,,"Mitropolia din București, Domnica Băicoianu și Prințul Barbu Știrbei",1864,1897,yes,,,,prahova1897,102,"Câmpina, held undivided by the three"
-o:1831-plasa-prahova-prahova-25,,Mitropolia din București,1854,1854,,,,,prahova1897,102,"By an exchange with the monastery Cernica, which got the estate Brănești"
-o:1831-plasa-prahova-prahova-25,,"Mitropolia din București, Domnica Băicoianu și Prințul Barbu Știrbei",1864,1897,yes,,,,prahova1897,102,"Câmpina, held undivided by the three"
+o:1831-plasa-prahova-prahova-15,,Mitropolia din București,1864,1897,yes,,o:inst-mitropolia,,prahova1897,102,"Câmpina, held undivided by the three. Printed together: Mitropolia din București, Domnica Băicoianu și Prințul Barbu Știrbei"
+o:1831-plasa-prahova-prahova-15,,Domnica Băicoianu,1864,1897,yes,,,,prahova1897,102,"Câmpina, held undivided by the three. Printed together: Mitropolia din București, Domnica Băicoianu și Prințul Barbu Știrbei"
+o:1831-plasa-prahova-prahova-15,,Prințul Barbu Știrbei,1864,1897,yes,,o:pers-barbu-stirbei-vornic,yes,prahova1897,102,"Câmpina, held undivided by the three. Printed together: Mitropolia din București, Domnica Băicoianu și Prințul Barbu Știrbei. Only the name agrees: in 1831 the estate had another holder"
+o:1831-plasa-prahova-prahova-25,,Mitropolia din București,1854,1854,,,o:inst-mitropolia,,prahova1897,102,"By an exchange with the monastery Cernica, which got the estate Brănești"
+o:1831-plasa-prahova-prahova-25,,Mitropolia din București,1864,1897,yes,,o:inst-mitropolia,,prahova1897,102,"Câmpina, held undivided by the three. Printed together: Mitropolia din București, Domnica Băicoianu și Prințul Barbu Știrbei"
+o:1831-plasa-prahova-prahova-25,,Domnica Băicoianu,1864,1897,yes,,,,prahova1897,102,"Câmpina, held undivided by the three. Printed together: Mitropolia din București, Domnica Băicoianu și Prințul Barbu Știrbei"
+o:1831-plasa-prahova-prahova-25,,Prințul Barbu Știrbei,1864,1897,yes,,o:pers-barbu-stirbei-vornic,yes,prahova1897,102,"Câmpina, held undivided by the three. Printed together: Mitropolia din București, Domnica Băicoianu și Prințul Barbu Știrbei. Only the name agrees: in 1831 the estate had another holder"
 o:1831-plasa-prahova-prahova-16,,Prințul Știrbei,1864,1897,yes,,,,prahova1897,558,
 o:1831-plasa-prahova-prahova-16,,Principele Dimitrie Barbu Știrbei,1897,1897,,,,,prahova1897,558,"Of the hamlets Lunca Mare, Frații and Osibitu; two others had other owners"
 o:1831-plasa-prahova-prahova-17,,Prințul Știrbei,1864,1897,yes,,,estate,prahova1897,558,"Named for the commune Șotrile, without saying which of its two parts"
@@ -161,3 +169,39 @@ o:1831-plasa-prahova-prahova-26,,Eforia Spitalelor Civile din București,1897,18
 o:1831-plasa-teleaga-prahova-6,,Statul,1864,1897,yes,,,,prahova1897,510,"Before, of the monastery Mislea (p. 620)"
 o:1831-plasa-teleaga-prahova-13,,Moșnenii,1897,1897,,,,,prahova1897,63,"The article says of the people that they are free peasants, and names no other owner"
 o:1831-plasa-teleaga-prahova-15,,Moșnenii,1897,1897,,,,,prahova1897,510,"The article says of the people that they are free peasants, and names no other owner"
+o:1831-plasa-teleaga-prahova-3,,Statul,1897,1897,,,,,prahova1897,131,"Before, of the monastery Mislea"
+o:1831-plasa-teleaga-prahova-12,,Statul,1897,1897,,,,,prahova1897,131,"Before, of the monastery Mislea"
+o:1831-plasa-scaenilor-sacuieni-4,,Filipescu,1864,1897,yes,,,,prahova1897,507,The article gives only the family name
+o:1831-plasa-scaenilor-sacuieni-8,,Domnița Bălașa,1864,1897,yes,,o:inst-doamna-balasa,,prahova1897,507,A church in Bucharest
+o:1831-plai-teleajenului-sacuieni-1,,Pan Manolache Crisoscolea și cocoana Elena,1805,1805,,,,estate,prahova1897,301,"From the inscription of the church of Olteni, which names Teișani as their estate; it does not say which of the two"
+o:1831-plai-teleajenului-sacuieni-2,,Pan Manolache Crisoscolea și cocoana Elena,1805,1805,,,,estate,prahova1897,301,"From the inscription of the church of Olteni, which names Teișani as their estate; it does not say which of the two"
+o:1831-plai-teleajenului-sacuieni-4,,Zoe Filipescu,1864,1897,yes,,,estate,prahova1897,305,"Named for the commune Opăriți, without saying which of its villages"
+o:1831-plai-teleajenului-sacuieni-9,,Zoe Filipescu,1864,1897,yes,,,estate,prahova1897,305,"Named for the commune Opăriți, without saying which of its villages"
+o:1831-plai-teleajenului-sacuieni-7,,Mitropolia,1864,1897,yes,,o:inst-mitropolia,,prahova1897,462,One of two monastery estates; part of the people were free peasants
+o:1831-plai-teleajenului-sacuieni-7,,Mănăstirea Cotroceni,1864,1897,yes,,o:inst-cotroceni,,prahova1897,462,The other of the two monastery estates
+o:1831-plai-teleajenului-sacuieni-8,,Statul,1897,1897,,,,,prahova1897,636,"Printed Vitioara. Before, of the Mitropolia, Hurezu and Radu Vodă"
+o:1831-plai-teleajenului-sacuieni-11,,"Frații Pangal, V. Sinescu, G. Popescu și alții",1864,1897,yes,,,estate,prahova1897,146,"Named for the commune Cosminele, without saying who held which of its villages"
+o:1831-plai-teleajenului-sacuieni-15,,D-l Vasilache Sinescu,1897,1897,,,,,prahova1897,543,
+o:1831-plai-teleajenului-sacuieni-12,,Moșnenii,1864,1897,yes,,,,prahova1897,381,Named for the commune Posești
+o:1831-plai-teleajenului-sacuieni-13,,Moșnenii,1864,1897,yes,,,,prahova1897,381,Named for the commune Posești
+o:1831-plai-teleajenului-sacuieni-14,,Alexandru N. Filipescu,1844,1844,,,o:pers-alexandru-filipescu-caminar,,prahova1897,176,"Named as former owner, who paid for the church built in that year"
+o:1831-plai-teleajenului-sacuieni-14,,D-na Maria Filipescu,1864,1897,yes,,,,prahova1897,174,Daughter of Alexandru N. Filipescu
+o:1831-plai-teleajenului-sacuieni-14,,D-na Elena Crețulescu,1897,1897,,,,,prahova1897,175,
+o:1831-plai-teleajenului-sacuieni-19,,Moșnenii,1864,1897,yes,,,,prahova1897,300,
+o:1831-plai-teleajenului-sacuieni-22,,Eforia Spitalelor Civile din București,1897,1897,,,,,prahova1897,532,"Before, of the church Colțea"
+o:1831-plai-teleajenului-sacuieni-23,,Moșnenii,1897,1897,,,,,prahova1897,84,"The article says of the people that they are free peasants, and names no other owner"
+o:1831-plai-teleajenului-sacuieni-28,,Moise Pănculescu,1864,1897,yes,,,,prahova1897,178,Dead when the book was written. Most of the people were free peasants
+o:1831-plai-teleajenului-sacuieni-29,,Moșnenii,1864,1897,yes,,,,prahova1897,263,
+o:1831-plai-teleajenului-sacuieni-35,,Eforia Spitalelor Civile din București,1897,1897,,,,,prahova1897,265,"The free peasants had sold the estate to the spătar Mihai Cantacuzino, says the article, without a year"
+o:1831-plai-teleajenului-sacuieni-36,,Eforia și statul,1864,1897,yes,,,,prahova1897,267,
+o:1831-plai-teleajenului-sacuieni-37,,Statul,1897,1897,,,,,prahova1897,310,Only the parts that the state had within the estate; named with an estate of the skete Crasna
+o:1831-plai-teleajenului-sacuieni-39,,Eforia din București și moșnenii,1864,1897,yes,,,,prahova1897,628,The part of the Eforia was before of Colțea (p. 532)
+o:1831-plai-teleajenului-sacuieni-40,,Statul,1889,1889,,,,,prahova1897,374,"Leased out by the state from this year, and sold later. Before, of the monastery Mărgineni"
+o:1831-plai-teleajenului-sacuieni-41,,D-na Rarița Eliad Bărcănescu,1864,1897,yes,,o:pers-ralita-barcaneasca,,prahova1897,542,Named for the commune Strâmbeni
+o:1831-plai-teleajenului-sacuieni-42,,D-na Rarița Eliad Bărcănescu,1864,1897,yes,,o:pers-ralita-barcaneasca,,prahova1897,542,Named for the commune Strâmbeni
+o:1831-plai-teleajenului-sacuieni-43,,Statul,1864,1897,yes,,,estate,prahova1897,540,"Named for the commune Ștefești, without saying which of its two villages. Most of the people were free peasants"
+o:1831-plai-teleajenului-sacuieni-50,,Statul,1864,1897,yes,,,estate,prahova1897,540,"Named for the commune Ștefești, without saying which of its two villages"
+o:1831-plai-teleajenului-sacuieni-44,,D-l Ghiță Alexiu și statul,1864,1897,yes,,,,prahova1897,591,The part of the state was before of the monastery Snagov (p. 590)
+o:1831-plai-teleajenului-sacuieni-45,,Moșnenii,1897,1897,,,,,prahova1897,55,"The article says of the people that they are free peasants, and names no other owner"
+o:1831-plai-teleajenului-sacuieni-46,,Moșnenii și statul,1864,1897,yes,,,,prahova1897,483,The part of the state was before of the monastery Cotroceni (p. 484)
+o:1831-plai-despre-buzau-sacuieni-6,,Moșnenii și boierii Macovei,1864,1897,yes,,,,prahova1897,537,

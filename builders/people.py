@@ -35,7 +35,8 @@ for r in ROWS:
 
 def find(h, district=""):
     """The fields that a mention gets: { holder, unsure? }, or nothing."""
-    name = key(h.get("name", "")); by = lambda office: BY.get((name, office, "")) or BY.get((name, office, district.rsplit("-", 1)[-1]))
+    # Grigore, Costache și Alecu Lipăneștii: the surname stands once, for all
+    name = key(" ".join(dict.fromkeys(f"{h.get('name', '')} {h.get('family', '')}".split()))); by = lambda office: BY.get((name, office, "")) or BY.get((name, office, district.rsplit("-", 1)[-1]))
     if "name" in h.get("unsure", []) or re.match(r"(nepo[tț]|fii|frați|moștenitor|clironom)", h["text"], re.I): return {}
     for o in h.get("office", []):
         if hit := by("wife of " * ("wife" in o) + o["name"]): return joined(h, *hit)

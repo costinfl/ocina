@@ -54,7 +54,8 @@ secularisation of 1863, the expropriations of 1864, 1921 and 1945, 1949).
 - `between`: true if the source only says that it was at some time between the two years. The same year twice: the source is of that year, and does not say since when.
 - `unsure: ["estate"]`: it is not sure that the source means this estate, as where it names an owner for a commune of two villages.
 - `how`: `marriage`, `inheritance`, `purchase`, `agreement`: how it came to this holder, only if the source says so. `part`: a lot of the estate, as printed.
-- `holder`: the same person in `holders/people.json`, with `unsure: ["holder"]` if doubtful. `note`: our words. Living people are not named, so heirs stay "the heirs of".
+- `holder`: the same person in `holders/people.json`, or the same house in `holders/churches.json`, with `unsure: ["holder"]` if doubtful. `note`: our words. Living people are not named, so heirs stay "the heirs of".
+- Owners whom the source names together have one claim, unless one of them is joined; then each has his own, and `note` says how they are printed.
 - It is not the census, and does not change it. Where it gives another holder for 1831, the page says so.
 
 ## Holders
@@ -117,6 +118,8 @@ changes and is never reused. The joins are written one by one in `builders/table
 - Not joined: a surname that differs by a letter (unless the owner approves it, as *Modreanu* for *Codreanu*); a name without an office, unless the owner approves that row (`Mihai Filipescu:?`), and then doubtful.
   `@arges` after a form: only in that county.
 - Two that turn out to be one keep one id; the other stands in `was`, and links to it still work.
+- A join that turns out to be wrong is taken back; its id is not used again and leads nowhere (`o:pers-elenca-barcaneasca`: Elena of Sălciile was *Elenca Caragea* in 1831).
+- Family trees without sources, such as on Geni.com, are no reason to join; a note can cite one as doubtful.
 - One row can have a page too, if a source tells who it is; so people of one name are told apart (Alexandru Scarlat Ghica, *vornic*, and Alecu Ghica, *vornic* and *spătar*).
 - A father and a son with the same name and office cannot be told apart by this rule.
 
