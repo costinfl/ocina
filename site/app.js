@@ -102,11 +102,12 @@ const HOW = { marriage: () => t("byMarriage"), inheritance: () => t("inherited")
 function ownersPart(e) {
   if (!e.owners) return null;
   const year = (c, k) => c[k] ? c[k] + (c.unsure?.includes(k) ? " (?)" : "") : c.unsure?.includes(k) ? "?" : "";
+  const years = (c) => c.between ? el("span", { className: "years" }, t("between", { from: c.from, to: c.to })) : el("span", { className: "years", dir: "ltr" }, c.from && c.from === c.to ? c.from : `${year(c, "from")} – ${year(c, "to")}`.trim());
   return line("ownersOver", el("ol", { className: "each owners" }, ...e.owners.map((c) => el("li", {},
-    el("span", { className: "years", dir: "ltr" }, `${year(c, "from")} – ${year(c, "to")}`.trim()), c.holder ? goHolder(c.holder, c.asPrinted) : el("span", { lang: "ro", dir: "ltr" }, c.asPrinted),
+    years(c), c.holder ? goHolder(c.holder, c.asPrinted) : el("span", { lang: "ro", dir: "ltr" }, c.asPrinted),
     note(...[c.part ? el("span", { lang: "ro" }, c.part) : null, c.how ? HOW[c.how]() : null, t("bookPage", { n: c.page })].filter(Boolean).flatMap((x, i) => [i ? " · " : "", x])),
-    c.note ? el("span", { className: "note", lang: "en", dir: "ltr" }, c.note) : null, joinDoubt(c), c.differs ? doubt("notAsCensus") : null))),
-    note(e.owners.some((c) => c.unsure?.some((u) => u !== "holder")) ? t("questionMarks") + " " : "", ...[...new Set(e.owners.flatMap((c) => c.src))].flatMap((s, i) => [i ? "; " : "", el("span", { lang: "ro" }, data.sources[s].title)])));
+    c.note ? el("span", { className: "note", lang: "en", dir: "ltr" }, c.note) : null, joinDoubt(c), c.unsure?.includes("estate") ? doubt("unsureEstate") : null, c.differs ? doubt("notAsCensus") : null))),
+    note(e.owners.some((c) => c.unsure?.some((u) => u === "from" || u === "to")) ? t("questionMarks") + " " : "", ...[...new Set(e.owners.flatMap((c) => c.src))].flatMap((s, i) => [i ? "; " : "", el("span", { lang: "ro" }, data.sources[s].title)])));
 }
 function estatePart(e, place) {
   const { held, counted } = e, [one, more] = e.holders?.holders ?? [], others = [...new Set(e.lies.place)].filter((id) => id !== place.id).map((id) => data.places.get(id));
