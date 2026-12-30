@@ -53,5 +53,10 @@ Crown Domain, which is of 1884, and at Sălciile a Bărcănescu, though others h
 The scanned text has many errors, so every name has to be compared with the page.
 Plasa Câmpul was read and compared with the pages on 2026-12-30, by Claude and not by a person: 13 of its 16 communes name an owner. Not in the table: Hătcărău, where *Eforia Crețulescu* can be
 the name of an estate, and Baba Sima in Fulga (the state, before of Stavropoleos), which has no row in 1831.
+Plasa Cricov, read in the same way: 9 of its 18 communes name an owner of 1864–1897, and two more an older one (Bucov in 1791, Coslegiu in 1826). Not in the table, because no estate of 1831 is known
+to be theirs: Urlați (*Stăncesca*, of the monastery Colțea, p. 539; two small pieces of the Eforia, p. 603), and in Ceptura *Căldărușanca* and *Radu-Vodă* (the state). Private forests are left out too.
+Plasa Podgoria, read in the same way: 14 of its 18 communes name an owner. Pleașa, Podenii Noi and Chiojdeanca (free peasants, but no row of 1831) give nothing for the table, and Măgurele is left out because its article
+speaks of free peasants in a commune of several villages, where the census has boyars. Not in the table, because no estate of 1831 is known to be theirs: *Cernătești* (the state, before of the monastery Glavacioc, p. 115),
+*Tisa* (the state, before of Slobozia, p. 587) and *Pantazi* (the Eforia, p. 308). "Moșnenii" (free peasants) is written as the owner where the article says that the people of the village are free peasants.
 
 None of the others has been checked yet for access or licence. Moldavia, Transylvania, Bukovina, Bessarabia and Dobrogea need sources of their own.

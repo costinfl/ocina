@@ -17,7 +17,7 @@ test("Sălciile over time: in order, joined to the census where they meet, and t
   assert.equal(owners.length, 11); assert.equal(owners[0].from, null); assert.deepEqual(owners[0].unsure, ["from", "to"]);
   assert.equal(owners[3].holder, "o:pers-costache-caragea-beizadea");
   assert.deepEqual(owners.filter((c) => c.differs).map((c) => c.asPrinted), ["Elena Bărcănescu"]);
-  assert.equal([...data.estates.values()].filter((e) => e.owners).length, 17);
+  assert.equal([...data.estates.values()].filter((e) => e.owners).length, 57);
   assert.deepEqual(owners.filter((c) => c.between).map((c) => [c.asPrinted, c.from, c.to]), [["Scarlat Bărcănescu", "1864", "1897"]]);
 });
 test("one row with two villages is one estate at both; the one without a point has none", () => {
