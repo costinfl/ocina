@@ -117,6 +117,8 @@ changes and is never reused. The joins are written one by one in `builders/table
 - Not joined: a surname that differs by a letter (unless the owner approves it, as *Modreanu* for *Codreanu*); a name without an office, unless the owner approves that row (`Mihai Filipescu:?`), and then doubtful.
   `@arges` after a form: only in that county.
 - Two that turn out to be one keep one id; the other stands in `was`, and links to it still work.
+- A join that turns out to be wrong is taken back; its id is not used again and leads nowhere (`o:pers-elenca-barcaneasca`: Elena of Sălciile was *Elenca Caragea* in 1831).
+- Family trees without sources, such as on Geni.com, are no reason to join; a note can cite one as doubtful.
 - One row can have a page too, if a source tells who it is; so people of one name are told apart (Alexandru Scarlat Ghica, *vornic*, and Alecu Ghica, *vornic* and *spătar*).
 - A father and a son with the same name and office cannot be told apart by this rule.
 
