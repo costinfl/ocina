@@ -69,4 +69,8 @@ The mountain districts Telejen and Vărbilău, read in the same way, end the cou
 estates and the state, p. 254), *Olteni* with *Ștubeiu* and *Valea Stâlpului* (the state and a private owner, p. 301–302), *Târlești* (p. 572) and *Vâlcănești* (p. 630; D-l Dimitrie Păcurețeanu has only the mineral waters). *Gura Vitioarei* (the
 state, before of Mislea, p. 230) and *Slănic* (p. 523) have no row of 1831. *Misleanca* (the state's Găgeni-Mislea, p. 210, 280) may be the estate of 1831 at Plopeni, but the book does not place it.
 
+**Owners of the dictionary who are holders of 1831** (approved by the owner on 2026-12-30). Joined where the estate and the name agree; as doubtful where the office, the spelling or the time leaves room for another person.
+Not joined: *Scarlat Bărcănescu* at Sălciile (the son of the owner, says Soare, p. 95), the hatman *M. Filipescu* at Nedelea (1793), the logofăt *Mihail Filipescu* at Bobolia (1834), prince *G. Bibescu* at Ciorani and
+*G. Gr. Cantacuzino* (perhaps sons of holders of 1831), *Prințul Știrbei* at Șotrile, and all who have only a surname.
+
 None of the others has been checked yet for access or licence. Moldavia, Transylvania, Bukovina, Bessarabia and Dobrogea need sources of their own.

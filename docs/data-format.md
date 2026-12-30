@@ -54,7 +54,8 @@ secularisation of 1863, the expropriations of 1864, 1921 and 1945, 1949).
 - `between`: true if the source only says that it was at some time between the two years. The same year twice: the source is of that year, and does not say since when.
 - `unsure: ["estate"]`: it is not sure that the source means this estate, as where it names an owner for a commune of two villages.
 - `how`: `marriage`, `inheritance`, `purchase`, `agreement`: how it came to this holder, only if the source says so. `part`: a lot of the estate, as printed.
-- `holder`: the same person in `holders/people.json`, with `unsure: ["holder"]` if doubtful. `note`: our words. Living people are not named, so heirs stay "the heirs of".
+- `holder`: the same person in `holders/people.json`, or the same house in `holders/churches.json`, with `unsure: ["holder"]` if doubtful. `note`: our words. Living people are not named, so heirs stay "the heirs of".
+- Owners whom the source names together have one claim, unless one of them is joined; then each has his own, and `note` says how they are printed.
 - It is not the census, and does not change it. Where it gives another holder for 1831, the page says so.
 
 ## Holders

@@ -2,7 +2,8 @@
 
 `from`, `to`: a year; `1758?` if the source puts a question mark; `?` alone: it does not know; empty: the source gives no beginning or no end. `how` it came to this holder: only what the source says.
 `between`: yes, if the source only says that it was at some time between the two years. The same year twice: the source is of that year, and does not say since when.
-`holder`: the same person in holders/people.json; `unsure`: `yes`, if that is doubtful; `estate`, if it is not sure that the source means this estate. `note`: in our words. Heirs are not named: they can be living people."""
+`holder`: the same person or church in holders/; `unsure`: `yes`, if that is doubtful; `estate`, if it is not sure that the source means this estate. `note`: in our words. Heirs are not named: they can be living people.
+Owners who are printed together and are joined to a holder have a row each."""
 import csv, re
 from catagrafie_1831 import SOURCES as CENSUS
 from common import ROOT, write
@@ -21,10 +22,10 @@ def claim(r):
             **{k: r[k].strip("?") or None for k in ("from", "to")}, **({"between": True} if r["between"] else {}), **({"unsure": unsure} if unsure else {}), "src": [r["src"]], "page": int(r["page"])}
 
 
-def build(out, estates, people):
-    """estates, people: the ids that exist."""
+def build(out, estates, holders):
+    """estates, holders: the ids that exist."""
     claims = [claim(r) for r in csv.DictReader(TABLE.read_text(encoding="utf-8").splitlines())]
     for c in claims:
-        if c["estate"] not in estates or c.get("holder", next(iter(people))) not in people: raise SystemExit(f"owners: unknown id in {c}")
+        if c["estate"] not in estates or c.get("holder", next(iter(holders))) not in holders: raise SystemExit(f"owners: unknown id in {c}")
     write(out / "owners/holdings.json", {"format": 1, "sources": SOURCES}, claims=claims)
     return [{"path": "owners/holdings.json", "what": "owners"}]

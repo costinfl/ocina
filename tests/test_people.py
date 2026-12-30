@@ -39,7 +39,11 @@ class People(unittest.TestCase):
             [a], [b] = split(t)["holders"], split(other)["holders"]
             self.assertEqual(people.find(a), {**people.find(b), **({} if sure else {"unsure": ["holder"]})}, t); self.assertNotIn("unsure", people.find(b))
         self.assertEqual(people.find(split("cocoana Elenca Caragea")["holders"][0]), {"holder": "o:pers-elenca-caragea"})
-        for t in ["Văcărescu", "vornicul Văcărescu", "banul Ghica", "cocoana Ralița Bărcăneasca", "cocoana Elenca Bărcăneasca"]: self.assertEqual(who(t), [None], t)
+        for t in ["Văcărescu", "vornicul Văcărescu", "banul Ghica", "cocoana Elenca Bărcăneasca", "maior Grigore Caribolu", "medelnicerul Costache Lipănescu"]: self.assertEqual(who(t), [None], t)
+
+    def test_a_surname_that_stands_once_for_several(self):
+        self.assertEqual(who("Grigore, Costache și Alecu Lipăneștii"), [None, "o:pers-costache-lipanescu", None])
+        self.assertEqual({who(t)[0] for t in ("cocoana Cleopatra", "prințeasa Cleopatra", "prințipesa Cleopatra")}, {"o:pers-cleopatra-principesa"})
 
     def test_the_filipescus_are_told_apart(self):
         ids = {t: who(t + " Filipescu") for t in ("vornicul Grigorie", "aga Grigorie", "logofătul Alexandru", "căminarul Alexandru", "hatman Mihăiță", "hatman Nicolae", "vornic Iordache", "căminarul Iancu")}
