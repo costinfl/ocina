@@ -51,6 +51,8 @@ secularisation of 1863, the expropriations of 1864, 1921 and 1945, 1949).
     { "claim": "held", "estate": "o:1831-plasa-jilava-ialomita-1", "asPrinted": "Vornicul Moruzi", "how": "marriage", "note": "…", "from": "1780", "to": "1797", "unsure": ["from", "to"], "src": ["soare1942"], "page": 24 }
 
 - `from`, `to`: years. `unsure` names those that have a question mark in the source; `null` and unsure: the source does not know; `null` alone: it gives no end.
+- `between`: true if the source only says that it was at some time between the two years. The same year twice: the source is of that year, and does not say since when.
+- `unsure: ["estate"]`: it is not sure that the source means this estate, as where it names an owner for a commune of two villages.
 - `how`: `marriage`, `inheritance`, `purchase`, `agreement`: how it came to this holder, only if the source says so. `part`: a lot of the estate, as printed.
 - `holder`: the same person in `holders/people.json`, with `unsure: ["holder"]` if doubtful. `note`: our words. Living people are not named, so heirs stay "the heirs of".
 - It is not the census, and does not change it. Where it gives another holder for 1831, the page says so.
