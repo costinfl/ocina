@@ -21,7 +21,7 @@ class Owners(unittest.TestCase):
             with self.assertRaises(SystemExit, msg=bad): owners.claim(ROW | bad)
 
     def test_the_source_is_in_the_notice(self):
-        self.assertIn("*Satul Sălciile. Studiu monografic*, 1942", notice := (ROOT / "NOTICE.md").read_text(encoding="utf-8")); self.assertIn("*Dicționar geografic al județului Prahova*, 1897", notice)
+        self.assertIn("*Satul Sălciile. Studiu monografic*, 1942", notice := (ROOT / "NOTICE.md").read_text(encoding="utf-8")); self.assertIn("*Dicționar geografic al județului Prahova*, 1897", notice); self.assertIn("*Dicționar geografic al județului Ilfov*, 1892", notice)
         for r in csv.DictReader(owners.TABLE.read_text(encoding="utf-8").splitlines()): owners.claim(r)
 
 

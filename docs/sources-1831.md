@@ -69,6 +69,16 @@ The mountain districts Telejen and Vărbilău, read in the same way, end the cou
 estates and the state, p. 254), *Olteni* with *Ștubeiu* and *Valea Stâlpului* (the state and a private owner, p. 301–302), *Târlești* (p. 572) and *Vâlcănești* (p. 630; D-l Dimitrie Păcurețeanu has only the mineral waters). *Gura Vitioarei* (the
 state, before of Mislea, p. 230) and *Slănic* (p. 523) have no row of 1831. *Misleanca* (the state's Găgeni-Mislea, p. 210, 280) may be the estate of 1831 at Plopeni, but the book does not place it.
 
+**The dictionary of Ilfov.** C. Alessandrescu, *Dicționar geografic al județului Ilfov*, 1892, is on archive.org (`dictionar-geografic-al-judetului-ilfov`), marked public domain there. It has an article for each village,
+which mostly says who owns the land at the time of the book, so these claims have the year 1892 twice. Some articles also name an older owner, with the year when the village was founded, as its people tell it; where the
+book says "about", the note says it. In names only é, ó and the mute ĭ of the time are written as today. The hectares that it gives for the owner and for the peasants are not in the table.
+Where one village of 1892 is on several estates of 1831, its owner is written at each, with `estate` unsure. Where several villages stand against several estates, nothing is written unless a name decides, as "Cantacuzino" does at Crețulești.
+Plasa Snagov was read and compared with the pages on 2026-12-30, by Claude and not by a person. Left out, because the village has more than one estate and more than one owner: *Giulești* (Elena Isvoranu, p. 195; Al. Costescu, p. 196),
+*Cosoba* (I. Niculescu and C. Grădișteanu, p. 140), *Sterianu de Mijloc* and *de Jos* (C. Presan and I. Goruneanu, p. 351). Left out, because no estate of 1831 is known to be theirs: *Brezoia* (the Metropolis until 1850, then Colonel Nicolae Bibescu,
+in 1892 G. D. Vernescu, p. 42), *Drugăneasca* (G. D. Vernescu, p. 173), *Poenari-Vulpești* (G. Bedros, p. 312), *Crevedia de Jos* (N. Stefănescu, p. 151), *Luceanca* (Faca, then Păltineanu, then A. Vanicu, p. 249–251), *Periș* and the other
+villages of the Crown Domain around Cocioc, *Cacaleți* (N. Ionide, p. 101), *Săftica* (C. D. Gealep, p. 336), *Sărindăreanca* (N. L. Gherasi, p. 337), *Ciolpani* (I. Popescu, p. 122), *Călugăru*, *Hanu de Pământ* and *Pajerea* in Tărtășești
+(p. 106, 209, 294), *Săbăreni* (the state) and *Gulia* and *Rudeni* (their people). Mogoșoaia, with Chitila and Odăile, had one owner, Movilă.
+
 **Owners of the dictionary who are holders of 1831** (approved by the owner on 2026-12-30). Joined where the estate and the name agree; as doubtful where the office, the spelling or the time leaves room for another person.
 Not joined: *Scarlat Bărcănescu* at Sălciile (the son of the owner, says Soare, p. 95), the hatman *M. Filipescu* at Nedelea (1793), the logofăt *Mihail Filipescu* at Bobolia (1834), prince *G. Bibescu* at Ciorani and
 *G. Gr. Cantacuzino* (perhaps sons of holders of 1831), *Prințul Știrbei* at Șotrile, and all who have only a surname.
