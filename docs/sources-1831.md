@@ -46,4 +46,10 @@ How the villages were read and matched: [Hotar's notes](https://github.com/costi
 | c. 1900 | *Marele dicționar geografic*, already used in Hotar, often names the owner of an estate |
 | 1921, 1945, 1949 | the lists of the expropriations |
 
-None of these has been checked yet for access or licence. Moldavia, Transylvania, Bukovina, Bessarabia and Dobrogea need sources of their own.
+**The dictionary, looked at on 2026-12-30.** Its county volumes came before it and say more about each commune. *Dicționar geografic al județului Prahova* (Paulina Brătescu, Moruzi
+and others, 1897) is on archive.org (`dictionar-geografic-al-judetului-prahova`), marked public domain there. The owner is mostly named in the sentence about the peasants who got land in 1864,
+and for land of the state or of the Eforia with the monastery that held it before. That sentence says who held the estate at some time from 1864 to 1897, not when: at Ciumați it names the
+Crown Domain, which is of 1884, and at Sălciile a Bărcănescu, whose family sold it in 1883 (Soare). Of the 142 communes read by a script, 98 have the sentence, and about 58 seem to name an owner in it.
+The scanned text has many errors, so every name has to be compared with the page.
+
+None of the others has been checked yet for access or licence. Moldavia, Transylvania, Bukovina, Bessarabia and Dobrogea need sources of their own.
