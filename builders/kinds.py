@@ -9,8 +9,8 @@ RULES = [{**r, "find": re.compile(r["pattern"])} for r in csv.DictReader(open(Pa
 PRINTED = {"boierească": "boyar", "mănăstirească": "church", "megieșească": "free"}     # estate_kind of the census
 KINDS = ["church", "boyar", "free", "state"]                                          # in this order in `of`
 NAMED = re.compile(r"(?:(?:(?:\.| :)(?= (?:Sf|Gorgota)\b))? *-?(?:S[fl]\b\.?|sf[a-z]+\b|l(?:oan|on|ie|ord\w+)\b|De un Lemn\b|de Arama\b|de Munte\b|lui Enache\b|[A-Z][\w-]*|(?:\. )?[Vv]oda\b|cel\b|spitalului\b|schitului\b|noua\b|a(?= S[f])))*")     # the name after a church: Sf. Gheorghe Nou, Mihai Vodă
-SPLIT = re.compile(r"[,;:]|\.(?='? )|\b(?:si|cu|iar)\b|(?<= )i(?= (?!mosi|[^\w\0]|\0{1,5}(?!\0)))")
-SHORT = re.compile(r"\b(?:Sf|sf|rap|Gh|Gr|Grig|Cost|Alex|sud|Al|d|C|D|G|I|N)$")          # a point after these ends no holder
+SPLIT = re.compile(r"[,;:]|\.(?='? )|\b(?:si|cu|iar)\b|(?<= )s(?= )|(?<= )i(?= (?!mosi|[^\w\0]|\0{1,5}(?!\0)))")
+SHORT = re.compile(r"\b(?:Sf|sf|rap|post|Gh|Gr|Grig|Cost|Alex|sud|Al|d|C|D|G|I|N|P)$")          # a point after these ends no holder
 LAND = re.compile(r"\bmosi(?:a|ile)\b(?:[^,;:.]|\.(?! mosi))*?(?=\bstapan|\bimpart|\bmosten|(?<!-)\bal?e?\b)")      # "moșiile A și B stăpânite de": names of land, not of holders
 fold = lambda text: "".join(unicodedata.normalize("NFD", c)[0] for c in text)         # letter by letter, so that places in the text stay
 

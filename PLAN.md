@@ -30,7 +30,7 @@
 
 ### 2. Holders
 - [x] Split `owner_as_printed` into holders, with rank and relation (`builders/holders.py`)
-- [ ] The holders marked `unsure`, looked at one by one
+- [x] The holders marked `unsure`, looked at one by one (`builders/tables/splits.csv`): 80 rows; 19 keep a doubt that the source does not settle
 - [x] Join the same monastery, church or bishopric (`builders/tables/churches.csv`); the doubtful ones are marked
 - [x] Join the same person across villages, where given name, surname and office agree (`builders/tables/people.csv`)
 - [x] The doubtful people, marked as such (docs/data-format.md, "People")

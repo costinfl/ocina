@@ -3,7 +3,7 @@
 One row of the census is one estate, with up to six claims: where it lies, who held it (as printed), how many people were counted, the
 kind of holder that the census prints, and what we read from the holder's words: the kind (kinds.py) and each holder (holders.py)."""
 import csv, sys
-import churches, holders, kinds, people
+import churches, kinds, people, splits
 from common import ROOT, write
 sys.path.insert(0, str(ROOT / "tools"))
 from check import problems, split
@@ -44,7 +44,7 @@ def claims_of(r, estate, hotar):
     counted = {c: int(r[c]) for c in ("families", "labourers") if r[c]}
     if counted: yield claim("counted", counted)
     if r["estate_kind"]: yield claim("kind", kinds.printed(r["estate_kind"]) | {"asPrinted": r["estate_kind"]})
-    if r["owner_as_printed"]: yield claim("kind", kinds.read(r["owner_as_printed"]) | doubt, "ocina-rules"); yield claim("holders", joined(holders.split(r["owner_as_printed"], [r["estate"], *split(r["villages"])]), r["district"]) | doubt, "ocina-rules")
+    if r["owner_as_printed"]: yield claim("kind", kinds.read(r["owner_as_printed"]) | doubt, "ocina-rules"); yield claim("holders", joined(splits.read(r), r["district"]) | doubt, "ocina-rules")
 
 
 def joined(split, district):
