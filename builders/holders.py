@@ -10,21 +10,21 @@ OFFICES = [(r["office"], re.compile(rf"(?:{r['pattern']})")) for r in csv.DictRe
 NUMBERS = {w: n for n, w in enumerate("un doi trei patru cinci sase sapte opt noua zece unsprezece doisprezece treisprezece paisprezece cincisprezece saisprezece saptesprezece".split(), 1)} | {"unu": 1, "doua": 2, "douazeci": 20}
 # words before a holder that are not part of him: "parte stăpânită de", "însă", "și iarăși de-a valma"
 LEAD = re.compile(r"(?:i\b(?= )|[\s\d()!?*'\"<>/\\|=-]+(?=\D)|(?:se |sa |si )?(?:stapanit[ae]?|stapan(?:este|esc)|stapanind|impartit[ae]|mostenit[ae])\b|de-a[ -]valma\b|devalma\b|(?:Pe |o |alta |cealalta )?part(?:e|ea|i|ile)\b(?! megies)|"
-                  r"(?:si|de|din|cu|pe|la|iar|insa|anume|adica|precum|tot|toti|iarasi|impreuna|osebit|numai|moduri?)\b(?!-)|mosi[ea]\b(?= (?:se )?stapan| de | pe |$)|mosia (?:lui\b|(?=d-lui|biv\b|vel\b|[a-z]+(?:ului|esei|esii)\b))|cumparatoare de\b|clacasi sezatori\b|trupul de mosie al\b|acum au vandut-o\b|ai?\b(?= (?:lui |rap\b|[A-Za-z]+(?:ului|sei|rului)\b)))\s*")
+                  r"(?:si|de|din|cu|pe|la|iar|insa|anume|adica|precum|tot|toti|iarasi|impreuna|osebit|numai|moduri?)\b(?!-)|mosi[ea]\b(?= (?:se )?stapan| de | pe |$)|mosia (?:lui\b|(?=d-lui|biv\b|vel\b|[a-z]+(?:ului|esei|esii)\b))|cumparatoare de\b|clacasi sezatori\b|trupul de mosie al\b|acum au vandut-o\b|ai?\b(?= (?:lui |rap\b|casii |(?:biv |vel |vtori |treti )*[A-Za-z]+(?:ului|sei|rului)\b)))\s*")
 HOUSE = re.compile(r"cas(?:a|ei|ii)\b(?: lui\b)?\s*")
 LATE = re.compile(r"rap(?:osat\w*|\.|\b)\s*")
 TITLE = re.compile(r"(?:popa|preotul?|proto?pop(?:ul|ului)?|diacon(?:ul?|ului)?|parintele|egumenul|eclisiarhul?|do[hf]tor(?:ul|u|ului|oaia)?|dascalul?|gramaticul?|cocoana|jupaneasa|vaduva|chir|cinstitul|negutatorul|dragoman(?:ul?|ului)?|condicarul?|starostea|d-lui|d-ei|d-na|d-lor|dumisale|excelenta sa|mos|unchiasu?|holteiul|mazal[ui]?)\b\.?\s*")
 CLERGY = ("pop", "preot", "protopop", "potrapop", "diacon", "parintele", "egumen", "eclisiarh")
 KIN = [("son", r"sin|san|fiul|feciorul?|feciori ai"), ("daughter", r"fata|fiica"), ("son-in-law", r"zet|ginere\w*"), ("grandson", r"vnuc"), ("nephew", r"nepot\w*|nepoata"), ("brother", r"brat|frate-sau|frati-sau|fratele"), ("sister", r"sora|soru-sa"),
        ("wife", r"sotia|sotie"), ("in-law", r"cumnat\w*"), ("cousin", r"varul"), ("heirs", r"clironomii|mostenitorii")]
-KIN_AT = re.compile(r"\b(?:" + "|".join(f"(?P<k{i}>{p})" for i, (_, p) in enumerate(KIN)) + r")\b(?:-sau|-sa)?\s*(?P<ego>ego|lor|sau|sa)?\s*(?:a?l? ?lui\b)?\s*")
+KIN_AT = re.compile(r"\b(?:" + "|".join(f"(?P<k{i}>{p})" for i, (_, p) in enumerate(KIN)) + r")\b(?:-sau|-sa)?\s*(?P<ego>ego|lor|sau|sa|d-sale|dumisale)?\s*(?:a?l? ?lui\b)?\s*")
 WIFE = re.compile(r"(?:eas[aei]|es(?:ei|ii)|oai?a)$")
 WITH = re.compile(r"(?:cu |si |ai )*(?:(?:alti[iu]?|ceilalti|cativa|cei|mai|multi|toti|\d+)\b ?)*(?:cetasi|cetatii|partas|frati|devalmas|tovaras|ai (?:sai|lui|lor|ei|dumisale|d-sale)|fii\b|fiii|nepotii|copiii|l[oa]cuitor|locuri infundate|oameni|surugii|(?:brat|sin) ego$|fratii?-sau$|soru-sa$|megiesi ai|$)")
 NAME = r"[A-Z][\w'-]*"
 ELLIPSIS = re.compile(rf"({NAME}(?: (?:(?:de|din|lui) )?{NAME})*),? (?:stapanit[ae] )?(?:de-a valma )?(?:de|al?e?)\s+(?=[a-z])")     # "iar Vlădița de popa Radu"
 SOLD = re.compile(r"s-au stapanit de (?=.* acum au vandut-o )")                          # who held it until he sold it: not a holder of 1831
 NEXT = re.compile(rf"{NAME} (?:{NAME}(?:escu|eanu|anu)l?) (?={NAME} {NAME}$)")              # Tănase Râioșanu | Dincă Cioflan: a line of the book ends here, without a mark
-PLURAL = re.compile(r"(?:esti|estii|enii?|anii?|eii|asti|astii|iii?|ovii|oii|iceni)$")
+PLURAL = re.compile(r"(?:esti|estile|encele|estii|enii?|anii?|eii|asti|astii|iii?|ovii|oii|iceni)$")
 PLACE = re.compile(r"\s*\b(?:ot|din(?: (?:sud|satul|orasul))?|de la(?: sud)?|sud)\b\.? .*$")
 
 
@@ -36,7 +36,7 @@ def shares(words):
 
 def office(words):
     """biv vel clucer za arie → { name, grade, former }. A wife has her husband's."""
-    plain = fold(words).lower(); core = re.sub(r"^(?:(?:biv|vel|treti|vtori|stab)\b\.? ?)+", "", plain)
+    plain = re.sub(r" ?\(\?\)", "", fold(words).lower()); core = re.sub(r"^(?:(?:biv|vel|treti|vtori|stab)\b\.? ?)+", "", plain)
     out = {"name": next((o for o, p in OFFICES if p.match(core)), None)}
     if g := re.search(r"\b(vel|vtori|treti)\b", plain): out["grade"] = g[1]
     if re.match(r"(?:\w+ )?biv\b", plain): out["former"] = True
@@ -50,7 +50,7 @@ def person(text, plain, found, start, end):
     if m := HOUSE.match(plain, at, end): out["type"] = "house"; at = m.end()
     if m := LATE.match(plain, at, end): out["late"] = True; at = m.end()
     kin = next((m for m in KIN_AT.finditer(plain, at, end)), None)
-    of = re.compile(r"\s(ai?|al)\s+(?=(?:(?:lui|biv|vel|treti|vtori|rap\.|raposatului) )*(?:[a-z]+(?:ului|lui|sei)\b|lui [A-Z]))").search(plain, at, end)      # Tița a postelnicului Ion
+    of = re.compile(r"\s(ai?|al)\s+(?=(?:(?:lui|biv|vel|treti|vtori|rap\.|raposatului) )*(?:[a-z]+(?:ului|lui|sei)\b|lui [A-Z])|rap\. )").search(plain, at, end)      # Tița a postelnicului Ion, Manda a răp. aga Rasti
     if of and (not kin or of.start() < kin.start()): kin = None; out["kin"] = [{"as": "of", "of": text[of.end():end].strip()}]; main = (at, of.start())
     elif kin:
         what = next(KIN[int(k[1:])][0] for k, v in kin.groupdict().items() if k != "ego" and v); rest = text[kin.end():end].strip()
@@ -61,6 +61,10 @@ def person(text, plain, found, start, end):
     else: main = (at, end)
     name = plain[main[0]:main[1]]; keep = [True] * len(name)
     offices = [f for f in found if main[0] <= f[0] < main[1] and f[2] in ("rank", "arms", "title", "princely")]
+    for a, b in zip(offices[:-1], offices[1:]):                             # biv vel (?) vistier, biv vel căpitan: one office
+        if (gap := re.match(r"(?: \(\?\))? ?$", plain[a[1]:b[0]])) and re.fullmatch(r"(?:biv|vel|vtori|treti| )+", plain[a[0]:a[1]].lower()) and "name" in office(plain[b[0]:b[1]]):
+            offices[offices.index(a):offices.index(b) + 1] = [(a[0], *b[1:])]
+            if "?" in gap[0]: out.setdefault("unsure", []).append("office")  # the editors ask whether it is read right
     for i, f in enumerate(offices):
         stop = f[1]
         if m := re.match(r" (?:za|da|de) (?:arie|\w+)", plain[stop:main[1]]): stop += m.end()
@@ -119,9 +123,9 @@ def pieces(text, plain, found, rest):
     return out
 
 
-def split(text, names=()):
+def split(text, names=(), hand=None):
     """The fields of the claim `holders`: holders, and rest, the words that were not placed. `before`: who had sold it by then.
-    `names`: of the estates and villages of the row, to tell land from people."""
+    `names`: of the estates and villages of the row, to tell land from people. `hand`: [start, end, land] of each piece, where a person cut the cell (splits.py)."""
     names = [*names, *(n.replace(a, b) for n in names for a, b in (("de Jos", "de Sus"), ("de Sus", "de Jos")))]
     names = sorted({fold(n).strip() for name in names for n in re.split(r" și |, ", name) if len(n) > 3}, key=len, reverse=True)
     plain, (found, rest) = fold(text), find(text)
@@ -129,19 +133,29 @@ def split(text, names=()):
     lands = [(end, [text[start:end][m.start():m.end()] for m in re.finditer(rf"{NAME}(?: (?:(?:de|din|lui) )?{NAME})*", plain[start:end])]) for end, _, start in lands]
     out, left, sold, land, landing, carry, skip = [], [], [], [], False, None, 0
     free_list, since = False, 0                                                # names after "trei moși:" are its members; `since`: the holders after the last one of another kind
-    for mark, start, end in pieces(text, plain, found, rest):
+    cut = pieces(text, plain, found, rest)
+    if hand is not None:
+        lands, cut, at = [], [], 0
+        for a, b, own in [*hand, (len(text), len(text), None)]:
+            gap = text[at:a]; marks = re.findall(r"[;,:.]|\b(?:si|cu|iar)\b", plain[at:a])
+            for n in {x for h in hand for x in h[2] or []}: gap = gap.replace(n, "")
+            if re.search(r"[A-Z]\w\w", fold(gap)): left.append(text[at:a].strip(" .,;"))       # words that are about no holder
+            if own is not None or a < b: cut.append([marks[-1] if marks else "|" if at else "", a, b])
+            at = b
+    for n, (mark, start, end) in enumerate(cut):
         for e, own in lands:                                                   # the land comes first, its holders after it
             if start < e <= end: land, start, landing = own, e, False
         if carry is not None: start, carry = carry, None
         start = max(start, skip)
         while start < end and (m := LEAD.match(plain, start, end)) and m.end() > start: start = m.end()
+        if hand is not None: land = hand[n][2]
         if m := SOLD.match(plain[start:]): sold.append(person(text, plain, found, start + m.end(), start + len(plain[start:end].rstrip()))); continue
         people = mark == "si" and out and out[-1]["type"] == "free" and "name" in out[-1] and re.search(r"\bmosn\w+ \S+$", fold(out[-1]["text"]))      # moșnenilor Colțești și Cărăimănești, stăpânită de …
-        if not people and (at := land_at(plain, names, start)):
+        if not people and hand is None and (at := land_at(plain, names, start)):
             land, start, landing = (land if landing else []) + [text[a:b] for a, b in at[0]], at[1], False
             if start >= end: skip = start; continue
             while start < end and (m := LEAD.match(plain, start, end)) and m.end() > start: start = m.end()
-        elif (m := ELLIPSIS.match(plain, start, end)) and (mark in ("iar", ";") or mark in (".", ",", "si") and lands) and not re.match(r"\s*al?e? ", plain[m.end(1):m.end()] if not lands else ""):
+        elif hand is None and (m := ELLIPSIS.match(plain, start, end)) and (mark in ("iar", ";") or mark in (".", ",", "si") and lands) and not re.match(r"\s*al?e? ", plain[m.end(1):m.end()] if not lands else ""):
             land = (land if landing else []) + [text[m.start(1):m.end(1)]]; start, landing = m.end(), False
             while (m := LEAD.match(plain, start, end)) and m.end() > start: start = m.end()
         while start < end and plain[end - 1] in " .,;:'\"-|": end -= 1
@@ -231,18 +245,19 @@ def split(text, names=()):
             out[-1].pop("member", 0); out[-1].setdefault("said", []).append(h["text"]); continue
         if h["type"] == "church" and re.match(r"metoh", words) and out and out[-1]["type"] == "church" and mark in (",", ".") and "under" not in out[-1]:      # schitul Seaca, metohul m-rii Cozia
             out[-1]["under"] = re.sub(r"^\S+\s+(?:al )?", "", h["text"]); out[-1].setdefault("said", []).append(h["text"]); continue
-        if out and out[-1]["type"] == "church" and h["type"] == "person" and set(h) <= {"text", "type", "name", "land"} and " " not in h["name"]: h["unsure"] = ["type"]      # m-rea Pasărea și Plumbuita
+        if out and out[-1]["type"] == "church" and h["type"] == "person" and set(h) <= {"text", "type", "name", "land"} and " " not in h["name"] and not re.search(r"estii$", fold(h["name"])): h["unsure"] = ["type"]      # m-rea Pasărea și Plumbuita
         if h["type"] == "person" and set(h) <= {"text", "type", "name", "land"}:
             name = fold(h["name"])
             if re.match(r"[A-Z]\w+(?:estii?|enii)$", name): h["type"] = "family"                                # Dolățeștii
             elif re.match(r"(?:catun|sat|mosi)", name) or land and not re.search(r" (?!de )", name.replace(" de ", "\0")): h["unsure"] = ["type"]      # a name of land, or of a person?
         out.append(h)
-    if land and not any(h.get("land") == land for h in out): left += land      # land whose holder was not found
-    if re.search(r"\bpart(?:ile|ea) de mosie [A-Z]", plain):                     # names of land and of people cannot be told apart here
+    if land and hand is None and not any(h.get("land") == land for h in out): left += land      # land whose holder was not found
+    if hand is None and re.search(r"\bpart(?:ile|ea) de mosie [A-Z]", plain):                     # names of land and of people cannot be told apart here
         for h in out:
             if h["type"] == "person": h["unsure"] = [*h.get("unsure", []), "land"]
     if carry is not None: left.append(text[carry:].strip(" .,;"))
-    # one surname for several: "Costache și Alecu Plopeștii" is read; "Ion și Radu Plopeanu" is only asked
+    # one surname for several: "Costache și Alecu Plopeștii" is read; "Ion și Radu Plopeanu" is only asked. Not of a priest, of "Ion logofăt", or of one with a surname
+    whole = lambda o: re.match(r"(?:popa|preot\w*) ", fold(o["text"]).lower()) or re.search(r"(?:escu|eanu)l?$", fold(o["name"])) or o.get("office") and re.match(re.escape(o["name"]) + " ", o["text"])
     for i, h in enumerate(out[1:], 1):
         full = h.get("name", "").split()
         if h["type"] != "person" or len(full) < 2 or h.get("member"): continue
@@ -252,6 +267,8 @@ def split(text, names=()):
             else: break
         if not run: continue
         if PLURAL.search(fold(full[-1])):
-            for o in [h, *run]: o["family"] = full[-1]
-        elif re.search(re.escape(run[0]["text"]) + r"\s+(?:și|si|i)\s+" + re.escape(h["text"]), text): run[0].setdefault("unsure", []).append("surname")
+            for o in [h, *run]:
+                o["family"] = full[-1]
+                if o.get("unsure") == ["type"]: del o["unsure"]              # he shares a surname, so he is a person
+        elif re.search(re.escape(run[0]["text"]) + r"\s+(?:și|si|i)\s+" + re.escape(h["text"]), text) and not whole(run[0]): run[0].setdefault("unsure", []).append("surname")
     return {"holders": out, **({"before": sold} if sold else {}), **({"rest": left} if left else {})}

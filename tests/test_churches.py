@@ -3,7 +3,7 @@ import csv, sys, unittest
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT / "builders")]
-import churches
+import churches, splits
 from holders import split
 
 def who(text, county="ilfov"): return [churches.find(h, "h:plasa-x-" + county) for h in split(text)["holders"]]
@@ -39,7 +39,7 @@ class Churches(unittest.TestCase):
     def test_every_row_is_used_and_most_churches_are_joined(self):
         found, all_ = [], 0
         for r in csv.DictReader((ROOT / "data/1831/holdings.csv").read_text(encoding="utf-8").splitlines()):
-            for h in split(r["owner_as_printed"])["holders"]:
+            for h in splits.read(r)["holders"]:
                 if h["type"] == "church": all_ += 1; found.append(churches.find(h, r["district"]).get("holder"))
         self.assertEqual({r["id"] for r in churches.ROWS if r["id"]}, set(filter(None, found)))
         self.assertLess(found.count(None), all_ * 0.02)

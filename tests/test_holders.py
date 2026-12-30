@@ -3,7 +3,7 @@ import csv, re, sys, unittest
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT / "builders")]
-import kinds
+import kinds, splits
 from holders import OFFICES, split
 
 def short(text, *keys): return [tuple(h.get(k) for k in keys) for h in split(text)["holders"]]
@@ -66,6 +66,30 @@ class Split(unittest.TestCase):
         s = split("s-au stăpânit de stolnic Radu Plopeanu și acum au vândut-o hatman Stan Lungu")
         self.assertEqual(([h["name"] for h in s["holders"]], [h["name"] for h in s["before"]]), (["Stan Lungu"], ["Radu Plopeanu"]))
 
+    def test_two_words_for_one_office(self):
+        a = split("biv vel (?) vistier Radu Plopeanu")["holders"][0]
+        self.assertEqual((a["name"], a["office"], a["unsure"]), ("Radu Plopeanu", [{"name": "vistier", "grade": "vel", "former": True}], ["office"]))
+        self.assertNotIn("unsure", split("biv vel căpitan za dorobanți Radu Plopeanu")["holders"][0])
+
+    def test_whose_wife(self):
+        a, b = split("Manda a răp. aga Plopeanu, a casii postelnicului Ion")["holders"]
+        self.assertEqual((a["name"], a["kin"], "late" in a), ("Manda", [{"as": "of", "of": "răp. aga Plopeanu"}], False)); self.assertEqual((b["type"], b["name"]), ("house", "Ion"))
+
+    def test_who_has_a_whole_name(self):
+        for text in ("popa Radu și Stan Plopeanu", "Radu logofăt și Stan Plopeanu", "sluger Lungescu și Stan Plopeanu", "Marica și Bălașa Plopencele", "P. Plopeanu"):
+            self.assertFalse([h for h in split(text)["holders"] if "unsure" in h], text)
+
+    def test_by_hand(self):
+        cell = "pe părțile de moșie Plopi și Sălcii: Radu Lungu cu alți moșneni; are și m-rea Cozia și Tismana"; row = {"id": "c1831:x", "owner_as_printed": cell, "estate": "", "villages": ""}
+        self.assertIn("unsure", split(cell)["holders"][0])
+        splits.ROWS["c1831:x"] = {"reading": "[Plopi; Sălcii] Radu Lungu | alți moșneni | [] m-rea Cozia | Tismana", "fields": "Tismana > type=church; name=m-rea Tismana; kind=church", "open": "", "why": "x"}
+        try:
+            got = splits.read(row)["holders"]
+            self.assertEqual([(h["type"], h.get("name"), h.get("land")) for h in got], [("person", "Radu Lungu", ["Plopi", "Sălcii"]), ("free", None, ["Plopi", "Sălcii"]), ("church", "m-rea Cozia", None), ("church", "m-rea Tismana", None)])
+            for k, v in {"reading": "Radu Scurtu", "fields": "Cozia > name=x", "open": "surname"}.items():       # the table and the cell must agree
+                splits.ROWS["c1831:x"] = {"reading": "", "fields": "", "open": "", k: v}; self.assertRaises(SystemExit, splits.read, row)
+        finally: del splits.ROWS["c1831:x"]
+
     def test_unsure_is_said(self):
         for text, what in [("Ion și Radu Plopeanu", "surname"), ("m-rea Pasărea și Plumbuita", "type"), ("polcovnic", "no name"), ("biv vel Radu Plopeanu", "office")]:
             self.assertIn(what, [u for h in split(text)["holders"] for u in h.get("unsure", [])], text)
@@ -74,27 +98,35 @@ class Split(unittest.TestCase):
 
 
 class Table(unittest.TestCase):
-    cells = [r["owner_as_printed"] for r in csv.DictReader((ROOT / "data/1831/holdings.csv").read_text(encoding="utf-8").splitlines()) if r["owner_as_printed"]]
+    rows = {r["id"]: r for r in csv.DictReader((ROOT / "data/1831/holdings.csv").read_text(encoding="utf-8").splitlines()) if r["owner_as_printed"]}
+    cells = [(r["owner_as_printed"], splits.read(r)) for r in rows.values()]
+
+    def test_every_doubt_was_looked_at(self):
+        """The rules are not sure of a row: then builders/tables/splits.csv says what a person found there."""
+        for id_, (_, s) in zip(self.rows, self.cells):
+            doubts = {u for h in s["holders"] for u in h.get("unsure", [])}
+            self.assertEqual(doubts, set(filter(None, splits.ROWS[id_]["open"].split("; "))) if id_ in splits.ROWS else set(), id_)
+        for id_, r in splits.ROWS.items(): self.assertIn(id_, self.rows); self.assertTrue(r["why"], id_)
 
     def test_nothing_is_added_and_no_name_is_dropped(self):
-        for text in self.cells:
-            s = split(text); left = text
+        for text, s in self.cells:
+            left = text
             for h in s["holders"] + s.get("before", []): self.assertIn(h["text"], text)
             for x in [x for h in s["holders"] + s.get("before", []) for x in (h["text"], *h.get("with", []), *h.get("said", []), *h.get("land", []))] + s.get("rest", []): left = left.replace(x, " ", 1)
             self.assertIsNone(re.search(r"[A-Z]\w\w", kinds.fold(left)), (text, left))
 
     def test_no_name_is_dropped_inside_a_holder(self):
         words = lambda x: {w for v in (x.values() if isinstance(x, dict) else x) for w in ([v] if isinstance(v, str) else words(v) if isinstance(v, (dict, list)) else [])}
-        for text in self.cells:
-            for h in split(text)["holders"]:
+        for text, s in self.cells:
+            for h in s["holders"]:
                 if h["type"] not in ("person", "house"): continue
                 said = " ".join(words({k: v for k, v in h.items() if k != "text"})); office = r"^(?:Biv|Vel|D-?\w*)$|^" + "|^".join(p.pattern for _, p in OFFICES)
                 lost = [w for w in re.findall(r"[^\W\d_][\w-]{2,}", h["text"]) if w[0].isupper() and w not in said and not re.match(office, kinds.fold(w), re.I)]
                 self.assertFalse(lost, (text, h))
 
     def test_the_holders_have_the_kinds_of_the_row(self):
-        for text in self.cells:
-            row = kinds.read(text); row = {*row.get("of", [row["kind"]])} - {"unclear"}; each = {h["kind"] for h in split(text)["holders"] if "kind" in h}
+        for text, s in self.cells:
+            row = kinds.read(text); row = {*row.get("of", [row["kind"]])} - {"unclear"}; each = {h["kind"] for h in s["holders"] if "kind" in h}
             self.assertTrue(each == row or "mixed" in each and each - {"mixed"} <= row, (text, row, each))
 
 

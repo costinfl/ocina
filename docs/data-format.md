@@ -83,6 +83,10 @@ Each one is a **mention** in one row. Only churches are joined, by `holder`; two
 
 `rest`: words that the rules did not place. Nothing with a capital letter is dropped in silence; a test checks it on the whole table.
 
+The rules had a doubt in 80 rows. Each was looked at, on the page too. Where the pattern was clear, the rules were corrected; the other rows are in `builders/tables/splits.csv`
+(the columns are explained in `builders/splits.py`), with the cut made by hand where the rules cut wrongly, the doubt that stays (`open`) and the reason (`why`). So an `unsure` other than
+`holder` now means that a person or Claude looked, and the source does not say. A test fails if the rules doubt a row that is not in this table.
+
 ### Monasteries and churches
 
 `holders/churches.json` has one entity for each: `{ "id": "o:inst-tismana", "type": "church", "names": [{ "name": "mănăstirea Tismana", "lang": "ro" }], "note"? }`. An id never

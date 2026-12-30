@@ -256,7 +256,7 @@ function translate() {
   $("map").setAttribute("aria-label", t("mapLabel"));
   if (!data) return;
   const link = (text, href) => el("a", { href, rel: "noopener" }, text), credits = Object.values(data.sources).flatMap((s, i) => [i ? "; " : "", s.url ? link(s.title, s.url) : s.title, " (", s.licence_url ? link(s.licence, s.licence_url) : s.licence, ")"]);
-  $("footer").replaceChildren(t("footer"), " ", ...credits, ". ", link(t("report"), "https://github.com/costinfl/ocina/issues/new"), " · ", link("GitHub", "https://github.com/costinfl/ocina"));
+  $("footer").replaceChildren(t("footer"), " ", ...credits, ". ", el("a", { href: "status.html" }, t("progress")), " · ", link(t("report"), "https://github.com/costinfl/ocina/issues/new"), " · ", link("GitHub", "https://github.com/costinfl/ocina"));
   drawLegend();
 }
 const drawAll = () => { drawLines(); drawPoints(); };

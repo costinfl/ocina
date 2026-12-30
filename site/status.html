@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ocina · Stadiul lucrării</title>
+<script src="theme.js"></script>
+<script src="lang.js"></script>
+<link rel="stylesheet" href="app.css">
+<style>
+body { display:block; height:auto; min-height:100dvh; background:var(--paper); }
+main { display:block; max-width:720px; margin:0 auto; border:0; overflow:visible; padding:16px 18px 40px; }
+main > * { margin-inline:0; }
+.top a { color:inherit; text-decoration:none; }
+h2 { margin:26px 0 8px; font-size:19px; } h3 { margin:12px 0 2px; font-size:14px; color:var(--muted); }
+.bar { margin:12px 0; } .bar small { color:var(--muted); }
+.said { display:flex; justify-content:space-between; gap:12px; } .big { font-size:19px; } .big small { font-size:14px; }
+progress { appearance:none; display:block; width:100%; height:8px; margin:4px 0 3px; border:0; border-radius:4px; overflow:hidden; background:var(--tab); } .big progress { height:14px; border-radius:7px; }
+progress::-webkit-progress-bar { background:var(--tab); } progress::-webkit-progress-value { background:var(--blue); } progress::-moz-progress-bar { background:var(--blue); }
+.next { margin-top:22px; padding:12px 14px; border:1px solid var(--line); border-inline-start:4px solid var(--blue); border-radius:8px; } .next h2 { margin:0; font-size:14px; color:var(--blue); } .next p { margin:2px 0; font-size:17px; } .next small { color:var(--muted); }
+ul { margin:0; padding-inline-start:20px; } dl > div { grid-template-columns:1fr auto; } dd { font-weight:650; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="top"><h1><a href="./">Ocina</a></h1><span class="tools"><button class="theme-toggle" type="button"></button><span id="lang-menu"></span></span></div>
+    <p data-t="title"></p>
+  </header>
+  <section id="overall"></section>
+  <p class="note" data-t="unequal"></p>
+  <section class="next"><h2 data-t="next"></h2><p id="next"></p><small data-t="proposed"></small></section>
+  <h2 data-t="left"></h2><section id="left"></section>
+  <h2 data-t="done"></h2><section id="done"></section>
+  <h2 data-t="numbers"></h2><section id="numbers"></section>
+  <footer><a href="./" data-t="back"></a></footer>
+</main>
+<script type="module" src="status.js"></script>
+</body>
+</html>
