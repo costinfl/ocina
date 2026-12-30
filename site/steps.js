@@ -29,7 +29,7 @@ export const PHASES = [
     { ro: "Catagrafiile din 1838, 1845 și 1854", en: "The censuses of 1838, 1845 and 1854" },
     { ro: "1863: secularizarea averilor mănăstirești", en: "1863: the secularisation of monastery land" },
     { ro: "1864: legea rurală", en: "1864: the rural law" },
-    { id: "dictionary", ro: "În jur de 1900: proprietarii numiți în dicționarele geografice ale județelor (început cu Prahova: au mai rămas Telejenul și Vărbilăul)", en: "About 1900: the owners named in the geographical dictionaries of the counties (begun with Prahova: only Telejen and Vărbilău are left)" },
+    { id: "dictionary", ro: "În jur de 1900: proprietarii numiți în dicționarele geografice ale județelor (Prahova este gata, urmează celelalte județe)", en: "About 1900: the owners named in the geographical dictionaries of the counties (Prahova is done, the other counties follow)" },
     { ro: "1921, 1945 și 1949: exproprierile", en: "1921, 1945 and 1949: the expropriations" },
     { ro: "Moldova", en: "Moldavia" },
     { ro: "Transilvania, Bucovina, Basarabia și Dobrogea", en: "Transylvania, Bukovina, Bessarabia and Dobrogea" }] },
