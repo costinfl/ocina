@@ -16,7 +16,7 @@ It is a companion of [Hotar](https://github.com/costinfl/hotar), which knows the
 - [docs/sources-1831.md](docs/sources-1831.md): the first source, the census of Wallachia of 1831
 - [NOTICE.md](NOTICE.md): licences, and what must not be published
 
-Status: phase 1. The site shows the census of 1831, 3,552 rows: **https://www.costinfl.dev/ocina/**. Each merge into `main` updates it.
+Status: **https://www.costinfl.dev/ocina/status.html**. The site shows the census of 1831, 3,552 rows: **https://www.costinfl.dev/ocina/**. Each merge into `main` updates it.
 A link can open a village (`#place=`) or a monastery (`#holder=o:inst-tismana`).
 
     python tools/check.py data/1831/holdings.csv          # is a table of the census sound?

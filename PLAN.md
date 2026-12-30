@@ -15,6 +15,8 @@
 
 ## Phases
 
+Phases 1 to 3 are shown on the status page, `site/status.html`; its steps are in `site/steps.js`, in the order of this list, and a test compares the two.
+
 ### 1. The census of 1831
 - [x] Read the tables and match the villages to Hotar
 - [x] Decide what may be published: the whole table ([NOTICE.md](NOTICE.md))
@@ -39,9 +41,17 @@
 - [x] Page of a holder, for the churches that are joined: its estates on the map, found by any spelling
 
 ### 3. Before and after 1831
-- [ ] 1863–1864, c. 1900, 1921, 1945–1949 ([docs/sources-1831.md](docs/sources-1831.md), last part)
 - [x] Holders of one village over time, from a local study: Sălciile (`data/owners/holdings.csv`); others when a source is found
-- [ ] Moldavia and the other lands
+- [ ] Before 1831: documents of sale and inheritance
+- [ ] The censuses of 1838, 1845 and 1854
+- [ ] 1863: the secularisation of monastery land
+- [ ] 1864: the rural law
+- [ ] c. 1900: the owners named in *Marele dicționar geografic*
+- [ ] 1921, 1945 and 1949: the expropriations
+- [ ] Moldavia
+- [ ] Transylvania, Bukovina, Bessarabia and Dobrogea
+
+The sources are in [docs/sources-1831.md](docs/sources-1831.md), last part.
 
 ### 4. Meridian
 - [ ] Agree what Meridian reads, as in Hotar's `docs/meridian.md`
