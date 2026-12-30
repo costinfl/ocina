@@ -58,5 +58,8 @@ to be theirs: Urlați (*Stăncesca*, of the monastery Colțea, p. 539; two small
 Plasa Podgoria, read in the same way: 14 of its 18 communes name an owner. Pleașa, Podenii Noi and Chiojdeanca (free peasants, but no row of 1831) give nothing for the table, and Măgurele is left out because its article
 speaks of free peasants in a commune of several villages, where the census has boyars. Not in the table, because no estate of 1831 is known to be theirs: *Cernătești* (the state, before of the monastery Glavacioc, p. 115),
 *Tisa* (the state, before of Slobozia, p. 587) and *Pantazi* (the Eforia, p. 308). "Moșnenii" (free peasants) is written as the owner where the article says that the people of the village are free peasants.
+Plăși Târgșor and Filipești, read in the same way. Left out: *Găgeni* (Nicolae Brâncoveanu, in an undated charter; the book itself is not sure which of two villages called Găgeni is meant, p. 209–210), *Târgșoru-Vechiu* under the
+Moruzi family (the book gives two accounts, p. 252 and p. 569–570), *Florești* (it speaks of the owner without a name; the Cantacuzino family built the church, p. 203), *Hăbudu-Scutașu* (the Eforia, p. 233; no row of 1831), and *Edera*,
+*Popești*, *Tăriceni* and *Dârmănești*, where no owner is named. Three estates that the state had sold carry their buyers: Pietra and Găvana (Dr. Turnescu, 1888) and Pisculești (Colonel Carcalețeanu).
 
 None of the others has been checked yet for access or licence. Moldavia, Transylvania, Bukovina, Bessarabia and Dobrogea need sources of their own.
