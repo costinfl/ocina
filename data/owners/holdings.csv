@@ -476,9 +476,9 @@ o:1831-plasa-mostistea-ilfov-8,,D-l N. G. Marinescu,1892,1892,,,,,ilfov1892,132,
 o:1831-plasa-mostistea-ilfov-9,Drăgoești de Sus,D-l Ar. Papazoglu,1892,1892,,,,,ilfov1892,170,
 o:1831-plasa-mostistea-ilfov-9,Drăgoești de Jos,D-l Hr. Costescu,1892,1892,,,,,ilfov1892,170,
 o:1831-plasa-mostistea-ilfov-9,Drăgoești-Snagov,Statul,1892,1892,,,,,ilfov1892,171,Another article on the page says that Drăgoești was of the monastery Snagov
-o:1831-plasa-mostistea-ilfov-10,,D-l V. Docsache,1892,1892,,,,,ilfov1892,193,The holder of 1831 has the same name
+o:1831-plasa-mostistea-ilfov-10,,D-l V. Docsache,1892,1892,,,,,ilfov1892,193,"The holder of 1831 has the same surname, written Dosache"
 o:1831-plasa-mostistea-ilfov-11,,D-l V. Docsache,1892,1892,,,,estate,ilfov1892,193,"The village Gagu has two parts, de Sus and de Jos, and the article names one owner"
-o:1831-plasa-mostistea-ilfov-11,Merișeasca,Petrache Merișescu,1832,1832,,,,estate,ilfov1892,261,"About this year, when he founded the village, as the old people told it; the article calls him the former owner. The village Merișeasca by Gagu; that it is on this estate is our reading of the name of the owner"
+o:1831-plasa-mostistea-ilfov-11,Merișeasca,Petrache Merișescu,1832,1832,,,o:pers-tache-merisescu,yes|estate,ilfov1892,261,"About this year, when he founded the village, as the old people told it; the article calls him the former owner. The village Merișeasca by Gagu; that it is on this estate is our reading of the name of the owner"
 o:1831-plasa-mostistea-ilfov-11,Merișeasca,D-l Anton Alessandrescu,1892,1892,,,,estate,ilfov1892,261,The village Merișeasca by Gagu; that it is on this estate is our reading of the name of the owner
 o:1831-plasa-mostistea-ilfov-12,,D-l C. Stoinescu,1892,1892,,,,,ilfov1892,143,The village is called also Crângu-Ghicăi
 o:1831-plasa-mostistea-ilfov-13,,Dl. N. Califaru,1892,1892,,,,,ilfov1892,260,
@@ -490,7 +490,7 @@ o:1831-plasa-mostistea-ilfov-17,,D-na Aspasia G. Zisu,1892,1892,,,,,ilfov1892,35
 o:1831-plasa-mostistea-ilfov-18,,D-nii Frații Dumba,1892,1892,,,,,ilfov1892,249,
 o:1831-plasa-mostistea-ilfov-20,,Baldovin,1795,1795,,,,,ilfov1892,110,The year when he founded the village; the article calls him the former owner
 o:1831-plasa-mostistea-ilfov-20,,D-l D. Pisca,1892,1892,,,,,ilfov1892,109,
-o:1831-plasa-mostistea-ilfov-21,,Paharnicul Petrache Arion,1809,1809,,,,,ilfov1892,149,"About this year, when he founded the village, as the old people told it; the article calls him the owner of that time"
+o:1831-plasa-mostistea-ilfov-21,,Paharnicul Petrache Arion,1809,1809,,,o:pers-petrache-arion-caminar,,ilfov1892,149,"About this year, when he founded the village, as the old people told it; the article calls him the owner of that time"
 o:1831-plasa-mostistea-ilfov-21,,D-l I. Pascu,1892,1892,,,,,ilfov1892,149,The village Creața-Petrăchioaia
 o:1831-plasa-mostistea-ilfov-22,,D-l I. Marghiloman,1892,1892,,,,,ilfov1892,209,
 o:1831-plasa-mostistea-ilfov-23,,Buzescu,1800,1800,,,,,ilfov1892,353,"About this year, when he founded the village; the article calls him a former owner"

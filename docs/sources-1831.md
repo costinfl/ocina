@@ -104,5 +104,7 @@ On 2026-12-31 the owner approved three for plasa Sabaru: *Constantin Bălăceanu
 and *Alecu Ghica* at Cornetu (the vornic Alexandru Scarlat Ghica; the estate was chosen partly for the name).
 On the same day the owner approved three for plasa Dâmbovița: the trustees of the church *Doamna Bălașa* at Manolache and of *Sf. Spiridon* at Pițigaia, with the monasteries that have the same estates in 1831;
 as doubtful the general *Mavru* at Moara Domnească (no given name, but the sovetnic Nicolae Mavru has Găneasa and Șindrilița beside it). Not joined: princess *Pulheria Blaramberg* at Piteasca with Profirita Ghica, the wife of Nicolae Mavros.
+On the same day the owner approved two for plasa Mostiștea: the paharnic *Petrache Arion* at Creața about 1809, with the căminar of the same name and estate in 1831; as doubtful *Petrache Merișescu* at Merișeasca about 1832,
+with Tache Merișescu at Gagu de Sus. Not joined: *Dimitrie Polizu* at Grecii de Jos (1841) with the căminar Polizache, who has the estate in 1831: he may be a son.
 
 None of the others has been checked yet for access or licence. Moldavia, Transylvania, Bukovina, Bessarabia and Dobrogea need sources of their own.
