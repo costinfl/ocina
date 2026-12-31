@@ -89,5 +89,7 @@ and an owner of 1892 for Copăcenii Bujorencii. *Valea Dragului*, *Ciocoveni*, *
 **Owners of the dictionary who are holders of 1831** (approved by the owner on 2026-12-30). Joined where the estate and the name agree; as doubtful where the office, the spelling or the time leaves room for another person.
 Not joined: *Scarlat Bărcănescu* at Sălciile (the son of the owner, says Soare, p. 95), the hatman *M. Filipescu* at Nedelea (1793), the logofăt *Mihail Filipescu* at Bobolia (1834), prince *G. Bibescu* at Ciorani and
 *G. Gr. Cantacuzino* (perhaps sons of holders of 1831), *Prințul Știrbei* at Șotrile, and all who have only a surname.
+On 2026-12-31 the owner approved three for plasa Sabaru: *Constantin Bălăceanu* at Mogoșești; as doubtful *Vodă Caragea* at Ciorogârla (no given name, but the cneaz Ioan Caragea has Domnești in 1831)
+and *Alecu Ghica* at Cornetu (the vornic Alexandru Scarlat Ghica; the estate was chosen partly for the name).
 
 None of the others has been checked yet for access or licence. Moldavia, Transylvania, Bukovina, Bessarabia and Dobrogea need sources of their own.
