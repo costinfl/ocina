@@ -399,7 +399,7 @@ o:1831-plasa-dambovitei-de-sus-ilfov-20,,D-l G. D. Vernescu,1892,1892,,,,,ilfov1
 o:1831-plasa-dambovitei-de-sus-ilfov-21,,Statul,1892,1892,,,,,ilfov1892,211,"Before, of the monastery Cotroceni, says the article"
 o:1831-plasa-dambovitei-de-jos-ilfov-1,,Locuitorii,1892,1892,,,,,ilfov1892,258,"The people of the village have bought it, in 44 lots"
 o:1831-plasa-dambovitei-de-jos-ilfov-2,,Eforia Spitalelor civile din București,1892,1892,,,,,ilfov1892,297,
-o:1831-plasa-dambovitei-de-jos-ilfov-3,,Epitropia bis. Doamna Bălașa,1892,1892,,,,,ilfov1892,256,"The village Manolache, which has the name of the estate"
+o:1831-plasa-dambovitei-de-jos-ilfov-3,,Epitropia bis. Doamna Bălașa,1892,1892,,,o:inst-doamna-balasa,,ilfov1892,256,"The village Manolache, which has the name of the estate"
 o:1831-plasa-dambovitei-de-jos-ilfov-4,,Statul și însurățeii,1892,1892,,,,,ilfov1892,383,"The însurăței are young families who got land; before, of the monastery Văcărești (p. 381)"
 o:1831-plasa-dambovitei-de-jos-ilfov-5,,Statul,1892,1892,,,,,ilfov1892,105,"Before, of the monastery Radu Vodă, says the article"
 o:1831-plasa-dambovitei-de-jos-ilfov-6,,D-l Efr. Gherman,1892,1892,,,,,ilfov1892,248,
@@ -424,9 +424,9 @@ o:1831-plasa-dambovitei-de-jos-ilfov-20,Glina-Gherman,D-l Gherman,1892,1892,,,,e
 o:1831-plasa-dambovitei-de-jos-ilfov-20,Glina-Macri,Macri,1831,1892,yes,,,estate,ilfov1892,196,"The article says only that it was his before. Two estates of 1831 are called Glina, and the source does not say which"
 o:1831-plasa-dambovitei-de-jos-ilfov-20,Glina-Macri,D-l Remus Opran,1892,1892,,,,estate,ilfov1892,196,"Two estates of 1831 are called Glina, and the source does not say which"
 o:1831-plasa-dambovitei-de-jos-ilfov-21,,Casa Otetelișanu,1892,1892,,,,,ilfov1892,300,
-o:1831-plasa-dambovitei-de-jos-ilfov-22,,Epitropia Sf. Spiridon din București,1892,1892,,,,,ilfov1892,307,"The village Pițigaia, called also Pițigaia Sf. Spiridon"
+o:1831-plasa-dambovitei-de-jos-ilfov-22,,Epitropia Sf. Spiridon din București,1892,1892,,,o:inst-sf-spiridon-nou,,ilfov1892,307,"The village Pițigaia, called also Pițigaia Sf. Spiridon"
 o:1831-plasa-dambovitei-de-jos-ilfov-23,,Statul,1892,1892,,,,,ilfov1892,298,"The village Pasărea, called also Burdușani"
-o:1831-plasa-dambovitei-de-jos-ilfov-24,,Generalul Mavru,1828,1892,yes,,,,ilfov1892,12,"The article on Afumați says only that he was the owner in the time of Schina, and won a lawsuit against him"
+o:1831-plasa-dambovitei-de-jos-ilfov-24,,Generalul Mavru,1828,1892,yes,,o:pers-nicolae-mavru-sovetnic,yes,ilfov1892,12,"The article on Afumați says only that he was the owner in the time of Schina, and won a lawsuit against him"
 o:1831-plasa-dambovitei-de-jos-ilfov-24,,D-l Er. Cotzebue,1892,1892,,,,,ilfov1892,272,
 o:1831-plasa-dambovitei-de-jos-ilfov-26,,Statul,1892,1892,,,,,ilfov1892,307,"Before, of the monastery Plătărești, says the article on the estate (p. 308)"
 o:1831-plasa-dambovitei-de-jos-ilfov-27,,D-l T. Eftimiu,1892,1892,,,,,ilfov1892,387,

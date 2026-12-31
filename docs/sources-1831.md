@@ -96,5 +96,7 @@ Not joined: *Scarlat Bărcănescu* at Sălciile (the son of the owner, says Soar
 *G. Gr. Cantacuzino* (perhaps sons of holders of 1831), *Prințul Știrbei* at Șotrile, and all who have only a surname.
 On 2026-12-31 the owner approved three for plasa Sabaru: *Constantin Bălăceanu* at Mogoșești; as doubtful *Vodă Caragea* at Ciorogârla (no given name, but the cneaz Ioan Caragea has Domnești in 1831)
 and *Alecu Ghica* at Cornetu (the vornic Alexandru Scarlat Ghica; the estate was chosen partly for the name).
+On the same day the owner approved three for plasa Dâmbovița: the trustees of the church *Doamna Bălașa* at Manolache and of *Sf. Spiridon* at Pițigaia, with the monasteries that have the same estates in 1831;
+as doubtful the general *Mavru* at Moara Domnească (no given name, but the sovetnic Nicolae Mavru has Găneasa and Șindrilița beside it). Not joined: princess *Pulheria Blaramberg* at Piteasca with Profirita Ghica, the wife of Nicolae Mavros.
 
 None of the others has been checked yet for access or licence. Moldavia, Transylvania, Bukovina, Bessarabia and Dobrogea need sources of their own.
