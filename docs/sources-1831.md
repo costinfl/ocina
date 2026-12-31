@@ -84,12 +84,19 @@ Left out, because no estate of 1831 is known to be theirs: *Joița* and *Ghionoa
 *Bolovani* (N. Delide and G. Mântulescu, p. 35), *Buturugeni* (G. Enescu, p. 100), *Plopi* (the heirs of I. Lăscărescu, p. 308), *Saxoni* (Dr. A. Fotino, p. 335), *Posta* (N. Turnescu, p. 320), *Drugănești* by the Argeș
 (the church Sf. Ilie and Natalia Fănuță, p. 174), *Gogora* (Cleopatra Drugănescu, p. 197), *Icoana* (p. 213), *Ciutați* (G. Mavrache, p. 126), *Olteni* and *Ordoreanu* (T. Metaxa, p. 285, 291), *Olteni-Călțuna* (D. Frangulea, p. 285),
 *Copăceni-Sf. Ioan* and *Dumitrana* (their people, p. 137, 176), *Hagi Dina* (sold to the people in lots, p. 209). Left out, because the name does not decide: *Măgurelele-Otetelișanu* (the house Otetelișanu, p. 294), which may be Măgurelele lui Vrana,
-and an owner of 1892 for Copăcenii Bujorencii. *Valea Dragului*, *Ciocoveni*, *Ghimpați*, *Berceni* of Bălăceanu, *Orăști* and *Ștubei* are in other plăși of 1892 and wait for them.
+and an owner of 1892 for Copăcenii Bujorencii. *Valea Dragului*, *Ciocoveni* and *Ghimpați* are in other plăși of 1892 and wait for them.
+Plasa Dâmbovița was read and compared with the pages on 2026-12-31, by Claude and not by a person. In 1831 its villages were in plăși Dâmboviței de Sus and de Jos, with *Berceni* of Bălăceanu and *Ștubeiu Clucerului* in Sabarul de Jos.
+Left out, because several villages are on several estates: *Orăști* and *Orasca* (I. G. Daniilescu, M. Balș and N. D. Amira, p. 290), for the four estates Orăști of 1831. Left out, because no estate of 1831 is known to be theirs:
+*Colintina* (the house Ghica, p. 134), *Cioplea* and *Bârzești* (T. Eftimiu and D. Voreas, p. 123, 25), *Dămăroaia* (Cons. I. Stoicescu, p. 157), *Grefoaicele* (A. Pascal, p. 204), *Aleși-Pasărea* (C. C. Stefănescu, p. 13), *Andronache* (G. Nicolescu, p. 14),
+*Bădulesa*, *Dimache*, *Perișoru* and *Zoicaru* (N. I. Gherasi, p. 22, 162, 303, 390), *Boldu* and *Cozieni* (their people, p. 31, 141), *Cula* (Efr. Gherman, p. 154), *Filastache* (Gr. G. Cantacuzino, p. 183), *Posta* (the house Otetelișanu, p. 319),
+*Potoceanca* (I. Paplica, p. 321), *Runcu* and *Ștefănești-Pasărea* (the state, p. 332, 350), *Șerbănești* (I. Dimitriade, p. 358), *Zlătăreanca* (Ecaterina Călinescu, p. 390), and the villages *Progresul* and *Renașterea* of the însurăței (p. 324, 329).
 
 **Owners of the dictionary who are holders of 1831** (approved by the owner on 2026-12-30). Joined where the estate and the name agree; as doubtful where the office, the spelling or the time leaves room for another person.
 Not joined: *Scarlat Bărcănescu* at Sălciile (the son of the owner, says Soare, p. 95), the hatman *M. Filipescu* at Nedelea (1793), the logofăt *Mihail Filipescu* at Bobolia (1834), prince *G. Bibescu* at Ciorani and
 *G. Gr. Cantacuzino* (perhaps sons of holders of 1831), *Prințul Știrbei* at Șotrile, and all who have only a surname.
 On 2026-12-31 the owner approved three for plasa Sabaru: *Constantin Bălăceanu* at Mogoșești; as doubtful *Vodă Caragea* at Ciorogârla (no given name, but the cneaz Ioan Caragea has Domnești in 1831)
 and *Alecu Ghica* at Cornetu (the vornic Alexandru Scarlat Ghica; the estate was chosen partly for the name).
+On the same day the owner approved three for plasa Dâmbovița: the trustees of the church *Doamna Bălașa* at Manolache and of *Sf. Spiridon* at Pițigaia, with the monasteries that have the same estates in 1831;
+as doubtful the general *Mavru* at Moara Domnească (no given name, but the sovetnic Nicolae Mavru has Găneasa and Șindrilița beside it). Not joined: princess *Pulheria Blaramberg* at Piteasca with Profirita Ghica, the wife of Nicolae Mavros.
 
 None of the others has been checked yet for access or licence. Moldavia, Transylvania, Bukovina, Bessarabia and Dobrogea need sources of their own.
