@@ -14,10 +14,10 @@ class Owners(unittest.TestCase):
         c = owners.claim(ROW | {"from": "1913", "to": ""}); self.assertEqual((c["from"], c["to"]), ("1913", None)); self.assertNotIn("unsure", c)
 
     def test_between(self):
-        c = owners.claim(ROW | {"from": "1864", "to": "1897", "between": "yes", "unsure": "estate"}); self.assertTrue(c["between"]); self.assertEqual(c["unsure"], ["estate"]); self.assertEqual(owners.claim(ROW | {"from": "1832", "to": "1832", "unsure": "yes|estate"})["unsure"], ["holder", "estate"])
+        c = owners.claim(ROW | {"from": "1864", "to": "1897", "between": "yes", "unsure": "estate"}); self.assertTrue(c["between"]); self.assertEqual(c["unsure"], ["estate"]); self.assertEqual(owners.claim(ROW | {"from": "1832", "to": "1832", "holder": "o:pers-x", "unsure": "yes|estate"})["unsure"], ["holder", "estate"])
 
     def test_what_cannot_be_read_is_refused(self):
-        for bad in {"from": "c. 1780"}, {"from": "", "to": ""}, {"from": "", "to": "?"}, {"how": "theft"}, {"src": "somebody"}, {"page": ""}, {"between": "yes"}, {"unsure": "perhaps"}:
+        for bad in {"from": "c. 1780"}, {"from": "", "to": ""}, {"from": "", "to": "?"}, {"how": "theft"}, {"src": "somebody"}, {"page": ""}, {"between": "yes"}, {"unsure": "perhaps"}, {"unsure": "yes"}:
             with self.assertRaises(SystemExit, msg=bad): owners.claim(ROW | bad)
 
     def test_the_source_is_in_the_notice(self):

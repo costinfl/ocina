@@ -77,6 +77,12 @@ class People(unittest.TestCase):
         self.assertEqual(people.find(h, "h:plasa-pitestilor-arges"), {"holder": "o:pers-mihalache-mariuteanu-logofat", "unsure": ["holder"]})
         for d in "", "h:plasa-mostistea-ilfov": self.assertEqual(people.find(h, d), {})
 
+    def test_the_father_can_tell_who_it_is(self):
+        f = "o:pers-hristodor-filitis"
+        for t in "Hristodor Filitis sin serdar Iamandi", "Hristodor sin serdar Iamandi Filitis", "Hristodor sin serdar Iamandi Filiti": self.assertEqual(who(t), [f], t)
+        self.assertEqual(who("Hristodor sin serdar Iamandi"), [None])
+        self.assertEqual(people.find(split("Hristodor Filiti")["holders"][0]), {"holder": f, "unsure": ["holder"]})
+
     def test_a_misprint(self): self.assertEqual(who("serdarul Gavriil Modreanu"), who("serdarul Gavriil Codreanu"))
 
     def test_the_table(self):

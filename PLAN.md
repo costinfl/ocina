@@ -36,7 +36,7 @@ Phases 1 to 3 are shown on the status page, `site/status.html`; its steps are in
 - [x] Join the same monastery, church or bishopric (`builders/tables/churches.csv`); the doubtful ones are marked
 - [x] Join the same person across villages, where given name, surname and office agree (`builders/tables/people.csv`)
 - [x] The doubtful people, marked as such (docs/data-format.md, "People")
-- [x] Relatives among the holders named Ghica (`builders/tables/kin.csv`, from ghika.net); open: who Alecu Ghica, *căminar*, and *vornicul* Alexandru Ghica are
+- [x] Relatives among the holders named Ghica (`builders/tables/kin.csv`, from ghika.net); open: who *vornicul* Alexandru Ghica is; Alecu Ghica, *căminar*, is probably the one called Căciulă Mare
 - [ ] Relatives in other families, each relation with its source
 - [x] Page of a holder, for the churches that are joined: its estates on the map, found by any spelling
 
@@ -46,7 +46,7 @@ Phases 1 to 3 are shown on the status page, `site/status.html`; its steps are in
 - [ ] The censuses of 1838, 1845 and 1854
 - [ ] 1863: the secularisation of monastery land
 - [ ] 1864: the rural law
-- [ ] c. 1900: the owners named in the geographical dictionaries of the counties. Prahova (1897) and Ilfov (1892) are done; Buzău (1892) is begun, with plășile Câmpului and Tohani; the rest of it and the other counties are left
+- [ ] c. 1900: the owners named in the geographical dictionaries of the counties. Prahova (1897) and Ilfov (1892) are done; Buzău (1892) is begun, with plășile Câmpului, Tohani and Sărata; the rest of it and the other counties are left
 - [ ] 1921, 1945 and 1949: the expropriations
 - [ ] Moldavia
 - [ ] Transylvania, Bukovina, Bessarabia and Dobrogea
