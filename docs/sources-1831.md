@@ -128,6 +128,12 @@ Three claims are older than 1831: at Pârscov those of 1515 and 1535 (p. 401), a
 Left out, because the book says only that they are private, or names nobody: *Gura Văii*, *Scorțoasa* and *Policiori* (p. 409), *Trestia*, *Zapodia* and *Michieia* (p. 502), *Palanga* (p. 372), *Belețeasca* (p. 35), *Sărățelu* of the village Moșești (now Pietraru), *Răteștii de Sus*, and the hotar *Frasinu* at Gura Aninoasei, of several owners; its part *Antoneasca* still has the name of the family Antonescu of 1831 (p. 229).
 Left out, because no village of 1831 is on them: *Ruginoasa*, of free peasants (p. 428), *Bădila* and *Băile* (*Blestematele*, *Carp*, p. 24), *Găvanele* and *Stânca Leului* of the state, *Nucu* (*Cantacuzinoaica*, p. 54), *Budești* and *Chiliile*, of free peasants (p. 505). The estate *Schiturile* of 1831, at Scăeni, is not in the book under this name.
 
+Plaiul Slănic (a *plasă* in 1831) was read and compared with the pages on 2027-01-01, by Claude and not by a person. 37 claims on 16 of its 26 estates.
+Several groups of free peasants of 1892 have the name of a holder of 1831: Tocilă at Băligoși, Ichim at Mânzălești, Mereu at Coca, Beșliu at Mănești. The notes say it; the claims are not joined.
+Two claims are of 1643 (p. 524): the monastery Vintilă Vodă got back Izvorul Dulce and Goicelu, which the prince Vintilă gave it. When he gave them the book does not say.
+*Left out:* names of parts that are not surely an owner (Cocorăștii-Nicolau and -Mitulescu, Licoi-Periețeni, Vernească, Florească, Bodinești-Iarca, the four parts of Coca-Mereească), and Periețeanu-Buzeu, of whom the book names only an orchard at Beceni (p. 95).
+For Gura Dimienii, Liicoi, Valea Părului and Cărpiniștea the book says at most that the estates are private. Pardosul, Slobozia, Valea Șchiopului, Valea Rații, Valea Salciei and Valea Mușcelului are not in it, as far as we found.
+
 **Owners of the dictionary who are holders of 1831** (approved by the owner on 2026-12-30). Joined where the estate and the name agree; as doubtful where the office, the spelling or the time leaves room for another person.
 Not joined: *Scarlat Bărcănescu* at Sălciile (the son of the owner, says Soare, p. 95), the hatman *M. Filipescu* at Nedelea (1793), the logofăt *Mihail Filipescu* at Bobolia (1834), prince *G. Bibescu* at Ciorani and
 *G. Gr. Cantacuzino* (perhaps sons of holders of 1831), *Prințul Știrbei* at Șotrile, and all who have only a surname.
@@ -143,5 +149,6 @@ as doubtful the skete *Cârciu* of the census at Jugureni with the skete Cârnul
 On the same day the owner approved two for plasa Sărata: as doubtful, the căminar *Alecu Ghica* of 1831 is the Ghica called *Căciulă Mare*; *Hristodor Filitis*, son of the serdar Iamandi, is one person at Săseni, Liicești, Lipia and Câmpulungeasca,
 and as doubtful also at Clinciu, at Zidurile and as the *Hr. Filitis* of Stâlpu.
 With plaiul Pârscov the owner approved *Costache Pâcleanu*, son of the vistier Răducan: one person at Brăești and Pâclile, and as doubtful at Băbeni. The dictionary names his house at Brăești (p. 63), together with the free peasants; that claim is not joined.
+With plaiul Slănic the owner approved *Iancu*, son of the șetrar Caloianu, *Zmaranda*, widow of Costandin Periețeanu, and the logofăt *Dumitrache Pâcleanu* (doubtful at Coca). General *Mavru*, owner of Mavra, is as doubtful the *Nicolae Mavru* of 1831, as at Afumați. That *Gr. Constantinescu* of Bisoca is *Gr. Monteoru* is only in the notes: he is no holder of 1831.
 
 None of the others has been checked yet for access or licence. Moldavia, Transylvania, Bukovina, Bessarabia and Dobrogea need sources of their own.

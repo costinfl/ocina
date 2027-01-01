@@ -108,7 +108,7 @@ changes and is never reused; `was` has the ids of houses that turned out to be t
 `holders/people.json` has one entity for each person who is joined: `{ "id": "o:pers-grigore-ghica-domn", "type": "person", "names", "note" }`; `note` is the reason. The joins are in
 `builders/tables/people.csv`: a given name, a surname and an office together, never a name alone. The owner approves each.
 
-- The father can take the place of the office (`Hristodor:son of serdar Iamandi Filitis` in the table), where he is what tells who it is.
+- The father can take the place of the office (`Hristodor:son of serdar Iamandi Filitis` in the table), where he is what tells who it is; so can the husband (`Zmaranda:wife of Costandin Periețeanu`).
 - A woman named by her husband's office is a person of her own (`wife of clucer` in the table), not joined to him.
 - One name with two offices is two people, until the owner says otherwise (Grigore Ghica, *domn* and *cneaz*; Alexandru Vilara, *hatman* and *vistier*; others only as doubtful, such as Alecu Ghica, *spătar* and *vornic*).
 - The list of boyars of 1829 (Filitti, 1929) helps: one man in it, with this name and office, is a reason to join *Niță*, *Ioniță* and *Ioan Drugănescu*; two men are a reason not to (Costache Neculescu, *stolnic* and *sluger*).

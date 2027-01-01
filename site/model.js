@@ -19,10 +19,10 @@ const OTHER_WAY = { brother: "brother", nephew: "uncle", brotherInLaw: "brotherI
 /** One mention of a holder: its estate, its spelling, and its villages. A village is doubtful, or shared, only if every mention there is. */
 function addMention(holder, h, e, places) {
   if (!holder.estates.includes(e)) holder.estates.push(e);
-  holder.kind ??= h.kind;
+  const doubt = !!h.unsure?.includes("holder"), shared = e.holders.holders.length > 1;
+  if (h.kind && (!holder.kind || holder.kindDoubt && !doubt)) { holder.kind = h.kind; holder.kindDoubt = doubt; }       // a mention that is surely of this person decides
   const words = h.type === "church" ? h.name : h.text;      // a person: with the office, which the join rests on
   holder.printed.set(words, (holder.printed.get(words) ?? 0) + 1);
-  const doubt = !!h.unsure?.includes("holder"), shared = e.holders.holders.length > 1;
   for (const id of new Set(e.lies.place)) { const p = places.get(id), old = holder.villages.get(p); holder.villages.set(p, { doubt: doubt && (old?.doubt ?? true), shared: shared && (old?.shared ?? true) }); }
 }
 /** files: the parsed JSON of index.files, each with its `what`. */
