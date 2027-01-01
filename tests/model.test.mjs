@@ -53,7 +53,7 @@ test("Grigore Ghica, the former prince, is one holder as vodă and as cneaz", ()
 test("a holder has the kind of its rows; a holder without an office is unclear", () => {
   const kind = (id) => data.holders.get(id).kind;
   assert.equal(kind("o:inst-tismana"), "church"); assert.equal(kind("o:pers-alecu-ghica-vornic"), "boyar"); assert.equal(kind("o:pers-profirita-ghica"), undefined);
-  for (const h of data.holders.values()) if (!["o:pers-profirita-ghica", "o:pers-elenca-caragea", "o:pers-ralita-barcaneasca", "o:pers-costache-lipanescu", "o:pers-zmaranda-silivestru-dohtoroaia", "o:pers-tache-merisescu"].includes(h.id)) assert.equal(h.kind, h.type === "church" ? "church" : "boyar", h.id);
+  for (const h of data.holders.values()) if (!["o:pers-profirita-ghica", "o:pers-elenca-caragea", "o:pers-ralita-barcaneasca", "o:pers-costache-lipanescu", "o:pers-zmaranda-silivestru-dohtoroaia", "o:pers-tache-merisescu", "o:pers-zmaranda-perieteanu"].includes(h.id)) assert.equal(h.kind, h.type === "church" ? "church" : "boyar", h.id);
 });
 test("a relation is on both cards, from each side", () => {
   const as = (id, who) => data.holders.get(id).kin.find((k) => k.who === who)?.as, prince = "o:pers-grigore-ghica-domn", tache = "o:pers-tache-ghica-hatman";

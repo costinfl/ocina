@@ -5,7 +5,7 @@ without diacritics, without the article of the surname (Drugănescu, Drugănescu
 named are joined to nobody. Without an office, a title as printed (cocoana), only where a source tells who it is.
 A surname alone with an office, or a name without an office (`Mihai Filipescu:?`), only where the table has it so. `?` after the office: this form is doubtful, the others are not;
 `@arges` after that: only in the plăși of this county; `@parscovului-buzau`: only in this plasă.
-`son of serdar Iamandi` in place of the office: the father as printed, where he is what tells who it is.
+`son of serdar Iamandi` in place of the office: the father as printed, where he is what tells who it is; `wife of Costandin Periețeanu`: so the husband.
 `unsure`: yes, if the whole join is doubtful; the note says why. `was`: ids of people who turned out to be this one."""
 import csv, re
 from pathlib import Path
@@ -41,7 +41,7 @@ def find(h, district=""):
     by = lambda office: next((hit for where in ("", district.rsplit("-", 1)[-1], re.sub(r"^h:[a-z]+-", "", district)) if (hit := BY.get((name, office, where)))), None)
     if "name" in h.get("unsure", []) or re.match(r"(nepo[tț]|fii|frați|moștenitor|clironom)", h["text"], re.I): return {}
     for k in h.get("kin", []):
-        if k.get("as") == "son" and k.get("of") and (hit := by("son of " + k["of"])): return joined(h, *hit)
+        if k.get("as") in ("son", "wife") and k.get("of") and (hit := by(f"{k['as']} of {k['of'].removeprefix('răp. ')}")): return joined(h, *hit)
     for o in h.get("office", []):
         if hit := by("wife of " * ("wife" in o) + o["name"]): return joined(h, *hit)
     for title in h.get("title", []):

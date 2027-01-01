@@ -149,5 +149,6 @@ as doubtful the skete *Cârciu* of the census at Jugureni with the skete Cârnul
 On the same day the owner approved two for plasa Sărata: as doubtful, the căminar *Alecu Ghica* of 1831 is the Ghica called *Căciulă Mare*; *Hristodor Filitis*, son of the serdar Iamandi, is one person at Săseni, Liicești, Lipia and Câmpulungeasca,
 and as doubtful also at Clinciu, at Zidurile and as the *Hr. Filitis* of Stâlpu.
 With plaiul Pârscov the owner approved *Costache Pâcleanu*, son of the vistier Răducan: one person at Brăești and Pâclile, and as doubtful at Băbeni. The dictionary names his house at Brăești (p. 63), together with the free peasants; that claim is not joined.
+With plaiul Slănic the owner approved *Iancu*, son of the șetrar Caloianu, *Zmaranda*, widow of Costandin Periețeanu, and the logofăt *Dumitrache Pâcleanu* (doubtful at Coca). General *Mavru*, owner of Mavra, is as doubtful the *Nicolae Mavru* of 1831, as at Afumați. That *Gr. Constantinescu* of Bisoca is *Gr. Monteoru* is only in the notes: he is no holder of 1831.
 
 None of the others has been checked yet for access or licence. Moldavia, Transylvania, Bukovina, Bessarabia and Dobrogea need sources of their own.

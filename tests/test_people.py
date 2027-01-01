@@ -88,6 +88,9 @@ class People(unittest.TestCase):
         self.assertEqual(who("Hristodor sin serdar Iamandi"), [None])
         self.assertEqual(people.find(split("Hristodor Filiti")["holders"][0]), {"holder": f, "unsure": ["holder"]})
 
+    def test_the_husband_can_tell_who_it_is(self):
+        self.assertEqual(who("Zmaranda soția răp. Costandin Periețeanu"), ["o:pers-zmaranda-perieteanu"]); self.assertEqual(who("Zmaranda"), [None])
+
     def test_a_misprint(self): self.assertEqual(who("serdarul Gavriil Modreanu"), who("serdarul Gavriil Codreanu"))
 
     def test_the_table(self):
