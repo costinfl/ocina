@@ -4,7 +4,7 @@ A form is `Given Surname:office`, the office as in offices.csv; `wife of` before
 without diacritics, without the article of the surname (Drugănescu, Drugănescul), and with one spelling of a given name. The kin of the one who is
 named are joined to nobody. Without an office, a title as printed (cocoana), only where a source tells who it is.
 A surname alone with an office, or a name without an office (`Mihai Filipescu:?`), only where the table has it so. `?` after the office: this form is doubtful, the others are not;
-`@arges` after that: only in the plăși of this county.
+`@arges` after that: only in the plăși of this county; `@parscovului-buzau`: only in this plasă.
 `son of serdar Iamandi` in place of the office: the father as printed, where he is what tells who it is.
 `unsure`: yes, if the whole join is doubtful; the note says why. `was`: ids of people who turned out to be this one."""
 import csv, re
@@ -37,7 +37,8 @@ for r in ROWS:
 def find(h, district=""):
     """The fields that a mention gets: { holder, unsure? }, or nothing."""
     # Grigore, Costache și Alecu Lipăneștii: the surname stands once, for all
-    name = key(" ".join(dict.fromkeys(f"{h.get('name', '')} {h.get('family', '')}".split()))); by = lambda office: BY.get((name, office, "")) or BY.get((name, office, district.rsplit("-", 1)[-1]))
+    name = key(" ".join(dict.fromkeys(f"{h.get('name', '')} {h.get('family', '')}".split())))
+    by = lambda office: next((hit for where in ("", district.rsplit("-", 1)[-1], re.sub(r"^h:[a-z]+-", "", district)) if (hit := BY.get((name, office, where)))), None)
     if "name" in h.get("unsure", []) or re.match(r"(nepo[tț]|fii|frați|moștenitor|clironom)", h["text"], re.I): return {}
     for k in h.get("kin", []):
         if k.get("as") == "son" and k.get("of") and (hit := by("son of " + k["of"])): return joined(h, *hit)
