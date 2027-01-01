@@ -117,7 +117,7 @@ changes and is never reused; `was` has the ids of houses that turned out to be t
 - Doubtful, so joined with `unsure: ["holder"]` on every mention (`unsure` in the table): a lower office in counties that do not touch, a grade that differs,
   dead (*răposat*) in one row but not in another, the house (*casa*) in one row and the person in another.
 - Not joined: a surname that differs by a letter (unless the owner approves it, as *Modreanu* for *Codreanu*); a name without an office, unless the owner approves that row (`Mihai Filipescu:?`), and then doubtful.
-  `@arges` after a form: only in that county.
+  `@arges` after a form: only in that county; `@parscovului-buzau`: only in that plasă.
 - Two that turn out to be one keep one id; the other stands in `was`, and links to it still work.
 - A join that turns out to be wrong is taken back; its id is not used again and leads nowhere (`o:pers-elenca-barcaneasca`: Elena of Sălciile was *Elenca Caragea* in 1831).
 - Family trees without sources, such as on Geni.com, are no reason to join; a note can cite one as doubtful.

@@ -77,6 +77,11 @@ class People(unittest.TestCase):
         self.assertEqual(people.find(h, "h:plasa-pitestilor-arges"), {"holder": "o:pers-mihalache-mariuteanu-logofat", "unsure": ["holder"]})
         for d in "", "h:plasa-mostistea-ilfov": self.assertEqual(people.find(h, d), {})
 
+    def test_a_form_can_hold_for_one_plasa(self):
+        [h] = split("Costache Pâcleanu")["holders"]; p = "o:pers-costache-pacleanu"
+        self.assertEqual(people.find(h, "h:plasa-parscovului-buzau"), {"holder": p}); self.assertEqual(people.find(h, "h:plasa-saratii-buzau"), {"holder": p, "unsure": ["holder"]})
+        for d in "", "h:plasa-slanic-buzau": self.assertEqual(people.find(h, d), {})
+
     def test_the_father_can_tell_who_it_is(self):
         f = "o:pers-hristodor-filitis"
         for t in "Hristodor Filitis sin serdar Iamandi", "Hristodor sin serdar Iamandi Filitis", "Hristodor sin serdar Iamandi Filiti": self.assertEqual(who(t), [f], t)
