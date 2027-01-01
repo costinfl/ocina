@@ -29,7 +29,7 @@ export const PHASES = [
     { ro: "Catagrafiile din 1838, 1845 și 1854", en: "The censuses of 1838, 1845 and 1854" },
     { ro: "1863: secularizarea averilor mănăstirești", en: "1863: the secularisation of monastery land" },
     { ro: "1864: legea rurală", en: "1864: the rural law" },
-    { id: "dictionary", ro: "În jur de 1900: proprietarii numiți în dicționarele geografice ale județelor (Prahova este gata; în lucru: Ilfov, unde plășile Snagov, Sabaru, Dâmbovița și Mostiștea sunt gata, iar Negoești și Oltenița au rămas; urmează celelalte județe)", en: "About 1900: the owners named in the geographical dictionaries of the counties (Prahova is done; in progress: Ilfov, where the districts Snagov, Sabaru, Dâmbovița and Mostiștea are done, and Negoești and Oltenița are left; the other counties follow)" },
+    { id: "dictionary", ro: "În jur de 1900: proprietarii numiți în dicționarele geografice ale județelor (Prahova este gata; în lucru: Ilfov, unde plășile Snagov, Sabaru, Dâmbovița, Mostiștea și Negoești sunt gata, iar Oltenița a rămas; urmează celelalte județe)", en: "About 1900: the owners named in the geographical dictionaries of the counties (Prahova is done; in progress: Ilfov, where the districts Snagov, Sabaru, Dâmbovița, Mostiștea and Negoești are done, and Oltenița is left; the other counties follow)" },
     { ro: "1921, 1945 și 1949: exproprierile", en: "1921, 1945 and 1949: the expropriations" },
     { ro: "Moldova", en: "Moldavia" },
     { ro: "Transilvania, Bucovina, Basarabia și Dobrogea", en: "Transylvania, Bukovina, Bessarabia and Dobrogea" }] },

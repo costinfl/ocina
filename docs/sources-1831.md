@@ -84,7 +84,7 @@ Left out, because no estate of 1831 is known to be theirs: *Joița* and *Ghionoa
 *Bolovani* (N. Delide and G. Mântulescu, p. 35), *Buturugeni* (G. Enescu, p. 100), *Plopi* (the heirs of I. Lăscărescu, p. 308), *Saxoni* (Dr. A. Fotino, p. 335), *Posta* (N. Turnescu, p. 320), *Drugănești* by the Argeș
 (the church Sf. Ilie and Natalia Fănuță, p. 174), *Gogora* (Cleopatra Drugănescu, p. 197), *Icoana* (p. 213), *Ciutați* (G. Mavrache, p. 126), *Olteni* and *Ordoreanu* (T. Metaxa, p. 285, 291), *Olteni-Călțuna* (D. Frangulea, p. 285),
 *Copăceni-Sf. Ioan* and *Dumitrana* (their people, p. 137, 176), *Hagi Dina* (sold to the people in lots, p. 209). Left out, because the name does not decide: *Măgurelele-Otetelișanu* (the house Otetelișanu, p. 294), which may be Măgurelele lui Vrana,
-and an owner of 1892 for Copăcenii Bujorencii. *Valea Dragului*, *Ciocoveni* and *Ghimpați* are in other plăși of 1892 and wait for them.
+and an owner of 1892 for Copăcenii Bujorencii. *Valea Dragului*, *Ciocoveni* and *Ghimpați* are in plasa Negoești in 1892.
 Plasa Dâmbovița was read and compared with the pages on 2026-12-31, by Claude and not by a person. In 1831 its villages were in plăși Dâmboviței de Sus and de Jos, with *Berceni* of Bălăceanu and *Ștubeiu Clucerului* in Sabarul de Jos.
 Left out, because several villages are on several estates: *Orăști* and *Orasca* (I. G. Daniilescu, M. Balș and N. D. Amira, p. 290), for the four estates Orăști of 1831. Left out, because no estate of 1831 is known to be theirs:
 *Colintina* (the house Ghica, p. 134), *Cioplea* and *Bârzești* (T. Eftimiu and D. Voreas, p. 123, 25), *Dămăroaia* (Cons. I. Stoicescu, p. 157), *Grefoaicele* (A. Pascal, p. 204), *Aleși-Pasărea* (C. C. Stefănescu, p. 13), *Andronache* (G. Nicolescu, p. 14),
@@ -96,6 +96,12 @@ A second name in the article decides for some: *Netezești* of the family Serghi
 Left out, because no estate of 1831 is known to be theirs: *Cândeasca* (C. Cioflan, p. 110–111), *Bordeele* (I. C. Papadopolu, p. 35), *Vânători* (I. Pascu, p. 385), *Movileanca* (G. Z. Nicolau, p. 271; perhaps the part of Iancu Movilă at Răsimnicea),
 *Sinești-Vechi* (the state, before of Sf. Gheorghe Nou, p. 338–339), *Sinești-Noui* and *Roșiori* (the însurăței, p. 339, 331) and *Dridu-Movila* (the state, before of the monastery Dealului, p. 172–173).
 *Piscurile*, *Malamucu*, *Rătești* and the other rows of the two plăși have no article with an owner in this plasa.
+Plasa Negoești was read and compared with the pages on 2027-01-01, by Claude and not by a person. In 1831 its villages were in plăși Negoeștilor and Obileștilor, with *Valea Dragului*, *Ciocoveni* and *Ghimpați* in Sabarul de Jos.
+There are two villages *Pârlita*: the one by the Mostiștea (Efrosina Gherman) is the estate of 1831, the one by the Dâmbovița (L. Sabeca, p. 302) has no row. Left out, because no estate of 1831 is known to be theirs: *Gălbinași* (Smaranda Rasti, p. 193),
+*Ștefăneasca* (the heirs of I. Alexiu, p. 350), *Moara-Nouă* and *Măcelaru* (the state, p. 272, 257), *Dona* (T. H. Velciu, p. 168), *Petrăchioaia* (Al. Lenși, p. 304), *Albeanu* (C. Mănciulescu, p. 13), *Chiricuța* (P. Rîureanu, p. 119),
+*Gologanu* (the Eforia, p. 197), *Sulacolu* (Al. Sulacolu, p. 356), *Călăreți* (C. Atanasiu; the polcovnic Odobescu founded it in 1843, p. 104), *Pitișteanca* (G. Pitișteanu, p. 306), *Șeinoia* (the brothers Manolescu; the serdar Șeinoiu founded it
+in 1853, p. 358), *Paicu* (Sp. Gazoti, p. 294), *Buzoeni* and *Orășani* (prince N. Bibescu, as at Obileștii Noi, p. 101, 291), *Lacu-Cocorului* (Elena C. Cornescu, p. 246), *Frecați* (its people, p. 187), *Nana* (the însurăței, p. 274), and the estates
+without a village *Lunca Budești* (General Manu and P. Chirițescu, p. 96–97), *Orasca* (E. A. Gugiu, p. 290) and *Zamfira* (Colonel Logadi, p. 389). *Hotaru Herăști*, *Polcești* and *Ciorani* have no article with an owner in this plasa.
 
 **Owners of the dictionary who are holders of 1831** (approved by the owner on 2026-12-30). Joined where the estate and the name agree; as doubtful where the office, the spelling or the time leaves room for another person.
 Not joined: *Scarlat Bărcănescu* at Sălciile (the son of the owner, says Soare, p. 95), the hatman *M. Filipescu* at Nedelea (1793), the logofăt *Mihail Filipescu* at Bobolia (1834), prince *G. Bibescu* at Ciorani and
