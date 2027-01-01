@@ -12,6 +12,7 @@ TABLE = ROOT / "data/owners/holdings.csv"
 HOW = {"", "marriage", "inheritance", "purchase", "agreement"}
 SOURCES = {"soare1942": {"title": "Pr. Ion N. Soare, Satul Sălciile. Studiu monografic, 1942", "licence": "facts, cited"}, "prahova1897": {"title": "Paulina Brătescu, Ion Moruzi, C. Alessandrescu, Dicționar geografic al județului Prahova, 1897", "licence": "public domain", "url": "https://archive.org/details/dictionar-geografic-al-judetului-prahova"},
            "ilfov1892": {"title": "C. Alessandrescu, Dicționar geografic al județului Ilfov, 1892", "licence": "public domain", "url": "https://archive.org/details/dictionar-geografic-al-judetului-ilfov"},
+           "buzau1892": {"title": "B. Iorgulescu, Dicționar geografic al județului Buzău, 1892", "licence": "public domain", "url": "https://archive.org/details/dictionar-geografic-al-judetului-buzau-iorgulescu-b.-1892"},
            "catagrafie1831": CENSUS["catagrafie1831"]}
 
 
