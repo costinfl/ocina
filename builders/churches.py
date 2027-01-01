@@ -2,7 +2,7 @@
 
 A form is `noun:name@town county`. Noun: m monastery, s skete (schit), b church, c Catholic church, e bishopric, M Metropolis, x metoh; without a noun, m and s.
 Names are compared without diacritics, and without the article of the last word: Dealu, Dealul, Dealului. `where`: only in these counties.
-`unsure`: forms whose join is doubtful. A row without an id says why its forms are joined to nothing."""
+`unsure`: forms whose join is doubtful. A row without an id says why its forms are joined to nothing. `was`: ids of houses that turned out to be this one."""
 import csv, re
 from pathlib import Path
 from kinds import fold
@@ -58,4 +58,4 @@ def find(h, district):
     return {}
 
 
-def entities(used): return [{"id": r["id"], "type": "church", "names": [{"name": r["name"], "lang": "ro"}], **({"note": r["note"]} if r["note"] else {})} for r in ROWS if r["id"] in used]
+def entities(used): return [{"id": r["id"], "type": "church", "names": [{"name": r["name"], "lang": "ro"}], **({"note": r["note"]} if r["note"] else {}), **({"was": r["was"].split("|")} if r["was"] else {})} for r in ROWS if r["id"] in used]

@@ -595,7 +595,7 @@ o:1831-plasa-campului-sacuieni-4,Bărbuleanca,Statul,1864,1892,yes,,,,buzau1892,
 o:1831-plasa-campului-sacuieni-4,Miroși,Zinca Drăgulineasca,1856,1856,,,,,buzau1892,9,She sold the estate Miroși to several corvée peasants in 1856
 o:1831-plasa-campului-sacuieni-4,Miroși,N. Vasilescu,1892,1892,,,,,buzau1892,167,Named for the boundary of the commune Cioranca. The estate is called also Vasileasca (p. 326)
 o:1831-plasa-campului-sacuieni-4,Miroși,St. Nicolau,1892,1892,,,,,buzau1892,167,Named for the boundary of the commune Cioranca. Free peasants have another part of Miroși (p. 326)
-o:1831-plasa-campului-sacuieni-4,Crețuleasca,Biserica Crețulescu din București,1892,1892,,,,estate,buzau1892,200,"The estate Crețuleasca, in the village Miroși, which was called before Băjenarii Crețului (p. 26). The census of 1831 does not name the church here"
+o:1831-plasa-campului-sacuieni-4,Crețuleasca,Biserica Crețulescu din București,1892,1892,,,o:inst-cretulescu,estate,buzau1892,200,"The estate Crețuleasca, in the village Miroși, which was called before Băjenarii Crețului (p. 26). The census of 1831 does not name the church here"
 o:1831-plasa-campului-sacuieni-9,,Statul,1892,1892,,,,,buzau1892,180,"The estate Cârligu mare, which was of the monastery Văcărești. Cârligu mic, of Slobozia and Stavropoleos, is now given in lots to the inhabitants; the estate Apostolăcheanca, of the state too, was of Stavropoleos (p. 12)"
 o:1831-plasa-campului-sacuieni-11,Mărgineanca,Statul,1864,1892,yes,,,,buzau1892,315,"Once of the state, before of the monastery Mărgineni; private in 1892"
 o:1831-plasa-campului-sacuieni-11,Mărginenii Văleanca,Statul,1892,1892,,,,,buzau1892,198,"Called also Tufele Cotunei. Of the monasteries the source names Cotroceni (p. 315) and Banu, and the census of 1831 names Văleni"
@@ -605,13 +605,13 @@ o:1831-plasa-campului-sacuieni-20,Movileanca,Bănică Cărbunescu,1840,1892,yes,
 o:1831-plasa-campului-sacuieni-22,,Statul,1892,1892,,,,,buzau1892,252,"Before, of the monastery Căldărușani"
 o:1831-plasa-campului-sacuieni-24,,Frații Brezeni,1892,1892,,,,estate,buzau1892,65,"The estate Brezeanca in the village Săhăteni, where the source has several estates"
 o:1831-plasa-garbovi-ialomita-5,,Statul,1892,1892,,,,,buzau1892,198,"The estate Cotorca, which was of the monastery Mărcuța"
-o:1831-plasa-garbovi-ialomita-6,,Anica Filipescu,1854,1854,,,,,buzau1892,253,"Wife of the great clucer Costache Filipescu and daughter of the great ban Isac Ralet. She built the church in 1854, and the source calls her the owner of the commune Glodeanu Siliștea. By 1892 the estate was no longer of the house Filipescu (p. 252)"
+o:1831-plasa-garbovi-ialomita-6,,Anica Filipescu,1854,1854,,,o:pers-anica-filipeasca-clucereasa,,buzau1892,253,"Wife of the great clucer Costache Filipescu and daughter of the great ban Isac Ralet. She built the church in 1854, and the source calls her the owner of the commune Glodeanu Siliștea. By 1892 the estate was no longer of the house Filipescu (p. 252)"
 o:1831-plasa-tohani-sacuieni-1,,Statul,1892,1892,,,,,buzau1892,276,"The estate Istrița de Jos or Sf. Gheorghe Nou, which was of the monastery Sf. Gheorghe Nou"
 o:1831-plasa-tohani-sacuieni-2,,Statul,1892,1892,,,,,buzau1892,183,The estate Bradu-Berca; the abbots of the monastery Bradu brought the first inhabitants (p. 184)
 o:1831-plasa-tohani-sacuieni-3,,Statul,1892,1892,,,,,buzau1892,183,"The estates Bărbuleanca, of the lands of the skete Barbu (p. 23, 30), and Bradu-Berca"
 o:1831-plasa-tohani-sacuieni-4,,Statul,1892,1892,,,,estate,buzau1892,183,"The estate Bradu-Berca. The source has a village Clondiru de sus in the commune Șarânga, and says also that Clondiru de sus was the village Băjenarii Haralampie (p. 184)"
 o:1831-plasa-tohani-sacuieni-5,,Moșnenii Jugureni,1892,1892,,,,,buzau1892,280,"They have also an estate at Valea Unghiului, in the commune Lapoș"
-o:1831-plasa-tohani-sacuieni-5,Jugureni-Cârnu,Statul,1892,1892,,,,,buzau1892,280,"Before, of the skete Cârnu. The printed table of 1831 has here the skete Cârciu"
+o:1831-plasa-tohani-sacuieni-5,Jugureni-Cârnu,Statul,1892,1892,,,,,buzau1892,280,"Before, of the skete Cârnu. The printed table of 1831 has here the skete Cârciu, perhaps misread"
 o:1831-plasa-tohani-sacuieni-5,Jugureni-Căineasca,Statul,1864,1892,yes,,,,buzau1892,280,"Once of the state, before of the monastery Sfinții Apostoli"
 o:1831-plasa-tohani-sacuieni-6,Breaza,"Moșnenii Pițigoești, Lubenești și Prunești",1892,1892,,,,,buzau1892,65,
 o:1831-plasa-tohani-sacuieni-6,Vispești,Moșnenii Vispești,1892,1892,,,,,buzau1892,24,"The estate Bădulească, in three parts, held undivided"

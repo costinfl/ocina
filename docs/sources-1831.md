@@ -128,5 +128,7 @@ as doubtful the general *Mavru* at Moara Domnească (no given name, but the sove
 On the same day the owner approved two for plasa Mostiștea: the paharnic *Petrache Arion* at Creața about 1809, with the căminar of the same name and estate in 1831; as doubtful *Petrache Merișescu* at Merișeasca about 1832,
 with Tache Merișescu at Gagu de Sus. Not joined: *Dimitrie Polizu* at Grecii de Jos (1841) with the căminar Polizache, who has the estate in 1831: he may be a son.
 On 2027-01-01 the owner approved one for plasa Câmpului of Buzău: the church *Sf. Niculae* of Brașov at Cacaleții Vechi, with *biserica Șcheilor din Brașov*, which has the same estate in 1831: St. Nicholas is the church of the Șchei.
+On the same day the owner approved three for plasa Tohani: *Anica Filipescu* at Glodeanu (1854), with the clucereasa Anica Filipeasca, who has the estate in 1831; the church *Crețulescu* of Bucharest at Crețuleasca;
+as doubtful the skete *Cârciu* of the census at Jugureni with the skete Cârnul, because the estate is called Jugureni-Cârnu in 1892. The printed name stays.
 
 None of the others has been checked yet for access or licence. Moldavia, Transylvania, Bukovina, Bessarabia and Dobrogea need sources of their own.
