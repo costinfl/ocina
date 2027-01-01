@@ -112,6 +112,12 @@ Plasa Câmpului was read and compared with the pages on 2027-01-01, by Claude an
 Left out, because the book says only that they are private, or names nobody: *Bentu*, *Bălhacu*, *Movila Oii*, *Cilibia*, *Luciu*, *Căldărești*, *Padina*, *Sălcioara*, *Zmeani*, *Moisica*, *Mânzu*, *Gomoești*, *Săgeata*, *Coitești*, *Băjani*, *Focșănei*.
 Left out, because it is not sure which estate of 1831 they are: *Largu-Banului* and *Largu-Mărginenului* of the state (p. 286; *Largu* of 1831 had a private owner, and the book has a third estate there, *Lărgenca*), *Moisica-Banu* and *Focșănenca*, before of the state (p. 336, 228), *Ciorii-Cotu* of the state (p. 169, sold in 1741 to the bishop of Buzău).
 
+Plasa Tohani was read and compared with the pages on 2027-01-01, by Claude and not by a person. In 1831 its villages were in plăși Tohani and Câmpului and in plaiul Despre Buzău of the county Săcuieni, and two in plasa Gârbovi of Ialomița; some villages of the old plasa are in communes of plasa Sărata in 1892, and were read too.
+Estates that the book calls "once of the state" have the years between 1864 and 1892. In the table of 1831 *Mărgineanu de Jos* and *Haimanalele ot Mărgineanu* have the same owners, so both have the same claims here, with a doubt at the second.
+Left out, because the book says only that they are private, or names nobody: *Baba Ana*, *Istău*, *Boldești* (called also *Lahovăreasca*, p. 50), *Fefelei* (in four parts named *Mareș*, *Brezeanu*, *Lungeanu* and *Biserica*, p. 223), *Vădenii din Tohăneanca*, *Tohăneanca Ungureni* (in four parts named *Rușescu*, *Crăciunescu*, *Leonida* and *Stoica*, p. 501).
+Left out, because it is not sure which estate of 1831 they are: *Glodeanu-Sidiru*, once of the state, before of Cotroceni (p. 250), *Râncaciov* of the state (p. 423), *Casotta*, *Scorțianca* of a C. Scorțianu in 1842 (p. 9), the land of the Episcopia at *Găgenii-Vintileanca* (p. 423), and the town Mizil, which Safta Brâncoveanu sold in 1828 to General Nicolae Mavru, whose son-in-law Ioan Cantacuzino had it until 1866 (p. 328).
+*Malu Roșu*, *Vierii Minii Postelnicelu*, and *Risipiți* have no article in the book, and *Călugăreni* was then in the county of Prahova.
+
 **Owners of the dictionary who are holders of 1831** (approved by the owner on 2026-12-30). Joined where the estate and the name agree; as doubtful where the office, the spelling or the time leaves room for another person.
 Not joined: *Scarlat Bărcănescu* at Sălciile (the son of the owner, says Soare, p. 95), the hatman *M. Filipescu* at Nedelea (1793), the logofăt *Mihail Filipescu* at Bobolia (1834), prince *G. Bibescu* at Ciorani and
 *G. Gr. Cantacuzino* (perhaps sons of holders of 1831), *Prințul Știrbei* at Șotrile, and all who have only a surname.
@@ -122,5 +128,7 @@ as doubtful the general *Mavru* at Moara Domnească (no given name, but the sove
 On the same day the owner approved two for plasa Mostiștea: the paharnic *Petrache Arion* at Creața about 1809, with the căminar of the same name and estate in 1831; as doubtful *Petrache Merișescu* at Merișeasca about 1832,
 with Tache Merișescu at Gagu de Sus. Not joined: *Dimitrie Polizu* at Grecii de Jos (1841) with the căminar Polizache, who has the estate in 1831: he may be a son.
 On 2027-01-01 the owner approved one for plasa Câmpului of Buzău: the church *Sf. Niculae* of Brașov at Cacaleții Vechi, with *biserica Șcheilor din Brașov*, which has the same estate in 1831: St. Nicholas is the church of the Șchei.
+On the same day the owner approved three for plasa Tohani: *Anica Filipescu* at Glodeanu (1854), with the clucereasa Anica Filipeasca, who has the estate in 1831; the church *Crețulescu* of Bucharest at Crețuleasca;
+as doubtful the skete *Cârciu* of the census at Jugureni with the skete Cârnul, because the estate is called Jugureni-Cârnu in 1892. The printed name stays.
 
 None of the others has been checked yet for access or licence. Moldavia, Transylvania, Bukovina, Bessarabia and Dobrogea need sources of their own.

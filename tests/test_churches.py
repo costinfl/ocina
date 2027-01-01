@@ -24,6 +24,10 @@ class Churches(unittest.TestCase):
         self.assertEqual(who("m-rea Orezul", "arges"), [{"holder": "o:inst-horezu", "unsure": ["holder"]}])
         self.assertEqual(who("m-rea Sf. Gheorghe și m-rea Necunoscuta"), [{}, {}])
 
+    def test_a_misread_name_is_joined_with_a_doubt(self):
+        self.assertEqual(who("schitul Cârciu", "sacuieni"), [{"holder": "o:inst-carnu", "unsure": ["holder"]}])
+        self.assertEqual(who("schitul Cârnul", "sacuieni"), [{"holder": "o:inst-carnu"}])
+
     def test_a_dependency_is_one_holder(self):
         [h] = split("schitul Seaca, metohul m-rii Cozia")["holders"]
         self.assertEqual((h["name"], h["under"]), ("schitul Seaca", "m-rii Cozia"))

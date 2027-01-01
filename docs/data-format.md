@@ -92,8 +92,8 @@ The rules had a doubt in 80 rows. Each was looked at, on the page too. Where the
 
 ### Monasteries and churches
 
-`holders/churches.json` has one entity for each: `{ "id": "o:inst-tismana", "type": "church", "names": [{ "name": "mănăstirea Tismana", "lang": "ro" }], "note"? }`. An id never
-changes and is never reused. The joins are written one by one in `builders/tables/churches.csv`, which says when two spellings are one house:
+`holders/churches.json` has one entity for each: `{ "id": "o:inst-tismana", "type": "church", "names": [{ "name": "mănăstirea Tismana", "lang": "ro" }], "note"?, "was"? }`. An id never
+changes and is never reused; `was` has the ids of houses that turned out to be this one. The joins are written one by one in `builders/tables/churches.csv`, which says when two spellings are one house:
 
 - The same name, apart from case and article (*Dealu, Dealul, Dealului*), spelling (*Tizmana*) or a clear misreading: joined.
 - Doubtful, but likely: joined, with `unsure: ["holder"]` on the mention and the reason in `note`. So is a skete that has the name of a monastery in another county.
