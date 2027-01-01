@@ -2,7 +2,7 @@
 
 `from`, `to`: a year; `1758?` if the source puts a question mark; `?` alone: it does not know; empty: the source gives no beginning or no end. `how` it came to this holder: only what the source says.
 `between`: yes, if the source only says that it was at some time between the two years. The same year twice: the source is of that year, and does not say since when.
-`holder`: the same person or church in holders/; `unsure`: `yes`, if that is doubtful; `estate`, if it is not sure that the source means this estate. `note`: in our words. Heirs are not named: they can be living people.
+`holder`: the same person or church in holders/; `unsure`: `yes`, if that is doubtful; `estate`, if it is not sure that the source means this estate; `yes|estate`: both. `note`: in our words. Heirs are not named: they can be living people.
 Owners who are printed together and are joined to a holder have a row each."""
 import csv, re
 from catagrafie_1831 import SOURCES as CENSUS
@@ -17,8 +17,8 @@ SOURCES = {"soare1942": {"title": "Pr. Ion N. Soare, Satul Sălciile. Studiu mon
 
 def claim(r):
     years = [r["from"], r["to"]]
-    if not all(re.fullmatch(r"(\d{4})?\??", y) for y in years) or not re.search(r"\d", "".join(years)) or r["between"] not in ("", "yes") or r["between"] and not all(y.isdigit() for y in years) or r["unsure"] not in ("", "yes", "estate") or r["how"] not in HOW or r["src"] not in SOURCES or not r["page"].isdigit(): raise SystemExit(f"owners: cannot read {r}")
-    unsure = [k for k in ("from", "to") if r[k].endswith("?")] + ["holder"] * (r["unsure"] == "yes") + ["estate"] * (r["unsure"] == "estate")
+    if not all(re.fullmatch(r"(\d{4})?\??", y) for y in years) or not re.search(r"\d", "".join(years)) or r["between"] not in ("", "yes") or r["between"] and not all(y.isdigit() for y in years) or not {*r["unsure"].split("|")} <= {"", "yes", "estate"} or r["how"] not in HOW or r["src"] not in SOURCES or not r["page"].isdigit(): raise SystemExit(f"owners: cannot read {r}")
+    unsure = [k for k in ("from", "to") if r[k].endswith("?")] + ["holder"] * ("yes" in r["unsure"]) + ["estate"] * ("estate" in r["unsure"])
     return {"claim": "held", "estate": r["estate"], "asPrinted": r["owner_as_printed"], **{k: r[k] for k in ("part", "how", "holder", "note") if r[k]},
             **{k: r[k].strip("?") or None for k in ("from", "to")}, **({"between": True} if r["between"] else {}), **({"unsure": unsure} if unsure else {}), "src": [r["src"]], "page": int(r["page"])}
 

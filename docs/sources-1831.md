@@ -90,6 +90,12 @@ Left out, because several villages are on several estates: *Orăști* and *Orasc
 *Colintina* (the house Ghica, p. 134), *Cioplea* and *Bârzești* (T. Eftimiu and D. Voreas, p. 123, 25), *Dămăroaia* (Cons. I. Stoicescu, p. 157), *Grefoaicele* (A. Pascal, p. 204), *Aleși-Pasărea* (C. C. Stefănescu, p. 13), *Andronache* (G. Nicolescu, p. 14),
 *Bădulesa*, *Dimache*, *Perișoru* and *Zoicaru* (N. I. Gherasi, p. 22, 162, 303, 390), *Boldu* and *Cozieni* (their people, p. 31, 141), *Cula* (Efr. Gherman, p. 154), *Filastache* (Gr. G. Cantacuzino, p. 183), *Posta* (the house Otetelișanu, p. 319),
 *Potoceanca* (I. Paplica, p. 321), *Runcu* and *Ștefănești-Pasărea* (the state, p. 332, 350), *Șerbănești* (I. Dimitriade, p. 358), *Zlătăreanca* (Ecaterina Călinescu, p. 390), and the villages *Progresul* and *Renașterea* of the însurăței (p. 324, 329).
+Plasa Mostiștea was read and compared with the pages on 2026-12-31, by Claude and not by a person. In 1831 its villages were in plăși Mostiștea and Gherghiței de Jos, with *Podari* and *Sulimanu* in plasa Obileștilor.
+A second name in the article decides for some: *Netezești* of the family Serghiescu, *Gagu* of Docsache, *Merișeasca* of Merișescu (doubtful). Left out, because several villages are on several estates: *Ileana-Gherman* (Frați Gherman, p. 215) and
+*Ileana-Papadopolu* (I. C. Papadopolu, p. 215), for Ileana Trăsnii and Ileana Tocilescului; the clucer Trăsnea also had Podari, which is of Gherman in 1892, but this does not decide. Left out too is the other part of *Goștilele*, of the clucer Trăsnea.
+Left out, because no estate of 1831 is known to be theirs: *Cândeasca* (C. Cioflan, p. 110–111), *Bordeele* (I. C. Papadopolu, p. 35), *Vânători* (I. Pascu, p. 385), *Movileanca* (G. Z. Nicolau, p. 271; perhaps the part of Iancu Movilă at Răsimnicea),
+*Sinești-Vechi* (the state, before of Sf. Gheorghe Nou, p. 338–339), *Sinești-Noui* and *Roșiori* (the însurăței, p. 339, 331) and *Dridu-Movila* (the state, before of the monastery Dealului, p. 172–173).
+*Piscurile*, *Malamucu*, *Rătești* and the other rows of the two plăși have no article with an owner in this plasa.
 
 **Owners of the dictionary who are holders of 1831** (approved by the owner on 2026-12-30). Joined where the estate and the name agree; as doubtful where the office, the spelling or the time leaves room for another person.
 Not joined: *Scarlat Bărcănescu* at Sălciile (the son of the owner, says Soare, p. 95), the hatman *M. Filipescu* at Nedelea (1793), the logofăt *Mihail Filipescu* at Bobolia (1834), prince *G. Bibescu* at Ciorani and
@@ -98,5 +104,7 @@ On 2026-12-31 the owner approved three for plasa Sabaru: *Constantin Bălăceanu
 and *Alecu Ghica* at Cornetu (the vornic Alexandru Scarlat Ghica; the estate was chosen partly for the name).
 On the same day the owner approved three for plasa Dâmbovița: the trustees of the church *Doamna Bălașa* at Manolache and of *Sf. Spiridon* at Pițigaia, with the monasteries that have the same estates in 1831;
 as doubtful the general *Mavru* at Moara Domnească (no given name, but the sovetnic Nicolae Mavru has Găneasa and Șindrilița beside it). Not joined: princess *Pulheria Blaramberg* at Piteasca with Profirita Ghica, the wife of Nicolae Mavros.
+On the same day the owner approved two for plasa Mostiștea: the paharnic *Petrache Arion* at Creața about 1809, with the căminar of the same name and estate in 1831; as doubtful *Petrache Merișescu* at Merișeasca about 1832,
+with Tache Merișescu at Gagu de Sus. Not joined: *Dimitrie Polizu* at Grecii de Jos (1841) with the căminar Polizache, who has the estate in 1831: he may be a son.
 
 None of the others has been checked yet for access or licence. Moldavia, Transylvania, Bukovina, Bessarabia and Dobrogea need sources of their own.

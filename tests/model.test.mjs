@@ -17,7 +17,7 @@ test("Sălciile over time: in order, joined to the census where they meet, and t
   assert.equal(owners.length, 11); assert.equal(owners[0].from, null); assert.deepEqual(owners[0].unsure, ["from", "to"]);
   assert.equal(owners[3].holder, "o:pers-costache-caragea-beizadea");
   assert.deepEqual(owners.filter((c) => c.differs).map((c) => c.asPrinted), ["Elena Bărcănescu"]);
-  assert.equal([...data.estates.values()].filter((e) => e.owners).length, 365);
+  assert.equal([...data.estates.values()].filter((e) => e.owners).length, 416);
   assert.deepEqual(owners.filter((c) => c.between).map((c) => [c.asPrinted, c.from, c.to]), [["Scarlat Bărcănescu", "1864", "1897"]]);
 });
 test("a later owner can be a holder of the census, a church too; of three printed together, one can be joined", () => {
@@ -50,10 +50,10 @@ test("Grigore Ghica, the former prince, is one holder as vodă and as cneaz", ()
   assert.ok(/vodă/.test(said) && /cneaz/.test(said)); assert.equal(h.estates.length, 26);
   assert.ok([...h.villages.values()].every((v) => !v.doubt)); assert.ok([...data.holders.get("o:pers-gheorghe-boldescu-paharnic").villages.values()].every((v) => v.doubt));
 });
-test("a holder has the kind of its rows; a woman without an office is unclear", () => {
+test("a holder has the kind of its rows; a holder without an office is unclear", () => {
   const kind = (id) => data.holders.get(id).kind;
   assert.equal(kind("o:inst-tismana"), "church"); assert.equal(kind("o:pers-alecu-ghica-vornic"), "boyar"); assert.equal(kind("o:pers-profirita-ghica"), undefined);
-  for (const h of data.holders.values()) if (!["o:pers-profirita-ghica", "o:pers-elenca-caragea", "o:pers-ralita-barcaneasca", "o:pers-costache-lipanescu", "o:pers-zmaranda-silivestru-dohtoroaia"].includes(h.id)) assert.equal(h.kind, h.type === "church" ? "church" : "boyar", h.id);
+  for (const h of data.holders.values()) if (!["o:pers-profirita-ghica", "o:pers-elenca-caragea", "o:pers-ralita-barcaneasca", "o:pers-costache-lipanescu", "o:pers-zmaranda-silivestru-dohtoroaia", "o:pers-tache-merisescu"].includes(h.id)) assert.equal(h.kind, h.type === "church" ? "church" : "boyar", h.id);
 });
 test("a relation is on both cards, from each side", () => {
   const as = (id, who) => data.holders.get(id).kin.find((k) => k.who === who)?.as, prince = "o:pers-grigore-ghica-domn", tache = "o:pers-tache-ghica-hatman";

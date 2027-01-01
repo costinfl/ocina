@@ -20797,7 +20797,7 @@
 {"claim":"held","estate":"o:1831-plasa-mostistea-ilfov-11","asPrinted":"Tache Merișescu","from":"1831-01-01","to":"1832-01-01","fromAttested":true,"toAttested":true,"src":["catagrafie1831"]},
 {"claim":"counted","estate":"o:1831-plasa-mostistea-ilfov-11","families":6,"from":"1831-01-01","to":"1832-01-01","fromAttested":true,"toAttested":true,"src":["catagrafie1831"]},
 {"claim":"kind","estate":"o:1831-plasa-mostistea-ilfov-11","kind":"unclear","from":"1831-01-01","to":"1832-01-01","fromAttested":true,"toAttested":true,"src":["ocina-rules"]},
-{"claim":"holders","estate":"o:1831-plasa-mostistea-ilfov-11","holders":[{"text":"Tache Merișescu","type":"person","name":"Tache Merișescu"}],"from":"1831-01-01","to":"1832-01-01","fromAttested":true,"toAttested":true,"src":["ocina-rules"]},
+{"claim":"holders","estate":"o:1831-plasa-mostistea-ilfov-11","holders":[{"text":"Tache Merișescu","type":"person","name":"Tache Merișescu","holder":"o:pers-tache-merisescu"}],"from":"1831-01-01","to":"1832-01-01","fromAttested":true,"toAttested":true,"src":["ocina-rules"]},
 {"claim":"lies","estate":"o:1831-plasa-mostistea-ilfov-12","place":["rohgis:001763"],"asPrinted":["Crângu"],"from":"1831-01-01","to":"1832-01-01","fromAttested":true,"toAttested":true,"src":["catagrafie1831"]},
 {"claim":"held","estate":"o:1831-plasa-mostistea-ilfov-12","asPrinted":"căminarul Gheorghe Palada","from":"1831-01-01","to":"1832-01-01","fromAttested":true,"toAttested":true,"src":["catagrafie1831"]},
 {"claim":"counted","estate":"o:1831-plasa-mostistea-ilfov-12","families":29,"labourers":11,"from":"1831-01-01","to":"1832-01-01","fromAttested":true,"toAttested":true,"src":["catagrafie1831"]},
