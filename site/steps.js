@@ -29,7 +29,7 @@ export const PHASES = [
     { ro: "Catagrafiile din 1838, 1845 și 1854", en: "The censuses of 1838, 1845 and 1854" },
     { ro: "1863: secularizarea averilor mănăstirești", en: "1863: the secularisation of monastery land" },
     { ro: "1864: legea rurală", en: "1864: the rural law" },
-    { id: "dictionary", ro: "În jur de 1900: proprietarii numiți în dicționarele geografice ale județelor (Prahova și Ilfov sunt gata; în lucru: Buzău, unde plășile Câmpului, Tohani și Sărata sunt gata; urmează celelalte județe)", en: "About 1900: the owners named in the geographical dictionaries of the counties (Prahova and Ilfov are done; in progress: Buzău, where the districts Câmpului, Tohani and Sărata are done; the other counties follow)" },
+    { id: "dictionary", ro: "În jur de 1900: proprietarii numiți în dicționarele geografice ale județelor (Prahova și Ilfov sunt gata; în lucru: Buzău, unde plășile Câmpului, Tohani și Sărata și plaiul Pârscov sunt gata; urmează celelalte județe)", en: "About 1900: the owners named in the geographical dictionaries of the counties (Prahova and Ilfov are done; in progress: Buzău, where the districts Câmpului, Tohani, Sărata and Pârscov are done; the other counties follow)" },
     { ro: "1921, 1945 și 1949: exproprierile", en: "1921, 1945 and 1949: the expropriations" },
     { ro: "Moldova", en: "Moldavia" },
     { ro: "Transilvania, Bucovina, Basarabia și Dobrogea", en: "Transylvania, Bukovina, Bessarabia and Dobrogea" }] },
