@@ -119,7 +119,7 @@ Left out, because it is not sure which estate of 1831 they are: *Glodeanu-Sidiru
 *Malu Roșu*, *Vierii Minii Postelnicelu*, and *Risipiți* have no article in the book, and *Călugăreni* was then in the county of Prahova.
 
 Plasa Sărata (*Sărății* in 1831) was read and compared with the pages on 2027-01-01, by Claude and not by a person.
-At Stâlpu the two parts of the family Filitis have the years between 1831, when the census names căminarul Alecu Ghica, and 1892. The book calls the Ghica of Stâlpu *Alecu Ghica, Căciulă-mare* (p. 472); nothing is joined on this ground. He had also *Sătucu*, in the commune Cândești, where he settled people from the mountains by 1823 (p. 178); the village is not in the table of 1831.
+At Stâlpu the two parts of the family Filitis have the years between 1831, when the census names căminarul Alecu Ghica, and 1892. The book calls the Ghica of Stâlpu *Alecu Ghica, Căciulă-mare* (p. 472), so the căminar is probably the Alexandru Ghica of that nickname (see `builders/tables/people.csv`). He had also *Sătucu*, in the commune Cândești, where he settled people from the mountains by 1823 (p. 178); the village is not in the table of 1831.
 Left out, because the book says only that they are private, or names nobody: *Cândeștii de Sus* itself, *Gura Dării de Sus* and *de Jos* (now Vâlcelele and Ulmeni, estate *Buzoianca*, p. 206), *Pietrosul* (p. 391), *Liicești* (now Agudu; called *Leșculeasa* after the owner *Leșchina*, who is in the table of 1831, then *Voineasca*, p. 289), *Lunceni* (p. 263), *Săsenii vechi* (p. 363), *Zorești-Filipeasca* (p. 540), *Cireșeanca* (p. 170), *Nucu* and *Tufele Merei* (p. 319, 364). Parts that are only called by a surname (at Clinciu, Vernești and Brânzeasca) are in the notes, not as owners.
 Left out, because no village of 1831 is on them: the estates of the commune Simileasca, *Băncească* (once of the state, p. 30), *Berendeasca-Verguleasa* (once of the state, sold in 645 lots, p. 520), *Simileasca-Banului* (of the state, before of the monastery Banu, p. 458) and *Spătaru* (p. 469). The estates of the commune Tisău, whose village was in plaiul Despre Buzău, are left for the plaiuri.
 
@@ -135,5 +135,7 @@ with Tache Merișescu at Gagu de Sus. Not joined: *Dimitrie Polizu* at Grecii de
 On 2027-01-01 the owner approved one for plasa Câmpului of Buzău: the church *Sf. Niculae* of Brașov at Cacaleții Vechi, with *biserica Șcheilor din Brașov*, which has the same estate in 1831: St. Nicholas is the church of the Șchei.
 On the same day the owner approved three for plasa Tohani: *Anica Filipescu* at Glodeanu (1854), with the clucereasa Anica Filipeasca, who has the estate in 1831; the church *Crețulescu* of Bucharest at Crețuleasca;
 as doubtful the skete *Cârciu* of the census at Jugureni with the skete Cârnul, because the estate is called Jugureni-Cârnu in 1892. The printed name stays.
+On the same day the owner approved two for plasa Sărata: as doubtful, the căminar *Alecu Ghica* of 1831 is the Ghica called *Căciulă Mare*; *Hristodor Filitis*, son of the serdar Iamandi, is one person at Săseni, Liicești, Lipia and Câmpulungeasca,
+and as doubtful also at Clinciu, at Zidurile and as the *Hr. Filitis* of Stâlpu.
 
 None of the others has been checked yet for access or licence. Moldavia, Transylvania, Bukovina, Bessarabia and Dobrogea need sources of their own.
