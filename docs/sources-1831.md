@@ -160,5 +160,6 @@ On the same day the owner approved two for plasa Sărata: as doubtful, the cămi
 and as doubtful also at Clinciu, at Zidurile and as the *Hr. Filitis* of Stâlpu.
 With plaiul Pârscov the owner approved *Costache Pâcleanu*, son of the vistier Răducan: one person at Brăești and Pâclile, and as doubtful at Băbeni. The dictionary names his house at Brăești (p. 63), together with the free peasants; that claim is not joined.
 With plaiul Slănic the owner approved *Iancu*, son of the șetrar Caloianu, *Zmaranda*, widow of Costandin Periețeanu, and the logofăt *Dumitrache Pâcleanu* (doubtful at Coca). General *Mavru*, owner of Mavra, is as doubtful the *Nicolae Mavru* of 1831, as at Afumați. That *Gr. Constantinescu* of Bisoca is *Gr. Monteoru* is only in the notes: he is no holder of 1831.
+On 2027-01-02 the owner approved one for plasa De peste Buzău: the hospital *Gârlași*, with *biserica spitalului* of Buzău, which has the same estate at Zărneștii din Slănic in 1831. Not joined: *I. Marghiloman* at Fundeni with Matache Marghiloman, of whom only the surname agrees.
 
 None of the others has been checked yet for access or licence. Moldavia, Transylvania, Bukovina, Bessarabia and Dobrogea need sources of their own.

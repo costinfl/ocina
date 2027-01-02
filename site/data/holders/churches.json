@@ -151,7 +151,7 @@
 {"id":"o:inst-slatioara","type":"church","names":[{"name":"schitul Slătioara","lang":"ro"}]},
 {"id":"o:inst-slobozia","type":"church","names":[{"name":"mănăstirea Slobozia","lang":"ro"}]},
 {"id":"o:inst-snagov","type":"church","names":[{"name":"mănăstirea Snagov","lang":"ro"}]},
-{"id":"o:inst-spitalul-buzau","type":"church","names":[{"name":"biserica spitalului din Buzău","lang":"ro"}],"note":"Gârlași and Gârlești (sic)"},
+{"id":"o:inst-spitalul-buzau","type":"church","names":[{"name":"biserica spitalului din Buzău","lang":"ro"}],"note":"Gârlași and Gârlești (sic). The dictionary of 1892 names the hospital Gârlași at the estate where the census writes Gârlești (the owner approved on 2027-01-02)"},
 {"id":"o:inst-stanesti","type":"church","names":[{"name":"schitul Stănești","lang":"ro"}]},
 {"id":"o:inst-stavropoleos","type":"church","names":[{"name":"mănăstirea Stavropoleos","lang":"ro"}]},
 {"id":"o:inst-stelea","type":"church","names":[{"name":"mănăstirea Stelea","lang":"ro"}],"note":"Stelii is the genitive"},
