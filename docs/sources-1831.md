@@ -129,10 +129,20 @@ Left out, because the book says only that they are private, or names nobody: *Gu
 Left out, because no village of 1831 is on them: *Ruginoasa*, of free peasants (p. 428), *Bădila* and *Băile* (*Blestematele*, *Carp*, p. 24), *Găvanele* and *Stânca Leului* of the state, *Nucu* (*Cantacuzinoaica*, p. 54), *Budești* and *Chiliile*, of free peasants (p. 505). The estate *Schiturile* of 1831, at Scăeni, is not in the book under this name.
 
 Plaiul Slănic (a *plasă* in 1831) was read and compared with the pages on 2027-01-01, by Claude and not by a person. 37 claims on 16 of its 26 estates.
+Only the villages that were in Slănic in 1831 were added then; the other communes of the plai in 1892 were in plasa De peste Buzău in 1831, which follows.
 Several groups of free peasants of 1892 have the name of a holder of 1831: Tocilă at Băligoși, Ichim at Mânzălești, Mereu at Coca, Beșliu at Mănești. The notes say it; the claims are not joined.
 Two claims are of 1643 (p. 524): the monastery Vintilă Vodă got back Izvorul Dulce and Goicelu, which the prince Vintilă gave it. When he gave them the book does not say.
 *Left out:* names of parts that are not surely an owner (Cocorăștii-Nicolau and -Mitulescu, Licoi-Periețeni, Vernească, Florească, Bodinești-Iarca, the four parts of Coca-Mereească), and Periețeanu-Buzeu, of whom the book names only an orchard at Beceni (p. 95).
 For Gura Dimienii, Liicoi, Valea Părului and Cărpiniștea the book says at most that the estates are private. Pardosul, Slobozia, Valea Șchiopului, Valea Rații, Valea Salciei and Valea Mușcelului are not in it, as far as we found.
+
+Plasa De peste Buzău is of 1831 only: in 1892 its villages were in plaiul Slănic and in plăși Câmpului, Sărata and plaiul Pârscov. What was left of it was read and compared with the pages on 2027-01-02, by Claude and not by a person: 19 claims on 11 estates, besides the 4 claims that came with plasa Câmpului.
+Two claims are older than 1831: Clociții was given back to the monastery Vintilă Vodă in 1643 (p. 524), and the Episcopia had Modruzeștii in 1653 (p. 335). The book writes this year as 7162 September.
+At Aldeni there is only a local tradition, so it is not a claim: a large part of the land was of one Aldea, then the teacher (*dascăl*) Vasile bought it, and from him comes the other name, Dăscălești (p. 6). The census of 1831 names there polcovnic Manolache Dăscălescu.
+Left out, because the book names nobody: *Cernătești*, called also *Petrovicioaia* (p. 155), *Mărăcineni*, *Mătești*, *Căpățânești* and *Potocenii* (p. 312), *Coiteasca* (p. 188), and Săpoca, where it speaks only of the houses of "the owner" (p. 155).
+Left out, because they are only names of parts: *Serianu* and *Solomon* at Zărneștii de Câlnău (p. 536), *Canela* and *Paicu* at Ziliștenca (p. 540), *Bagdat* and *Zisuleasa* at Săgeata (p. 433), *Ceuș George* and *Vernească* at Pleșcoi (p. 152), and the four parts of *Pleșești* (p. 403). Canela and Bagdat are holders of 1831 there.
+Left out, because it is not sure which estate of 1831 they are: of the state, *Șeineasca* (p. 479), *Scurteasca* (p. 448), *Spiridoneasca* (p. 469) and *Dâmbroca*, called also *Costeasca* (p. 195, 212); once of the state, *Câlnău-Găvanele* and *Gura Câlnăului* (p. 175).
+The article on the commune Scurtești says that all its estates were once of the state (p. 448), but those on Băjani, Focșănei and Scurtești do not, and in 1831 they had private owners; so they have no claim of the state.
+Băbeni, Racovițeni, Nisipurile and Moșești had passed to the county Râmnicu Sărat (p. 75), so they belong to its dictionary; Murgești and Motohani have no article on an estate in this one, as far as we found.
 
 **Owners of the dictionary who are holders of 1831** (approved by the owner on 2026-12-30). Joined where the estate and the name agree; as doubtful where the office, the spelling or the time leaves room for another person.
 Not joined: *Scarlat Bărcănescu* at Sălciile (the son of the owner, says Soare, p. 95), the hatman *M. Filipescu* at Nedelea (1793), the logofăt *Mihail Filipescu* at Bobolia (1834), prince *G. Bibescu* at Ciorani and
@@ -150,5 +160,6 @@ On the same day the owner approved two for plasa Sărata: as doubtful, the cămi
 and as doubtful also at Clinciu, at Zidurile and as the *Hr. Filitis* of Stâlpu.
 With plaiul Pârscov the owner approved *Costache Pâcleanu*, son of the vistier Răducan: one person at Brăești and Pâclile, and as doubtful at Băbeni. The dictionary names his house at Brăești (p. 63), together with the free peasants; that claim is not joined.
 With plaiul Slănic the owner approved *Iancu*, son of the șetrar Caloianu, *Zmaranda*, widow of Costandin Periețeanu, and the logofăt *Dumitrache Pâcleanu* (doubtful at Coca). General *Mavru*, owner of Mavra, is as doubtful the *Nicolae Mavru* of 1831, as at Afumați. That *Gr. Constantinescu* of Bisoca is *Gr. Monteoru* is only in the notes: he is no holder of 1831.
+On 2027-01-02 the owner approved one for plasa De peste Buzău: the hospital *Gârlași*, with *biserica spitalului* of Buzău, which has the same estate at Zărneștii din Slănic in 1831. Not joined: *I. Marghiloman* at Fundeni with Matache Marghiloman, of whom only the surname agrees.
 
 None of the others has been checked yet for access or licence. Moldavia, Transylvania, Bukovina, Bessarabia and Dobrogea need sources of their own.
